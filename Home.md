@@ -1,1 +1,4 @@
-Welcome to the toki-pona-translator wiki!
+# Table of Contents
+
+- [The Output data type](The-output-data-type)
+- [How the parser works](How-the-parser-works)
