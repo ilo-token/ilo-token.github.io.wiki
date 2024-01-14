@@ -1,4 +1,4 @@
-The `src/output.md` exposes `Output` class. It represents all possible interpretation (or output) of such methods such as parsing, translation, and more. It uses array to represent it all. It also encodes error as a property. Error data types in javascript are often thrown but here, it is used as a typical data.
+The [`src/output.md`](https://github.com/neverRare/toki-pona-translator/blob/master/src/output.ts) exposes `Output` class. It represents all possible interpretation (or output) of such methods such as parsing, translation, and more. It uses array to represent it all. It also encodes error as a property. Error data types in javascript are often thrown but here, it is used as a typical data.
 
 We need this to handle vague constructions of Toki Pona. Since many things in Toki Pona could mean many things.
 
@@ -15,7 +15,7 @@ An output is considered to have an error when the array is empty (Empty outputs 
 
 ## `ParserOutput`
 
-The `src/parser.md` builds `ParserOutput` on top of `Output`. ParserOutput is simply an Output whose value is `{ value: T; rest: string }`, this represents a single parsing output. For more info, check out [parser](How-the-parser-works).
+The [`src/parser.md`](https://github.com/neverRare/toki-pona-translator/blob/master/src/parser.ts) builds `ParserOutput` on top of `Output`. ParserOutput is simply an Output whose value is `{ value: T; rest: string }`, this represents a single parsing output. For more info, check out [parser](How-the-parser-works).
 
 ```ts
 type ValueRest<T> = { value: T; rest: string };
