@@ -22,7 +22,7 @@ Parser combinator are functions that... get this... takes parser, could be as ma
 
 Parser combinator is used to compose parsers. If we have a parser for word and a parser for number. We could make a parser for a sequence of word and number with these two parsers as well as a combinator called "sequence combinator"
 
-![Screenshot 2024-01-14 100325](https://github.com/neverRare/toki-pona-translator/assets/35887047/0647c425-45d4-40b6-949c-cc6e038b7925)
+![](https://github.com/neverRare/toki-pona-translator/assets/35887047/0647c425-45d4-40b6-949c-cc6e038b7925)
 
 This allows us to compose parser, starting from small parsers and gradually moving towards larger parsers in a very declarative way.
 
@@ -36,9 +36,9 @@ We have introduced a very huge topic. Let's not forget why we're making parser c
 
 Typical parser combinator libraries only takes account of having one AST. But we can modify our own.
 
-One difference we're going to make is that parsers will now output multiple data. Each containing what it just parsed as well as the rest of the string. See also: The Output data type.
+One difference we're going to make is that parsers will now output multiple data. Each containing what it just parsed as well as the rest of the string. See also: [The Output data type](https://github.com/neverRare/toki-pona-translator/wiki/The-Output-data-type).
 
-![image](https://github.com/neverRare/toki-pona-translator/assets/35887047/a9686b04-e3f1-40c8-af30-70b507aa4e06)
+![](https://github.com/neverRare/toki-pona-translator/assets/35887047/a9686b04-e3f1-40c8-af30-70b507aa4e06)
 
 This also makes the combinator a lot more complicated. Lucky, once we're done with them, we don't have to look at it once again. That's the beauty of abstraction.
 
