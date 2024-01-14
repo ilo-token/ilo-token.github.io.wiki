@@ -20,7 +20,7 @@ Parsers can output error, which is essential, but we'll ignore it for now.
 
 Parser combinator are functions that... get this... takes parser, could be as many parser as well as other data, and outputs a parser! It takes functions and outputs a function! It's so meta! This is something that you would expect in functional programming. Parser combinator is very much a product functional programming paradigm.
 
-Parser combinator is used to compose parsers. If we have a parser for word and a parser for period. We could make a parser for a word and a dot with these two parsers as well as a combinator called "sequence combinator"
+Parser combinator is used to compose parsers. If we have a parser for word and a parser for number. We could make a parser for a sequence of word and number with these two parsers as well as a combinator called "sequence combinator"
 
 ![Screenshot 2024-01-14 100325](https://github.com/neverRare/toki-pona-translator/assets/35887047/0647c425-45d4-40b6-949c-cc6e038b7925)
 
