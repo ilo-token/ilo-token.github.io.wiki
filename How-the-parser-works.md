@@ -46,6 +46,6 @@ Although, since this is an explanation page, we're going to look at it once agai
 
 ## The insides of combinator
 
-At this time, I recommend [taking a look at the code](https://github.com/neverRare/toki-pona-translator/blob/master/src/parser.ts). Don't worry, it won't bite.
+At this time, I recommend [taking a look at the code](https://github.com/neverRare/toki-pona-translator/blob/master/src/parser.ts). Don't worry, it won't bite. We'll walk you through each functions and explain them individually.
 
 TODO
