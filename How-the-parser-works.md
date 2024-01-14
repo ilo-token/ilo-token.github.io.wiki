@@ -36,7 +36,7 @@ We have introduced a very huge topic. Let's not forget why we're making parser c
 
 Typical parser combinator libraries only takes account of having one AST. But we can modify our own.
 
-One difference we're going to make is that parsers will now output multiple data. Each containing what it just parsed as well as the rest of the string. See also: [The Output data type](https://github.com/neverRare/toki-pona-translator/wiki/The-Output-data-type).
+One difference we're going to make is that parsers will now output multiple data. Each containing what it just parsed as well as the rest of the string. See also: [The Output data type](The-Output-data-type).
 
 ![](https://github.com/neverRare/toki-pona-translator/assets/35887047/a9686b04-e3f1-40c8-af30-70b507aa4e06)
 
