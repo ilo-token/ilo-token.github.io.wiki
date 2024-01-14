@@ -15,7 +15,7 @@ An output is considered to have an error when the array is empty (Empty outputs 
 
 ## `ParserOutput`
 
-The `src/parser.md` builds `ParserOutput` on top of `Output`. ParserOutput is simply an Output whose value is `{ value: T; rest: string }`, this represents a single parsing output. For more info, check out [parser](./parser.md).
+The `src/parser.md` builds `ParserOutput` on top of `Output`. ParserOutput is simply an Output whose value is `{ value: T; rest: string }`, this represents a single parsing output. For more info, check out [parser](How-the-parser-works).
 
 ```ts
 type ValueRest<T> = { value: T; rest: string };
