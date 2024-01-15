@@ -4,7 +4,6 @@ The following are currently unrecognized. ✏️ means it is a limitation due to
 
 - ✏️ "a" particle
 - ✏️ "anu" particle
-- ✏️ Commas
 - Non-pu vocabulary minus "pu" plus "tonsi"
 - Multiple sentences
 - Clause with both "li" and "o"
