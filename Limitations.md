@@ -1,3 +1,5 @@
+The following are currently unrecognized. ✏️ means it is a limitation due to being work in progress and it will be lifted soon. Other limitation may also be lifted.
+
 <!-- Don't over-complicate, remove the obvious "no one will do this" limitations as well as nonstandard nasin's -->
 
 - ✏️ "a" particle
