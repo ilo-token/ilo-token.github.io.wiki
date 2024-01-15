@@ -1,4 +1,4 @@
-Commas in following placements are recognized by the translator
+Commas in following placements are recognized by the translator:
 
 - In place of period (Multiple sentences are filtered out)
 - Before "en"
