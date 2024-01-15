@@ -8,7 +8,7 @@ Commas in following placements are recognized by the translator:
 - Before "e"
 - Before prepositions
 - Before or after "la"
-- Before "taso"
+- After "taso"
 - Before "anu seme"
 
 ---
