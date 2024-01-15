@@ -1,7 +1,7 @@
 - In place of period (Multiple sentences are filtered out)
 - Before "en"
 - Before "li"
-- After "o" vocative like in "jan Koko o, mi wile moku"; Without comma it'll be treated as imperative sentence
+- After "o" vocative like in "jan Koko o, mi wile moku"; Without comma, it'll be treated as imperative sentence
 - Before "o" imperative predicate
 - Before "e"
 - Before prepositions
