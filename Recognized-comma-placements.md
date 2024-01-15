@@ -3,7 +3,7 @@ Commas in following placements are recognized by the translator:
 - In place of period (Multiple sentences are filtered out)
 - Before "en"
 - Before "li"
-- After "o" vocative like in "jan Koko o, mi wile moku"*; Without comma, it'll be treated as imperative sentence
+- After "o" vocative like in "jan Koko o, mi wile moku" (footnote); Without comma, it'll be treated as imperative sentence
 - Before "o" imperative predicate like in "jan Koko o pona, o musi"
 - Before "e"
 - Before prepositions
@@ -12,4 +12,4 @@ Commas in following placements are recognized by the translator:
 
 ---
 
-* Technically considered separate sentences
+(footnote) Technically considered separate sentences
