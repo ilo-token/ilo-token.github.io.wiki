@@ -5,7 +5,7 @@ The following are currently unrecognized. ✏️ means it is a limitation due to
 - ✏️ "a" particle
 - ✏️ "anu" particle
 - Non-pu vocabulary minus "pu" plus "tonsi"
-- Multiple sentences
+- Multiple sentences (At most 2 sentences are allowed)
 - Clause with both "li" and "o"
 - "kepeken" as headword or modifier
 - "taso" as headword (it can be used as modifier)
