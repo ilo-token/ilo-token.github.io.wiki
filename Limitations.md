@@ -9,4 +9,17 @@ The following are currently unrecognized. ✏️ means it is a limitation due to
 - "kepeken" as headword or modifier
 - "taso" as headword (it can be used as modifier)
 
-See also: [Recognized comma placements](Recognized-comma-placements)
+## Recognized Comma Placement
+
+Commas in following placements are recognized by the translator. If placed elsewhere, the translator will ouput an error.
+
+- In place of period (More than 2 sentences are disallowed)
+- Before "en"
+- Before "li"
+- After "o" vocative like in "jan Koko o, mi wile moku" (This is technically considered 2 sentences); Without comma, it'll be treated as imperative sentence
+- Before "o" imperative predicate like in "jan Koko o pona, o musi"
+- Before "e"
+- Before prepositions
+- Before or after "la"
+- After "taso"
+- Before "anu seme"
