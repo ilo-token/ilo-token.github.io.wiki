@@ -3,7 +3,6 @@ The following are currently unrecognized. ✏️ means it is a limitation due to
 <!-- Don't over-complicate, remove the obvious "no one will do this" limitations as well as nonstandard nasin's -->
 
 - ✏️ "a" particle
-- ✏️ "anu" particle
 - Non-pu vocabulary minus "pu" plus "tonsi"
 - Multiple sentences (At most 2 sentences are allowed)
 - Clause with both "li" and "o"
