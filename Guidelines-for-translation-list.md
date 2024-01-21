@@ -2,6 +2,7 @@ The word for word translation list can be found in `src/translation.ts`. Here ar
 
 - For translation, use new Linku definition if available, otherwise use ku data, otherwise use old Linku definition.
   - TODO links
+- Try to use words with broad meaning.
 - If one word is a subset of another word, meaning the one covers the meaning of another word, then remove the subset word.
 - If possible, provide noun translation for every word. If the word only have sensible translation to adjective or verb, use the gerund form. **Exceptions**:
   - _taso_: Only provide it's adjective and adverb translation.
