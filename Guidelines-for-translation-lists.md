@@ -6,4 +6,4 @@ The word for word translation list can be found in `src/translation.ts`. Here ar
 - If possible, provide noun translation for every word. If the word only have sensible translation to adjective or verb, use the gerund form. **Exceptions**:
   - _taso_: Only provide it's adjective and adverb translation.
   - _kepeken_: Treat _kepeken_ exclusively as preposition.
-- For noun translation, it's fine to use multiple words in this form: `<adjective1> <adjective2> ... <noun>`. For example: _palisa_ is "long hard thing". Avoid using the word "and".
+- For noun translation, it's fine to use multiple words in this form: `<adjective1> <adjective2> ... <noun>`. For example: _palisa_ is "long hard thing". Avoid using the word "and". Avoid "long and hard thing".
