@@ -3,7 +3,7 @@ The following are currently unrecognized. ✏️ means it is a limitation due to
 <!-- Don't over-complicate, remove the obvious "no one will do this" limitations as well as nonstandard nasin's -->
 
 - ✏️ "a" particle
-- Non-pu vocabulary minus "pu" plus "tonsi"
+- Non-pu vocabulary ("tonsi" is recognized, "pu" is not)
 - Multiple sentences (At most 2 sentences are allowed)
 - Clause with both "li" and "o"
 - "kepeken" as headword or modifier
