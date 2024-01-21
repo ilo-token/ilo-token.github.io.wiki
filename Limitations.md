@@ -8,6 +8,7 @@ The following are currently unrecognized. ✏️ means it is a limitation due to
 - Clause with both "li" and "o"
 - "kepeken" as headword or modifier
 - "taso" as headword (it can be used as modifier)
+- "anu" as content word
 
 ## Recognized Comma Placement
 
