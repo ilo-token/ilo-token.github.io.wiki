@@ -24,7 +24,7 @@ There are even more pedantic limitations listed in the source code: [`src/filter
 
 ---
 
-*Clause refers to the whole sentence or part of sentence found before or after the "la" particle.
+*Clause refers to the whole sentence or part of sentence found before and after the "la" particle.
 
 ## Recognized Comma Placement
 
