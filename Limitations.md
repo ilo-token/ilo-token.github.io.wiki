@@ -10,14 +10,20 @@ The following are unrecognized by the translator. ✏️ means it is a limitatio
 <!-- Don't over-complicate, remove the obvious "no one will do this" limitations as well as nonstandard nasin's -->
 
 - ✏️ "a" particle
-- Non-pu vocabulary ("tonsi" is recognized, "pu" is not)
 - Multiple sentences (At most 2 sentences are allowed)
+- Non-pu vocabulary ("tonsi" is recognized, "pu" is not)
+- Non-widespread Toki Pona additions or "nasin"
+- Beginner's mistake
+- Quotation (Support for quotation is limited)
+- Preverb with modifiers other than "ala"
+- Preposition with modifiers other than "ala"
 - Clause with both "li" and "o"
 - "kepeken" as headword or modifier
 - "taso" as headword (it can be used as modifier)
 - "anu" as content word
+- Multiple "pi"
 
-Some of the limitations might be lifted later.
+There are even more pedantic limitations are listed in the source code: [`src/filter.ts`](https://github.com/neverRare/toki-pona-translator/blob/master/src/filter.ts). Some of the limitations might be lifted later.
 
 ## Recognized Comma Placement
 
