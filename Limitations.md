@@ -1,6 +1,6 @@
 The translator can't do the following:
 
-- Translate possibly lexicalized compounds such as translating "tomo tawa" into vehicle.
+- Translate possibly lexicalized compounds such as translating "tomo tawa" into "vehicle".
 - Translate Tokiponized proper words into Untokiponized words such as translating "Manka" into "Minecraft".
 
 The following are unrecognized by the translator. ✏️ means it is a limitation due to being work in progress and it will be lifted soon.
