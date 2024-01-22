@@ -1,4 +1,11 @@
-The following are currently unrecognized. ✏️ means it is a limitation due to being work in progress and it will be lifted soon. Other limitation may also be lifted.
+The translator can't do the following:
+
+- Provide every possible translation.
+- Handle every edge cases of Toki Pona Grammar.
+- Translate possibly lexicalized compounds such as translating "tomo tawa" into vehicle.
+- Translate Tokiponized proper words into Untokiponized words such as translating "Manka" into "Minecraft".
+
+The following are unrecognized by the translator. ✏️ means it is a limitation due to being work in progress and it will be lifted soon.
 
 <!-- Don't over-complicate, remove the obvious "no one will do this" limitations as well as nonstandard nasin's -->
 
@@ -9,6 +16,8 @@ The following are currently unrecognized. ✏️ means it is a limitation due to
 - "kepeken" as headword or modifier
 - "taso" as headword (it can be used as modifier)
 - "anu" as content word
+
+Some of the limitations might be lifted later.
 
 ## Recognized Comma Placement
 
