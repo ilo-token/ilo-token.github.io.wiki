@@ -23,7 +23,7 @@ The following are unrecognized by the translator. ✏️ means it is a limitatio
 - "anu" as content word
 - Multiple "pi"
 
-There are even more pedantic limitations are listed in the source code: [`src/filter.ts`](https://github.com/neverRare/toki-pona-translator/blob/master/src/filter.ts). Some of the limitations might be lifted later.
+There are even more pedantic limitations listed in the source code: [`src/filter.ts`](https://github.com/neverRare/toki-pona-translator/blob/master/src/filter.ts). Some of the limitations might be lifted later.
 
 ## Recognized Comma Placement
 
