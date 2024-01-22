@@ -1,7 +1,5 @@
 The translator can't do the following:
 
-- Provide every possible translation.
-- Handle every edge cases of Toki Pona Grammar.
 - Translate possibly lexicalized compounds such as translating "tomo tawa" into vehicle.
 - Translate Tokiponized proper words into Untokiponized words such as translating "Manka" into "Minecraft".
 
@@ -13,7 +11,6 @@ The following are unrecognized by the translator. ✏️ means it is a limitatio
 - Multiple sentences (At most 2 sentences are allowed)
 - Non-pu vocabulary ("tonsi" is recognized, "pu" is not)
 - Non-widespread Toki Pona additions or "nasin"
-- Beginner's mistake
 - Quotation (Support for quotation is limited)
 - Preverb with modifiers other than "ala"
 - Preposition with modifiers other than "ala"
