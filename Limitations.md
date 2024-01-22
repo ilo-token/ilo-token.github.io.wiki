@@ -14,13 +14,17 @@ The following are unrecognized by the translator. ✏️ means it is a limitatio
 - Quotation (Support for quotation is limited)
 - Preverb with modifiers other than "ala"
 - Preposition with modifiers other than "ala"
-- Clause with both "li" and "o"
+- Clause* with both "li" and "o"
 - "kepeken" as headword or modifier
 - "taso" as headword (it can be used as modifier)
 - "anu" as content word
 - Multiple "pi"
 
 There are even more pedantic limitations listed in the source code: [`src/filter.ts`](https://github.com/neverRare/toki-pona-translator/blob/master/src/filter.ts). Some of the limitations might be lifted later.
+
+---
+
+*Clause refers to the whole sentence or part of sentence found before or after the "la" particle.
 
 ## Recognized Comma Placement
 
