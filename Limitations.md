@@ -36,7 +36,7 @@ Commas in following placements are recognized by the translator. If placed elsew
 - After "o" vocative like in "jan Koko o, mi wile moku" (This is technically considered 2 sentences); Without comma, it'll be treated as imperative sentence
 - Before "o" imperative predicate like in "jan Koko o pona, o musi"
 - Before "e"
+- Before "anu"
 - Before prepositions
 - Before or after "la"
 - After "taso"
-- Before "anu seme"
