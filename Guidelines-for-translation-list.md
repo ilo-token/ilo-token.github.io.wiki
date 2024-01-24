@@ -1,4 +1,4 @@
-The word for word translation list can be found in `src/translation.ts`. Here are guidelines for defining the translations
+The word for word translation list can be found in `src/definition.ts`. Here are guidelines for defining the translations
 
 - For translation, use new Linku definition if available, otherwise use ku data, otherwise use old Linku definition.
   - TODO links
