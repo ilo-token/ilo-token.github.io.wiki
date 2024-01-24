@@ -1,7 +1,8 @@
 The word for word definition list can be found in `src/definition.ts`. Here are guidelines for making definitions:
 
 - Use new Linku definition if available, otherwise use ku data, otherwise use old Linku definition.
-  - TODO links
+  - [New Linku definition](https://github.com/lipu-linku/sona/blob/main/words/translations/eng/definitions.toml)
+  - ku data and old linku definition can be found in [Linku](https://linku.la)
 - Try to use words with broad meaning.
 - If one word is a subset of another word, meaning the word is covered by the meaning of another word, then remove the subset word.
 - For noun translation, it's fine to use multiple words in this form: `<adjective1> <adjective2> ... <noun>`. For example: _palisa_ is "long hard thing". Avoid using the word "and": Avoid "long and hard thing".
