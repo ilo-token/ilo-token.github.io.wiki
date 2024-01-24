@@ -8,9 +8,10 @@ The following are unrecognized by the translator. ✏️ means it is a limitatio
 <!-- Don't over-complicate, remove the obvious "no one will do this" limitations as well as nonstandard nasin's -->
 
 - ✏️ "a" particle
+- ✏️ "pu" content word
 - ✏️ Whole sentences, the translator can only translate phrases
 - Multiple sentences (At most 2 sentences are allowed)
-- Non-pu vocabulary ("tonsi" is recognized, "pu" is not)
+- Non-pu vocabulary ("tonsi" is recognized)
 - Non-widespread Toki Pona additions or "nasin"
 - Quotation (Support for quotation is limited)
 - Preverb with modifiers other than "ala"
