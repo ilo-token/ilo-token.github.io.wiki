@@ -1,6 +1,6 @@
 The word for word definition list can be found in `src/definition.ts`. Here are guidelines for making definitions:
 
-- Remember these are used to construct sentences: Use a single word if possible, although it may span multiple words
+- Remember these are used to construct sentences: Use a single word if possible, although it may span multiple words in limited forms, see the latter bullets.
 - Use [the Latest Linku definitions](https://github.com/lipu-linku/sona/blob/main/words/translations/eng/definitions.toml) (Some are just old definitions but it should be fine). Make use of Git history to see which words are updated.
 - Try to use words with broad meaning.
 - If one word is a subset of another word, meaning the word is covered by the meaning of another word, then remove the subset word.
