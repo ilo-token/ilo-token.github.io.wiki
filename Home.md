@@ -9,5 +9,5 @@
 
 ## Guidelines for contributors
 
-- [Guidelines for translation list](Guidelines-for-translation-list)
+- [Guidelines for definition list](Guidelines-for-definition-list)
 - [Development Troubleshooting](Development-Troubleshooting)
