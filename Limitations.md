@@ -7,9 +7,9 @@ The following are unrecognized by the translator. ✏️ means it is a limitatio
 
 <!-- Don't over-complicate, remove the obvious "no one will do this" limitations as well as nonstandard nasin's -->
 
+- ✏️ Whole sentences, the translator can only translate phrases
 - ✏️ "a" particle
 - ✏️ "pu" content word
-- ✏️ Whole sentences, the translator can only translate phrases
 - ✏️ "X ala X" constructions
 - Multiple sentences (At most 2 sentences are allowed)
 - Non-pu vocabulary ("tonsi" is recognized)
