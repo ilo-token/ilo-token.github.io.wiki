@@ -1,5 +1,6 @@
 The translator can't do the following:
 
+- Translate English into Toki Pona.
 - Translate possibly lexicalized compounds such as translating "tomo tawa" into "vehicle".
 - Translate Tokiponized proper words into Untokiponized words such as translating "Manka" into "Minecraft".
 
