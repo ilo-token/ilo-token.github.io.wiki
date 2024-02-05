@@ -34,7 +34,7 @@ There are even more pedantic limitations listed in the source code: [`src/filter
 
 Commas in following placements are recognized by the translator. If placed elsewhere, the translator will ouput an error.
 
-- In place of period (More than 2 sentences are disallowed)
+- In place of period
 - Before "en"
 - Before "li"
 - After "o" vocative like in "jan Koko o, mi wile moku" (This is technically considered 2 sentences); Without comma, it'll be treated as imperative sentence
