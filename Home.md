@@ -1,5 +1,6 @@
 # Table of Contents
 
+- [FAQ](FAQ)
 - [Limitations](Limitations)
 
 ## How the codes works
