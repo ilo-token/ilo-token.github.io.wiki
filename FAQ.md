@@ -1,6 +1,6 @@
 ## Why can't it translate from English to Toki Pona?
 
-The translator is rule-based: Meaning before translating, recognizes the patterns and construction of the Toki Pona text through traditional programming instead of neural networks. This is a lot of effort but it's doable due to the relatively simple rules of Toki Pona.
+The translator is rule-based: Meaning before translating, it recognizes the patterns and construction of the Toki Pona text through traditional programming instead of neural networks. This is a lot of effort but it's doable due to the relatively simple rules of Toki Pona.
 
 If we instead start at English and translate it into Toki Pona, now we're dealing with the rules of English, which is very huge and inconsistent.
 
