@@ -32,7 +32,7 @@ There are even more pedantic limitations listed in the source code: [`src/filter
 
 ## Limitation of Error messages
 
-While the translator try to provide useful error messages. These cannot teach what's wrong and how to correct it. If you want an automated tool to grammar check your text: Check out [telo misikeke](https://telo-misikeke.gitlab.io/). Better yet, ask a volunteer teacher in [kama sona Discord server](https://discord.gg/ChC6qtVsSE).
+While the translator try to provide useful error messages. It cannot teach what's wrong and how to correct it. If you want an automated tool to grammar check your text: Check out [telo misikeke](https://telo-misikeke.gitlab.io/). Better yet, ask a volunteer teacher in [kama sona Discord server](https://discord.gg/ChC6qtVsSE).
 
 ## Recognized Comma Placement
 
