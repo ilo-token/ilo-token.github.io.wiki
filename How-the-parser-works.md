@@ -44,8 +44,24 @@ This also makes the combinator a lot more complicated. Lucky, once we're done wi
 
 Although, since this is an explanation page, we're going to look at it once again.
 
-## The insides of combinator
+## The three musketeers, I mean, combinators
 
-At this time, I recommend [taking a look at the code](https://github.com/neverRare/toki-pona-translator/blob/master/src/parser.ts). Don't worry, it won't bite. We'll walk you through each implementation and explain them individually.
+**Note:** If you know what this is, you may skip this part.
+
+At this time, I recommend [taking a look at the code](https://github.com/neverRare/toki-pona-translator/blob/master/src/parser.ts). Don't worry, it won't bite.
+
+We have:
+
+- `sequence` combinator
+- `choice` combinator
+- `map` combinator
+
+There are more combinators but these are essential combinator that you need to know.
+
+The `sequence` combinator, well you have seen it before, it takes multiple parsers then outputs a parser that parses a sequence of what those input parsers parses.
+
+The `choice` combinator takes multiple parsers and tries them one by one. If one fails to parse, then it will try the next one until one parses. This is useful if we want to parse things that can take multiple forms. For example, if we're parsing a modifier, we could parse a toki pona word or a capitalized proper word.
+
+The `map` combinator will take a single parser and a single mapper function. Remember the `sequence` combinator? Have you wondered what the parsing result would be if we used that combinator? It would be a tuple, if the `sequence` combinator took two parsers, the result would be a two-length tuple, and so on. What if we want a different result? That's where the `map` combinator is useful at! It maps the resulting parsing result.
 
 TODO
