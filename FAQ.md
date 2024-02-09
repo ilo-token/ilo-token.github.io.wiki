@@ -2,7 +2,7 @@
 
 AI is a confusing term, at least for me, so I use the terms neural networks or machine learning instead.
 
-When using machine learning, we need huge amount of data set, like a lot. There isn't much data set in Toki Pona because the language is still young. Otherwise, the translation would be very inaccurate. [There are already existing machine learning translators nonetheless][machine learning translators].
+When using machine learning, we need huge amount of data set, like a lot. Otherwise, the translation would be very inaccurate. There isn't much data set in Toki Pona because the language is still young. [There are already existing machine learning translators nonetheless][machine learning translators].
 
 For the time being, making use of traditional programming to parse the patterns and constructions of the text is preferable.
 
