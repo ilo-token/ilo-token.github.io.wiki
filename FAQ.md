@@ -10,7 +10,7 @@ The translator is rule-based: Meaning before translating, it recognizes the patt
 
 If we instead start at English and translate it into Toki Pona, now we're dealing with the rules of English, which is very huge and inconsistent.
 
-I personally think instead of rule-based approach, using neural networks would be preferable for English (or any language) to Toki Pona machine translation. That is, if there's enough data set available. Otherwise, the translation would be inaccurate. There isn't much data set available in Toki Pona because the language is still young. [There are already existing machine learning translators nonetheless][machine learning translator].
+I personally think instead of rule-based approach, using neural networks would be preferable for English (or any language) to Toki Pona machine translation. That is, if there's enough data set available. Otherwise, the translation would be inaccurate. There isn't much data set available in Toki Pona because the language is still young. [There are already existing machine learning translators nonetheless][machine learning translators].
 
 ## Why not translate multiple sentences?
 
