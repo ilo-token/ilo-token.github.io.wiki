@@ -12,7 +12,7 @@ The following are unrecognized by the translator. ✏️ means it is a limitatio
 - ✏️ "a" particle
 - ✏️ "pu" content word
 - ✏️ "X ala X" constructions
-- Multiple sentences (At most 2 sentences are allowed)
+- Multiple sentences (At most 2 sentences are allowed) [Here's why](FAQ#why-not-translate-multiple-sentences)
 - Non-pu vocabulary ("tonsi" is recognized)
 - Non-widespread Toki Pona additions or "nasin"
 - Quotation (Support for quotation is limited)
