@@ -1,6 +1,10 @@
 ## Why can't it translate from English to Toki Pona?
 
-TODO
+The translator is rule-based: Meaning before translating, recognizes the patterns and construction of the Toki Pona text through traditional programming instead of neural networks. This is a lot of effort but it's doable due to the relatively simple rules of Toki Pona.
+
+If we instead start at English and translate it into Toki Pona, now we're dealing with the rules of English, which is very huge and inconsistent.
+
+I personally think instead of rule-based approach, using neural networks would be preferable for English (or any language) to Toki Pona. That is, if there's enough data set available. Otherwise, the translation would be innacurate. There isn't much data because Toki Pona is so young. There has been an attempt to make neural network translator nonetheless: [Machine learning Toki Pona translator](https://sona.pona.la/wiki/Machine_translation#Machine_learning).
 
 ## Why not translate multiple sentences?
 
