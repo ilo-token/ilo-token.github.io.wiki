@@ -30,6 +30,10 @@ There are even more pedantic limitations listed in the source code: [`src/filter
 
 *Clause refers to the whole sentence or part of sentence found before and after the "la" particle.
 
+## Limitation of Error messages
+
+While the translator try to provide useful error messages. These cannot teach what's wrong and how to correct it. If you want an automated tool to grammar check your text: Check out [telo misikeke](https://telo-misikeke.gitlab.io/). Better yet, ask a volunteer teacher in [kama sona Discord server](https://discord.gg/ChC6qtVsSE).
+
 ## Recognized Comma Placement
 
 Commas in following placements are recognized by the translator. If placed elsewhere, the translator will ouput an error.
