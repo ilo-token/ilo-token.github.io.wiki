@@ -1,6 +1,6 @@
 The translator can't do the following:
 
-- Translate English into Toki Pona. (Here's why)[FAQ#why-cant-it-translate-from-english-to-toki-pona].
+- Translate English into Toki Pona. [Here's why](FAQ#why-cant-it-translate-from-english-to-toki-pona).
 - Translate possibly lexicalized compounds such as translating "tomo tawa" into "vehicle".
 - Translate Tokiponized proper words into Untokiponized words such as translating "Manka" into "Minecraft".
 
