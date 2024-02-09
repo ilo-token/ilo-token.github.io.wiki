@@ -2,7 +2,7 @@
 
 AI is a confusing term, at least for me, so I use the terms neural networks or machine learning instead.
 
-When using machine learning, we need huge amount of data set, like a lot. There isn't much data set in Toki Pona because the language is young. Otherwise, the translation would be very inaccurate. [There are already existing machine learning translator nonetheless][machine learning translator].
+When using machine learning, we need huge amount of data set, like a lot. There isn't much data set in Toki Pona because the language is still young. Otherwise, the translation would be very inaccurate. [There are already existing machine learning translators nonetheless][machine learning translators].
 
 ## Why can't it translate from English to Toki Pona?
 
@@ -10,7 +10,7 @@ The translator is rule-based: Meaning before translating, it recognizes the patt
 
 If we instead start at English and translate it into Toki Pona, now we're dealing with the rules of English, which is very huge and inconsistent.
 
-I personally think instead of rule-based approach, using neural networks would be preferable for English (or any language) to Toki Pona. That is, if there's enough data set available. Otherwise, the translation would be inaccurate. [There are already existing machine learning translator nonetheless][machine learning translator].
+I personally think instead of rule-based approach, using neural networks would be preferable for English (or any language) to Toki Pona machine translation. That is, if there's enough data set available. Otherwise, the translation would be inaccurate. There isn't much data set available in Toki Pona because the language is still young. [There are already existing machine learning translators nonetheless][machine learning translator].
 
 ## Why not translate multiple sentences?
 
@@ -21,4 +21,4 @@ The translator is limited to translating at most 2 sentences. There are two reas
 
 You can still give it complicated sentences like giving the word so many modifiers or give the sentence so many predicates. It may however give up if you give it complicated enough texts.
 
-[machine learning translator]: https://sona.pona.la/wiki/Machine_translation#Machine_learning
+[machine learning translators]: https://sona.pona.la/wiki/Machine_translation#Machine_learning
