@@ -26,8 +26,6 @@ The following are unrecognized by the translator. ✏️ means it is a limitatio
 
 There are even more pedantic limitations listed in the source code: [`src/filter.ts`](https://github.com/neverRare/toki-pona-translator/blob/master/src/filter.ts). Some of the limitations might be lifted later.
 
----
-
 *Clause refers to the whole sentence or part of sentence found before and after the "la" particle.
 
 ## Limitation of Error Messages
