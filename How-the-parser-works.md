@@ -60,7 +60,7 @@ There are more combinators but these are essential combinator that you need to k
 
 The `sequence` combinator, well you have seen it before, it takes multiple parsers then outputs a parser that parses a sequence of what those input parsers parses.
 
-The `choice` combinator takes multiple parsers and tries them one by one. If one fails to parse, then it will try the next one until one parses. This is useful if we want to parse things that can take multiple forms. For example, if we're parsing a modifier, we could parse a toki pona word or a capitalized proper word.
+The `choice` combinator takes multiple parsers then output a parser that tries them one by one. If one fails to parse, then it will try the next one until one parses. This is useful if we want to parse things that can take multiple forms. For example, if we're parsing a modifier, we could parse a toki pona word or a capitalized proper word.
 
 The `map` combinator will take a single parser and a single mapper function. Remember the `sequence` combinator? Have you wondered what the parsing result would be if we used that combinator? It would be a tuple, if the `sequence` combinator took two parsers, the result would be a two-length tuple, and so on. What if we want a different result? That's where the `map` combinator is useful at! It maps the resulting parsing result.
 
