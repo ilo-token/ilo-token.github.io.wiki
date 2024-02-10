@@ -34,9 +34,7 @@ This allows us to compose parser, starting from small parsers and gradually movi
 
 **Note:** If you know what this is, you may skip this part.
 
-At this time, I recommend [taking a look at the code](https://github.com/neverRare/toki-pona-translator/blob/master/src/parser.ts). Don't worry, it won't bite.
-
-We have:
+These are important combinators:
 
 - `sequence` combinator
 - `choice` combinator
