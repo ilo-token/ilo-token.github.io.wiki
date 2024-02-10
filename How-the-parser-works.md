@@ -30,20 +30,6 @@ This allows us to compose parser, starting from small parsers and gradually movi
 > 
 > In the context of parser combinator, it's best not to think of parsers as functions but rather its own unique thing. Like how we think of 4 as 4 itself instead of "4 tomatoes" "4 coins" etc. Parsers are its own thing.
 
-## So many possibilities!
-
-We have introduced a very huge topic. Let's not forget why we're making parser combinator. We need a parser library that can output multiple possible AST's. Remember that Toki Pona sentences can have vague constructions.
-
-Typical parser combinator libraries only takes account of having one AST. But we can modify our own.
-
-One difference we're going to make is that parsers will now output multiple data. Each containing what it just parsed as well as the rest of the string. See also: [The Output data type](The-Output-data-type).
-
-![](https://github.com/neverRare/toki-pona-translator/assets/35887047/a9686b04-e3f1-40c8-af30-70b507aa4e06)
-
-This also makes the combinator a lot more complicated. Lucky, once we're done with them, we don't have to look at it once again. That's the beauty of abstraction.
-
-Although, since this is an explanation page, we're going to look at it once again.
-
 ## The three musketeers, I mean, combinators
 
 **Note:** If you know what this is, you may skip this part.
@@ -75,6 +61,20 @@ The `map` combinator is defined as a method of the `Parser` class just so it's n
 TODO: put example here
 
 <put example here>
+
+## So many possibilities!
+
+We have introduced a very huge topic. Let's not forget why we're making parser combinator. We need a parser library that can output multiple possible AST's. Remember that Toki Pona sentences can have vague constructions.
+
+Typical parser combinator libraries only takes account of having one AST. But we can modify our own.
+
+One difference we're going to make is that parsers will now output multiple data. Each containing what it just parsed as well as the rest of the string. See also: [The Output data type](The-Output-data-type).
+
+![](https://github.com/neverRare/toki-pona-translator/assets/35887047/a9686b04-e3f1-40c8-af30-70b507aa4e06)
+
+This also makes the combinator a lot more complicated. Lucky, once we're done with them, we don't have to look at it once again. That's the beauty of abstraction.
+
+Although, since this is an explanation page, we're going to look at it once again.
 
 ## Defining the combinators
 
