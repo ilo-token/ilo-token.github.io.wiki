@@ -46,8 +46,6 @@ There are more combinators but these are essential combinator that you need to k
 
 The `sequence` combinator, well you have seen it before, it takes multiple parsers then outputs a parser that parses a sequence of what those input parsers parses.
 
-Now we're diving into the codes, the examples are now in code form instead of illustrations.
-
 TODO: put example here
 
 The `choice` combinator takes multiple parsers then output a parser that tries them one by one. If one fails to parse, then it will try the next one until one parses. This is useful if we want to parse things that can take multiple forms. For example, if we're parsing a modifier, we could parse a toki pona word or a capitalized proper word.
@@ -76,8 +74,8 @@ This also makes the combinator a lot more complicated. Lucky, once we're done wi
 
 Although, since this is an explanation page, we're going to look at it once again.
 
-## Defining the combinators
+## Defining the parser and combinators
 
-Let's not forget, the parser has to output multiple result. So we need to take account of this when defining the combinators.
+Let's not forget, the parser has to output multiple result. So we need to take account of this when defining the parser and combinators.
 
 TODO
