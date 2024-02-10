@@ -45,6 +45,10 @@ TODO
 
 <!-- Because of this, `map` doesn't guarantee that the resulting output will have the same length. But eh, not a big deal. -->
 
+### `concat`
+
+TODO
+
 ## Special `OutputError` type
 
 Since the `map` method can accept thrown errors, it might accept errors not meant for Output. To remedy this, Output have its own Error type `OutputError`. If `map` have received `OutputError`, it will be properly handled, otherwise, it will be ignored and rethrown.
