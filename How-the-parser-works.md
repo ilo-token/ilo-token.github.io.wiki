@@ -72,6 +72,4 @@ Although, since this is an explanation page, we're going to look at it once agai
 
 ## Defining the parser and combinators
 
-Let's not forget, the parser has to output multiple result. So we need to take account of this when defining the parser and combinators.
-
 TODO
