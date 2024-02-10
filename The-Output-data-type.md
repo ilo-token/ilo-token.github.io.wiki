@@ -24,11 +24,11 @@ type ParserOutput<T> = Output<ValueRest<T>>;
 
 ## Methods
 
-The Output class only exposes 4 methods: `constructor`, `isError`, `map`, and `flatMap`. `constructor` is used for constructing outputs (duh). `isError` is used for checking whether it is an error (also duh).
+The Output class only exposes 4 methods: `constructor`, `isError`, `map`, `flatMap`, and `concat`. `constructor` is used for constructing outputs (duh). `isError` is used for checking whether it is an error (also duh).
 
 ### `map` and `flatMap`
 
-With the virtue of functional programming, these are the only two methods used for manipulating outputs.
+With the virtue of functional programming, these are the only three methods used for manipulating outputs. The other one is `concat` which will be explained later.
 
 ```ts
 class Output<T> {
