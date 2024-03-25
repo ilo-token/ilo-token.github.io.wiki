@@ -2,6 +2,7 @@
 
 - [FAQ](FAQ)
 - [Limitations](Limitations)
+- [Settings help](Settings-help)
 
 ## How the codes works
 
