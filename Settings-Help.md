@@ -18,4 +18,4 @@ TODO
 
 ## Allow partial parsing of X ala X constructions
 
-This allows X ala X constructions to be parsed as series of modifiers e.g. "pona ala pona" will be translated as "nicely not good" along with its usual translation "is good?".
+This allows X ala X constructions to be parsed as series of modifiers e.g. "pona ala pona" will be translated as "nicely not good" along with its usual translation "is good?". Such interpretation is rare but possible.
