@@ -48,7 +48,7 @@ The `choice` combinator takes multiple parsers then output a parser that tries t
 
 TODO: put example here
 
-The `map` combinator will take a single parser and a single mapper function. Remember the `sequence` combinator? Have you wondered what the parsing result would be if we used that combinator? It would be a tuple, if the `sequence` combinator took two parsers, the result would be a two-length tuple, and so on. What if we want a different result? That's where the `map` combinator is useful at! It maps the parsing result.
+The `map` combinator will take a single parser and a single mapper function. Remember the `sequence` combinator? Have you wondered what the parsing result would be if we used that combinator? It would be a tuple, if the `sequence` combinator took two parsers, the result would be a two-length tuple, and so on. What if we want a different result? What if we want an object instead? That's where the `map` combinator is useful at! It maps the parsing result.
 
 The `map` combinator is defined as a method of the `Parser` class just so it's nicer to use.
 
