@@ -5,7 +5,7 @@ We need this to handle vague constructions of Toki Pona. Since many things in To
 ```ts
 class Output<T> {
     output: Array<T>;
-    error: null | OutputError;
+    error: Array<OutputError>;
 
     ...
 }
@@ -13,14 +13,12 @@ class Output<T> {
 
 An output is considered to have an error when the array is empty (Empty outputs are also used for initialization). The error property must be supplied if and only if the array is empty. Although this isn't a strict requirement.
 
-## `ParserOutput`
+## Special `Output` types
 
-The [`src/parser.md`](https://github.com/neverRare/toki-pona-translator/blob/master/src/parser.ts) builds `ParserOutput` on top of `Output`. ParserOutput is simply an Output whose value is `{ value: T; rest: string }`, this represents a single parsing output. For more info, check out [parser](How-the-parser-works).
+- `ParserOutput`
+- `TranslationOutput`
 
-```ts
-type ValueRest<T> = { value: T; rest: string };
-type ParserOutput<T> = Output<ValueRest<T>>;
-```
+TODO more explanation.
 
 ## Methods
 
