@@ -28,6 +28,7 @@ There are even more pedantic limitations listed in the source code: [`src/filter
 
 *Clause refers to the whole sentence or part of sentence found before and after the "la" particle.
 
+<!--
 ## Recognized Comma Placement
 
 Commas in following placements are recognized by the translator. If placed elsewhere, the translator will ouput an error.
@@ -42,3 +43,4 @@ Commas in following placements are recognized by the translator. If placed elsew
 - Before prepositions
 - Before or after "la"
 - After "taso"
+-->
