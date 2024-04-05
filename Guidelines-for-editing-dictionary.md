@@ -8,7 +8,7 @@ Oh, and one more thing, please contribute to lipu Linku as well!
 
 ## Target Vocabulary
 
-Short answer: No, we're not going to add more words. Unless it gets added in lipu Linku in "common" category.
+We're not going to add more words. Unless it gets added in lipu Linku in "common" category.
 
 The target vocabulary for ilo Token is:
 
