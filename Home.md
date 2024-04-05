@@ -11,5 +11,5 @@
 
 ## Guidelines for contributors
 
-- [Guidelines for definition list](Guidelines-for-definition-list)
+- [Guidelines for editing dictionary](Guidelines-for-editing-dictionary)
 - [Development Troubleshooting](Development-Troubleshooting)
