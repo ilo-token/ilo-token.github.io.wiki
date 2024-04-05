@@ -1,3 +1,9 @@
+# Outdated
+
+This guidelines is outdated and will be replaced later.
+
+---
+
 The word for word definition list can be found in `src/definition.ts`. Here are guidelines for making definitions:
 
 - Remember these are used to construct sentences: Use a single word if possible, although it may span multiple words in limited forms, see the latter bullets.
