@@ -6,6 +6,17 @@ Here are the guidelines for editing definition list. It should feel like editing
 
 Oh, and one more thing, please contribute to lipu Linku as well!
 
+## Target Vocabulary
+
+Short answer: No, we're not going to add more words. Unless it gets added in lipu Linku in "common" category.
+
+The target vocabulary for ilo Token is:
+
+- Words listed in pu.
+- Words listed in nimi ku suli.
+- Words used in su.
+- Words listed in lipu Linku from core to common. If such words get removed, we're not going to remove it from ilo Token once it is added.
+
 ## Code Structure
 
 The most relevant pieces of codes are located above. Few helper functions and type definitions are tucked down below, You'll probably don't need those.
