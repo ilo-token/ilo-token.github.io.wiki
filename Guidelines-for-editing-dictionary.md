@@ -36,7 +36,7 @@ export const CONTENT_WORD_DEFINITION = ...
 
 `SPECIAL_CONTENT_WORD` defines a list of words that have special cases for translating. Take a peek and guess why they're special! Although some answers are commented there. We prefer to keep this list as minimal as possible. We hate special cases!
 
-`PRONOUN_DEFINITION` defines a word to word translation of all pronouns excluding the ones included in `SPECIAL_CONTENT_WORD`. Like `SPECIAL_CONTENT_WORD`, these requires special cases for translating.
+`PRONOUN_DEFINITION` defines a word to word translation of all personal pronouns. Like `SPECIAL_CONTENT_WORD`, these requires special cases for translating.
 
 `PREPOSITION_DEFINITION` and `PREVERB_DEFINITION` defines word to word translation for preposition and preverb respectively.
 
