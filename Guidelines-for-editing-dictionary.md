@@ -43,7 +43,7 @@ Sorry for screaming! This is the convention for defining global constants.
 
 ## Adding comments
 
-This is a way to tell computers "just ignore what I've written here". In our code, it is denoted by double slash `//`. This is useful for disabling pieces of codes as well as writing notes meant for programmers instead of computers.
+This is a way to tell computers "just ignore what I've written here". In our code, it is denoted by double slash `//`. This is useful for disabling pieces of codes as well as writing notes meant for contributors instead of computers.
 
 You may find a couple of comments in the code.
 
