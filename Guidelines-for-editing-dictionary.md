@@ -49,7 +49,7 @@ You may find a couple of comments in the code.
 
 ## Defining content words
 
-Take a peek inside `CONTENT_WORD_DEFINITION` and you'll see each definition is categorized by which part of speech it is.
+Take a peek inside `CONTENT_WORD_DEFINITION` and you'll see each definition is categorized by which part of speech it is in English
 
 ## Defining noun
 
