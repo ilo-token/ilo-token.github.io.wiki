@@ -2,7 +2,7 @@ ilo Token have a dictionary at `./src/dictionary.ts`. It is like a typical dicti
 
 The developers of ilo Token welcomes anyone to contribute to the dictionary. jan Koko, one of the developers, felt it is best left to the community. However, this doesn't mean we'll accept your obscure nimisin. We only want to implement what's commonly used.
 
-Here are the guidelines for editing definition list. It should feel like editing a JSON file! If you know what that is...
+Here are the guidelines for editing definition list. It should feel like editing a JSON file! In fact, you don't need to learn programming in order to contribute!
 
 Oh, and one more thing, please contribute to lipu Linku as well!
 
