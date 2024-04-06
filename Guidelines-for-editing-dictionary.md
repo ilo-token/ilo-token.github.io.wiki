@@ -41,4 +41,10 @@ And finally, `CONTENT_WORD_DEFINITION` defines word to word translation of conte
 
 Sorry for screaming! This is the convention for defining global constants.
 
+## Defining content words
+
+Take a peek inside `CONTENT_WORD_DEFINITION` and you'll see each definition is categorized by which part of speech it is.
+
+## Defining noun
+
 TODO
