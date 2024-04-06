@@ -33,7 +33,7 @@ export const CONTENT_WORD_DEFINITION = ...
 
 `PARTICLE` defines a list of all particles including semi-particles. The grammatical functions of these particles are defined in the parser.
 
-`SPECIAL_CONTENT_WORD` defines a list of words that have special cases for translating. The special cases are handled within the translator. We prefer to keep this list as minimal as possible. We hate special cases!
+`SPECIAL_CONTENT_WORD` defines a list of content words that have special cases for translating. The special cases are handled within the translator. We prefer to keep this list as minimal as possible. We hate special cases!
 
 `PREPOSITION_DEFINITION` and `PREVERB_DEFINITION` defines word to word translation for preposition and preverb respectively.
 
