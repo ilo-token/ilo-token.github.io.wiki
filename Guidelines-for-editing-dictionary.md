@@ -55,10 +55,10 @@ Take a peek inside `CONTENT_WORD_DEFINITION` and you'll see each definition is c
 
 Use the function `noun`, `singularNoun` and `pluralNoun` to define noun. With noun, you have to provide singular and plural forms by using parenthesis or slash. Use parenthesis if the plural form is a simple addition of few letters and use slash if it's more than that. Use `singularNoun` or `pluralNoun` if such word doesn't have sensible singular or plural form respectively.
 
-- `noun("plant(s)")` &ndash noun with simple plural form
-- `noun("leaf/leaves")` &ndash noun with more complicated plural form
-- `singularNoun("liquid")` &ndash noun with no sensible plural form
-- `pluralNoun("savings")` &ndash noun with no sensible singular form
+- `noun("plant(s)")` &ndash; noun with simple plural form
+- `noun("leaf/leaves")` &ndash; noun with more complicated plural form
+- `singularNoun("liquid")` &ndash; noun with no sensible plural form
+- `pluralNoun("savings")` &ndash; noun with no sensible singular form
 
 ## Defining adjective
 
