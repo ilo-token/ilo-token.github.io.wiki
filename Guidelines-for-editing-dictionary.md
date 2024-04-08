@@ -81,13 +81,24 @@ TODO - guidelines for disambiguating the classification of adjective
 
 ## Defining quantifier and numerals
 
-To ilo Token, quantifiers, numerals, and adjectives are all different classification.
+To ilo Token, quantifiers, numerals, and adjectives are all different classification. Quantifiers and numerals are part of determiner which is distinct from adjectives. TODO more explanation
 
-TODO
+Quantifiers and numerals are related but have fundamental difference, quantifiers defines a general description for amount e.g. "many" and "no". numerals defines the exact amount e.g. 100, 20, 5.
+
+Here are some examples: `quantifier("many")` `numeral(20)`. Notice that the numeral function doesn't need quotation marks.
 
 ## Defining verb
 
-Use the functions `verb` and `intransitiveVerb`.
+Use the functions `verb` and `intransitiveVerb`. There are two kinds of verbs, transitive and intransitive. TODO more explanation.
+
+The two function function is very similar. Much like the `noun` function, these two accepts verb either with parenthesis or slash to define present and past form. If the present and past form are the same, just write the word without parenthesis or slash. Additionally, you'll need to define the gerund form of the verb at the separate field.
+
+- `verb("summon(ed)", "summoning")`
+- `intransitiveVerb("arrive(d)", "arriving")`
+
+For the `verb` function, if preposition is needed for object, you can supply it in the function:
+
+- `verb("look(ed)", "looking", "at")`
 
 TODO
 
