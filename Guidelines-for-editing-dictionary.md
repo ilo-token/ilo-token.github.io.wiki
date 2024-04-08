@@ -53,4 +53,30 @@ Take a peek inside `CONTENT_WORD_DEFINITION` and you'll see each definition is c
 
 ## Defining noun
 
+Use the function `noun`, `singularNoun` and `pluralNoun` to define noun. With noun, you have to provide singular and plural forms by using parenthesis or slash. Use parenthesis if the plural form is a simple addition of few letters and use slash if it's more than that. Use `singularNoun` or `pluralNoun` if such word doesn't have sensible singular or plural form respectively.
+
+TODO example
+
+## Defining adjective
+
+TODO
+
+## Defining quantifier and numerals
+
+TODO
+
+## Defining verb
+
+TODO
+
+## Defining phrases
+
+TODO
+
+## Other definition - Interjection and personal pronouns
+
+TODO
+
+## Avoiding duplicates
+
 TODO
