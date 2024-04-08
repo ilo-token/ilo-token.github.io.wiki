@@ -103,6 +103,6 @@ TODO
 
 ilo Token automatically expands the dictionary and might introduce duplicate definitions. So avoid these forms:
 
-- Avoid gerund verb in noun and adjectives &ndash; gerund are simply verbs ending in "ing" such as "making". These can act as noun or adjective. ilo Token will automatically use gerund forms of verb to expand noun and adjective definitions. Take note of exceptions as well! Sometimes the gerund have completely different meaning such as "building"
-- Avoid adjectives ending in "-like" or "-related" such as "bird-like" or "tool-related". ilo Token will automatically use nouns and suffix it with "-like" and "-related" to expand adjective definition.
+- Avoid gerund verb in nouns and adjectives. Gerund are simply verbs ending in "ing" such as "making". These can act as noun or adjective. ilo Token will automatically use gerund forms of verb to expand noun and adjective definitions. If a word doesn't have that verb definition, add it. Take note of exceptions as well! Sometimes the gerund have completely different meaning such as "building".
+- Avoid adjectives ending in "-like" or "-related" such as "bird-like" or "tool-related". ilo Token will automatically use nouns and suffix it with "-like" and "-related" to expand adjective definition. If a word doesn't have the noun definition, add it.
 - Avoid past tense verbs as adjective such as "hunted" for "hunted animal". ilo Token will take transitive verbs, take its past tense form, and expand the adjective definition.
