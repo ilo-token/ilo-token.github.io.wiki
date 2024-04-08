@@ -55,17 +55,39 @@ Take a peek inside `CONTENT_WORD_DEFINITION` and you'll see each definition is c
 
 Use the function `noun`, `singularNoun` and `pluralNoun` to define noun. With noun, you have to provide singular and plural forms by using parenthesis or slash. Use parenthesis if the plural form is a simple addition of few letters and use slash if it's more than that. Use `singularNoun` or `pluralNoun` if such word doesn't have sensible singular or plural form respectively.
 
-TODO example
+- `noun("plant(s)")` &ndash noun with simple plural form
+- `noun("leaf/leaves")` &ndash noun with more complicated plural form
+- `singularNoun("liquid")` &ndash noun with no sensible plural form
+- `pluralNoun("savings")` &ndash noun with no sensible singular form
 
 ## Defining adjective
 
-TODO
+Use the `adjective` function to define adjective. You'll need to classify what kind of adjective it is which is needed for reordering chains of adjectives. [Apparently, it's "Big Red Balloon" and not "Red Big Balloon"](https://youtu.be/mTm1tJYr5_M)
+
+Here's an example: `adjective("good", "opinion")`
+
+Here are the classification for adjectives. **These are not final and are subject to change.** [These are based on the list found on Wikipedia.](https://en.wikipedia.org/wiki/Adjective#Order)
+
+- `"opinion"`
+- `"size"`
+- `"physical quality"` &ndash; Particularly a visible quality e.g. flat, circular
+- `"age"`
+- `"color"`
+- `"origin"` &ndash; Where it comes from e.g. "land animal" or where it is located e.g. "nearby object"
+- `"material"` &ndash; Including the property of the material e.g. "hard object"
+- `"qualifier"` &ndash; Particularly a modifier of compound nouns e.g. "transgender person"
+
+TODO - guidelines for disambiguating the classification of adjective
 
 ## Defining quantifier and numerals
+
+To ilo Token, quantifiers, numerals, and adjectives are all different classification.
 
 TODO
 
 ## Defining verb
+
+Use the functions `verb` and `intransitiveVerb`.
 
 TODO
 
@@ -73,7 +95,7 @@ TODO
 
 TODO
 
-## Other definition - Interjection and personal pronouns
+## Other definition - Adverbs, interjections and personal pronouns
 
 TODO
 
