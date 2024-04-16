@@ -106,7 +106,7 @@ TODO
 ilo Token automatically expands the dictionary:
 
 - ilo Token will use gerund forms of verb to expand noun and adjective definitions. The verb "listen" will also be used as noun "listening" as well as adjective such as in "listening tool".
-- ilo Token will take transitive verbs, take its past tense form, and expand the adjective definition. The verb "hunt" will also be used as an adjective such as in "hunted animal".
+- ilo Token will take transitive verbs, take its past participle tense form, and expand the adjective definition. The verb "hunt" will also be used as an adjective such as in "hunted animal".
 - ilo Token will use nouns and suffix it with "-like" and "-related" to expand adjective definition. The noun "bird" will also be used as an adjective "bird-like" or "bird-related"
 
 TODO
