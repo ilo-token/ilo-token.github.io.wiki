@@ -19,7 +19,7 @@ The target vocabulary for ilo Token is:
 
 ## Code Structure
 
-We recommend taking a look at the code first to get a sense of how they are written down. The most relevant pieces of codes are located above. Few helper functions and type definitions are tucked down below, You'll probably don't need those.
+We recommend taking a look at the code first to get a sense of how they are written down. The most relevant pieces of codes are located above. Few helper functions and type definitions are tucked down below, You'll probably don't need to read those.
 
 In the code, you'll see the following declaration:
 
