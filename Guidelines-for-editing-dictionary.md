@@ -89,7 +89,7 @@ Here are some examples: `quantifier("many")` `numeral(20)`. Notice that the nume
 
 ## Defining verb
 
-Defining verb is a little complicated.
+Defining verb is a little complicated. We care about its present, past, past participle, and present participle forms (we call present participle "gerund"). We also care about whether it is transitive or not as well as which preposition it uses if it is transitive.
 
 TODO
 
