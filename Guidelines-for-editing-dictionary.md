@@ -39,7 +39,7 @@ export const CONTENT_WORD_DEFINITION = ...
 
 `PREPOSITION_DEFINITION` and `PREVERB_DEFINITION` defines word to word translation for preposition and preverb respectively.
 
-And finally, `CONTENT_WORD_DEFINITION` defines word to word translation of content words which follows a generalized way of translating. We prefer to keep things as general as possible! You may notice `SPECIAL_CONTENT_WORD` and `CONTENT_WORD_DEFINITION` have some overlap. A word being in `SPECIAL_CONTENT_WORD` simply means it have additional special case for translating.
+And finally, `CONTENT_WORD_DEFINITION` defines word to word translation of content words which follows a generalized way of translating. We prefer to keep things as general as possible!
 
 Sorry for screaming! This is the convention for defining global constants.
 
