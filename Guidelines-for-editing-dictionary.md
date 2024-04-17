@@ -17,7 +17,7 @@ The target vocabulary for ilo Token is:
 - Words used in su.
 - Words listed in lipu Linku from core to common.
 
-Once words are added, it will stay there, so words that has been in "common" category but later moved to lower categories will stay in ilo Token.
+Once words are added, it shall stay there, so words that has been in "common" category but later moved to lower categories shall stay in ilo Token.
 
 ## Code Structure
 
