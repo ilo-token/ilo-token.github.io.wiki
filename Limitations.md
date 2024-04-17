@@ -15,7 +15,7 @@ The following are unrecognized by the translator. ✏️ means it is a limitatio
 - Multiple sentences (At most 2 sentences are allowed) [Here's why](FAQ#why-not-translate-multiple-sentences)
 - Non-pu vocabulary ("tonsi" is recognized)
 - Non-widespread Toki Pona additions or "nasin"
-- Quotation (Support for quotation is limited)
+- Quotation
 - Preverb with modifiers other than "ala"
 - Preposition with modifiers other than "ala"
 - Clause* with both "li" and "o"
