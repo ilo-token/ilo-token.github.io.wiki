@@ -112,3 +112,7 @@ ilo Token automatically expands the dictionary:
 - ilo Token will use nouns and suffix it with "-like" and "-related" to expand adjective definition. The noun "bird" will also be used as an adjective "bird-like" or "bird-related"
 
 TODO
+
+## Avoiding ambiguous definitions
+
+TODO
