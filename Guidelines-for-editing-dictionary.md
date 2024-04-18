@@ -116,3 +116,9 @@ TODO
 ## Avoiding ambiguous definitions
 
 TODO
+
+## Using Linku
+
+<https://github.com/lipu-linku/sona/blob/main/words/translations/eng/definitions.toml>
+
+TODO
