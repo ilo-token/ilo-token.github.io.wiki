@@ -24,3 +24,7 @@ The translator is limited to translating at most 2 sentences. There are two reas
 You can still give it complicated sentences like giving the word so many modifiers or give the sentence so many predicates. It may however give up if you give it complicated enough texts.
 
 [machine learning translators]: https://sona.pona.la/wiki/Machine_translation#Machine_learning
+
+## Why is it called "ilo Token"
+
+"Token" is derived from the ISO codes of Toki Pona and English: "tok" and "en". "Token" also happens to be a jargon in parsing, which is fitting.
