@@ -103,6 +103,10 @@ TODO
 
 TODO
 
+## Ordering
+
+TODO
+
 ## Avoiding duplicates
 
 ilo Token automatically expands the dictionary:
