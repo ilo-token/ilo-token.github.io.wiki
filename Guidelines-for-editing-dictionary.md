@@ -1,4 +1,4 @@
-ilo Token have a dictionary at `./src/dictionary.ts`. It is like a typical dictionary but it's made for computers to read. Although it should be human readable. The dictionary defines word to word translation of each word.
+ilo Token have a dictionary at `./src/dictionary.ts`. It is like a typical dictionary but it's made for computers to read. Although it should be fairly human readable. The dictionary defines word to word translation of each word.
 
 The developers of ilo Token welcomes anyone to contribute to the dictionary. jan Koko, one of the developers, felt it is best left to the community. However, this doesn't mean we'll accept your obscure nimisin. We only want to implement what's commonly used.
 
