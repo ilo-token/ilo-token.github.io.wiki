@@ -81,11 +81,11 @@ Here are the classification for adjectives. **These are not final and are subjec
 
 TODO - guidelines for disambiguating the classification of adjective
 
-## Defining quantifier and numerals
+## Defining determiners and numerals
 
-To ilo Token, quantifiers, numerals, and adjectives are all different classification. Quantifiers and numerals are part of determiner which is distinct from adjectives. TODO more explanation
+To ilo Token, quantifiers and adjectives are all different classification. Numerals are part of determiner.
 
-Quantifiers and numerals are related but have fundamental difference, quantifiers defines a general description for amount e.g. "many" and "no". numerals defines the exact amount e.g. 100, 20, 5.
+TODO more explanation
 
 Here are some examples: `quantifier("many")` `numeral(20)`. Notice that the numeral function doesn't need quotation marks.
 
