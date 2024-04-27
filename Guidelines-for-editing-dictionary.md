@@ -83,7 +83,7 @@ TODO - guidelines for disambiguating the classification of adjective
 
 ## Defining determiners and numerals
 
-To ilo Token, quantifiers and adjectives are all different classification. Numerals are part of determiner.
+To ilo Token, determiners and adjectives are all different classification. Numerals are part of determiner.
 
 TODO
 
