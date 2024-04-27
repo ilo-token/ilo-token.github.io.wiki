@@ -85,9 +85,7 @@ TODO - guidelines for disambiguating the classification of adjective
 
 To ilo Token, quantifiers and adjectives are all different classification. Numerals are part of determiner.
 
-TODO more explanation
-
-Here are some examples: `quantifier("many")` `numeral(20)`. Notice that the numeral function doesn't need quotation marks.
+TODO
 
 ## Defining verb
 
