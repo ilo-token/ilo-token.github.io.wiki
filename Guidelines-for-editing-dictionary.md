@@ -10,7 +10,6 @@ lipu Linku is a popular open source Toki Pona dictionary. You may use this when 
 
 Do note that ilo Token's dictionary and lipu Linku are very different to each other and built for different reasons: lipu Linku is a regular dictionary meant for humans while ilo Token's dictionary is meant for computers to construct sentences. ilo Token's dictionary and lipu Linku may diverge on some parts.
 
-
 ## Target Vocabulary
 
 We're not going to add more words. Unless it gets added in lipu Linku in "common" category.
