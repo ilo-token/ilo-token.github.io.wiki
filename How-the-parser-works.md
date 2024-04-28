@@ -80,7 +80,7 @@ One attractive advantage of parser combinator is that it is easy to forgo making
 
 So what is partial parsing and why is it our problem?
 
-Partial parsing is a word that I came up to describe this behavior: Consider the phrases "sina pona a a". We intend this to be parsed as "sina pona (a a)" where these two "a"s are together. However, it is also possible to be parsed as `sina (pona a) a`, where the first "a" emphasizes the "pona" and the second "a" emphasizes the whole sentence. The two "a"s has been partially parsed.
+Partial parsing is a word that I came up to describe a specific behavior. Consider the phrases "sina pona a a". We intend this to be parsed as "sina pona (a a)" where these two "a"s are together. However, it is also possible to be parsed as `sina (pona a) a`, where the first "a" emphasizes the "pona" and the second "a" emphasizes the whole sentence. The two "a"s has been partially parsed.
 
 The parser is very permissive and that's by design! However, we don't want partial parsing in some cases. So instead, the lexer can group words and these grouped words are considered singular in the parser.
 
