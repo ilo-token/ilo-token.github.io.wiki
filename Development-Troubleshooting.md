@@ -44,4 +44,4 @@ Suspect codes: `src/parser-lib.ts`, `src/lexer.ts`, or `src/ast-parser.ts`
 
 Considering `many(parser)` or `all(parser)`, if `parser` can parse nothing, then the two constructions will result in infinite recursion. I'll let you figure it out why that's the case. This happens in the derivative combinators as well: `manyAtLeastOnce` and `allAtLeastOnce`.
 
-If you figure out this is the case. You have to figure out how to remedy this however.
+If you figure out this is the problem, you have to figure out how to remedy this however.
