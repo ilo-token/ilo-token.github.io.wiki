@@ -12,4 +12,4 @@
 ## Guidelines for contributors
 
 - [Guidelines for editing dictionary](Guidelines-for-editing-dictionary)
-- [Development Troubleshooting](Development-Troubleshooting)
+- [Debugging notes](Debugging-notes)
