@@ -73,3 +73,23 @@ Although, since this is an explanation page, we're going to look at it once agai
 ## Defining the parser and combinators
 
 TODO
+
+## Introducing the Lexer
+
+One attractive advantage of parser combinator is that it is easy to forgo making lexer and go straight into making parser itself. This could possibly make our code faster! However, ilo Token needs a lexer. The lexer will group things to avoid partial parsing.
+
+So what is partial parsing and why is it our problem?
+
+Partial parsing is a word that I came up to describe this behavior: Consider the phrases "sina pona a a". We intend this to be parsed as "sina pona (a a)" where these two "a"s are together. However, it is also possible to be parsed as `sina (pona a) a`, where the first "a" emphasizes the "pona" and the second "a" emphasizes the whole sentence. The two "a"s has been partially parsed.
+
+The parser is very permissive and that's by design! However, we don't want partial parsing in some cases. So instead, the lexer can group words and these grouped words are considered singular in the parser.
+
+If we're being pedantic with the terms, this is more than a lexer because it groups tokens or lexemes! But eh... I think this is fine.
+
+## A look into the lexer
+
+TODO
+
+## Uh oh, infinite recursion
+
+This is one major disadvantage of parser combinator, it is easy to introduce infinite recursion and cause stack overflow. Sadly, the only solution here is to meticulously scan the parser and the lexer and find the possible error. The troubleshooting instruction is laid down here TODO link.
