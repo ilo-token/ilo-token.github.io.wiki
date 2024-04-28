@@ -92,4 +92,4 @@ TODO
 
 ## Uh oh, infinite recursion
 
-This is one major disadvantage of parser combinator: It is easy to introduce infinite recursion and cause stack overflow. Sadly, the only solution here is to meticulously scan the parser and the lexer and find the possible error. [The troubleshooting instruction is laid down here](Development-Troubleshooting).
+This is one major disadvantage of parser combinator: It is easy to introduce infinite recursion and cause stack overflow. Sadly, the only solution here is to meticulously scan the parser and the lexer and find the possible error. [The troubleshooting instruction is laid down here](Debugging-notes).
