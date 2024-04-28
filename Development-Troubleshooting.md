@@ -18,7 +18,7 @@ export function many<T, U>(parser: Parser<T, U>): Parser<T, Array<U>> {
 }
 ```
 
-It makes sense for `many` to be recursive since we want `parser` to be parsed multiple times. In fact, this is considerably elegant in functional programming. However, if we look closely, this function never returns because it actually calls itself!
+It makes sense for `many` to be recursive since we want `parser` to be parsed multiple times. In fact, this is considerably elegant in functional programming. However, if we look closely, this function never returns because it always calls itself!
 
 We need to use the `lazy` combinator.
 
