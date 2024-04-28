@@ -1,4 +1,4 @@
-⚠️ Warning: the dictionary is still influx and so is this document. This document might be outdated.
+⚠️ Warning: the dictionary is still influx. This document might be outdated.
 
 ilo Token have a dictionary at `./src/dictionary.ts`. It is like a typical dictionary but it's made for computers to read. Although it should be fairly human readable. The dictionary defines word to word translation of each word.
 
