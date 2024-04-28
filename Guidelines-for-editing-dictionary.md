@@ -4,7 +4,12 @@ The developers of ilo Token welcomes anyone to contribute to the dictionary. jan
 
 Here are the guidelines for editing definition list. It should feel like editing a JSON file! In fact, you don't need to learn programming in order to contribute!
 
-Oh, and one more thing, please contribute to lipu Linku as well!
+## Relationship with lipu Linku
+
+lipu Linku is a popular open source Toki Pona dictionary. You may use this when making definition. This is what I used in early development of ilo Token. Some lipu Linku's definitions are up to date, making it a good source for ilo Token. However, notice the word "some" here, other still relies on pu or ku definitions and may not be up to date. lipu Linku still needs more work. If your contributing to ilo Token's dictionary, please contribute to lipu Linku as well!
+
+Do note that ilo Token's dictionary and lipu Linku are very different to each other and built for different reasons: lipu Linku is a regular dictionary meant for humans while ilo Token's dictionary is meant for computers to construct sentences. ilo Token's dictionary and lipu Linku may diverge on some parts.
+
 
 ## Target Vocabulary
 
