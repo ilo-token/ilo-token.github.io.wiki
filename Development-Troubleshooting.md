@@ -4,7 +4,7 @@ If there are infinite recursion error, these are possible problems:
 
 Suspect codes: `src/parser-lib.ts`, `src/lexer.ts`, or `src/ast-parser.ts`.
 
-Some parser are recursive, some are mutually recursive. Break the infinite recursion by making use of the `lazy` combinator.
+Some parsers are recursive, some are mutually recursive. Break the infinite recursion by making use of the `lazy` combinator.
 
 A good example is the `many` combinator:
 
