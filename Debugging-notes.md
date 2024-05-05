@@ -38,7 +38,7 @@ Now the `many` inside is only called when needed. At most cases, just adding `la
 
 Parsers can be mutually recursive in a complicated way however. Sadly, we have to draw a dependency graph of all functions and put lazy on cycles.
 
-There could be a tool that automatically makes dependency graphs of functions and that allows us to hide nodes so we can focus only on parsers. Again sadly, I can't find a good one at least in VSCode. So far, what I've find doesn't allow us to hide nodes. TODO links
+There could be a tool that automatically makes call graph that allows us to hide nodes so we can focus only on parsers. Again sadly, I can't find a good one at least in VSCode. So far, what I've find doesn't allow us to hide nodes. TODO links
 
 ## Parsing many nothing
 
