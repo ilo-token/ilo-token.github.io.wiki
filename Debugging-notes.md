@@ -36,7 +36,7 @@ export function many<T, U>(parser: Parser<T, U>): Parser<T, Array<U>> {
 
 Now the `many` inside is only called when needed. At most cases, just adding `lazy` is enough. Although there are cases where this is not enough but I don't think this can happen. I'll let you figure it out how it can happen if you're curious.
 
-Parsers can be mutually recursive in a complicated way however. Sadly, we have to draw a dependency graph of all functions and put lazy on cycles.
+Parsers can be mutually recursive in a complicated way however. Sadly, we have to draw a call graph of all functions and put lazy on cycles.
 
 There could be a tool that automatically makes call graph that allows us to hide nodes so we can focus only on parsers. Again sadly, I can't find a good one at least in VSCode. So far, what I've find doesn't allow us to hide nodes. TODO links
 
