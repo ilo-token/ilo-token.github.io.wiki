@@ -6,7 +6,7 @@ ilo Token is particularly permissive and so will only use "Errors" category in t
 
 ## Randomize output order
 
-Exactly what it says, this settings will randomize output order.
+Exactly what it says. When turned on, ilo Token will randomize output order.
 
 ## Singular and plural forms
 
@@ -26,4 +26,4 @@ This allows X ala X constructions to be parsed as series of modifiers e.g. "pona
 
 ## Recognize "anu" as content word
 
-Some people use "anu" as a content word meaning "choose". This settings will recognize this.
+Some people use "anu" as a content word meaning "choose". When turned on, ilo Token will recognize this.
