@@ -3,7 +3,7 @@
 - [FAQ](FAQ)
 - [Changelog](https://github.com/neverRare/ilo-token/blob/master/CHANGELOG.md)
 - [Limitations](Limitations)
-- [Settings Help](Settings-Help)
+- [Settings help](Settings-help)
 
 ## How the codes works
 
