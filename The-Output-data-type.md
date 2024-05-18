@@ -1,4 +1,4 @@
-The [`src/output.md`](https://github.com/ilo-token/ilo-token.github.io/blob/master/src/output.ts) exposes `Output` class. It represents all possible interpretation (or output) of such methods such as parsing, translation, and more. It uses array to represent it all. It also encodes error as a property. Error data types in JavaScript are often thrown but here, it is used as a typical data.
+The [`src/output.md`](https://github.com/ilo-token/ilo-token.github.io/blob/master/src/output.ts) exposes `Output` class. `Output` is simply a wrapper for array data type. However, unlike array, `Output` also encodes error as a property. Error data types in JavaScript are often thrown but here, it is used as a typical data.
 
 We need this to handle vague constructions of Toki Pona. Since many things in Toki Pona could mean many things.
 
@@ -12,6 +12,10 @@ class Output<T> {
 ```
 
 An output is considered to have an error when the array is empty (Empty outputs are also used for initialization). The error property must be supplied if and only if the array is empty. Although this isn't a strict requirement.
+
+## Output is typically flat
+
+TODO
 
 ## Special `Output` types
 
