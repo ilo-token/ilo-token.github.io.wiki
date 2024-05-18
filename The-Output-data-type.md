@@ -1,4 +1,4 @@
-The [`src/output.md`](https://github.com/neverRare/toki-pona-translator/blob/master/src/output.ts) exposes `Output` class. It represents all possible interpretation (or output) of such methods such as parsing, translation, and more. It uses array to represent it all. It also encodes error as a property. Error data types in JavaScript are often thrown but here, it is used as a typical data.
+The [`src/output.md`](https://github.com/ilo-token/ilo-token.github.io/blob/master/src/output.ts) exposes `Output` class. It represents all possible interpretation (or output) of such methods such as parsing, translation, and more. It uses array to represent it all. It also encodes error as a property. Error data types in JavaScript are often thrown but here, it is used as a typical data.
 
 We need this to handle vague constructions of Toki Pona. Since many things in Toki Pona could mean many things.
 

@@ -14,7 +14,7 @@ Parsers are function that takes string (or array of anything or some kind of rea
 
 It is best explained with black box analogy.
 
-![](https://github.com/neverRare/toki-pona-translator/assets/35887047/dd1987c1-0618-4bf3-88ad-d1f961f221ac)
+![](https://github.com/ilo-token/ilo-token.github.io/assets/35887047/dd1987c1-0618-4bf3-88ad-d1f961f221ac)
 
 Parsers can output error, which is essential, but we'll ignore it for now.
 
@@ -22,7 +22,7 @@ Parser combinator are functions that... get this... takes parser, could be as ma
 
 Parser combinator is used to compose parsers. If we have a parser for word and a parser for number. We could make a parser for a sequence of word and number with these two parsers as well as a combinator called "sequence combinator"
 
-![](https://github.com/neverRare/toki-pona-translator/assets/35887047/0647c425-45d4-40b6-949c-cc6e038b7925)
+![](https://github.com/ilo-token/ilo-token.github.io/assets/35887047/0647c425-45d4-40b6-949c-cc6e038b7925)
 
 This allows us to compose parser, starting from small parsers and gradually moving towards larger parsers in a very declarative way.
 
@@ -64,7 +64,7 @@ Typical parser combinator libraries only takes account of having one AST. But we
 
 One difference we're going to make is that parsers will now output multiple data. Each containing what it just parsed as well as the rest of the string. See also: [The Output data type](The-Output-data-type).
 
-![](https://github.com/neverRare/toki-pona-translator/assets/35887047/a9686b04-e3f1-40c8-af30-70b507aa4e06)
+![](https://github.com/ilo-token/ilo-token.github.io/assets/35887047/a9686b04-e3f1-40c8-af30-70b507aa4e06)
 
 This also makes the combinator a lot more complicated. Lucky, once we're done with them, we don't have to look at it once again. That's the beauty of abstraction.
 
