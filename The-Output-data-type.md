@@ -4,10 +4,10 @@ We need this to handle vague constructions of Toki Pona. Since many things in To
 
 ```ts
 class Output<T> {
-    output: Array<T>;
-    error: Array<OutputError>;
+  output: Array<T>;
+  error: Array<OutputError>;
 
-    ...
+  // ...
 }
 ```
 
@@ -34,7 +34,7 @@ With the virtue of functional programming, these are the only three methods used
 
 ```ts
 class Output<T> {
-    ...
+    // ...
 
     map<U>(mapper: (value: T) => U): Output<U> { ... }
     flatMap<U>(mapper: (value: T) => Output<U>): Output<U> { ... }

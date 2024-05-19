@@ -27,7 +27,7 @@ Parser combinator is used to compose parsers. If we have a parser for word and a
 This allows us to compose parser, starting from small parsers and gradually moving towards larger parsers in a very declarative way.
 
 > ### Woah woah woah, I'm confused now
-> 
+>
 > In the context of parser combinator, it's best not to think of parsers as functions but rather its own unique thing. Like how we think of 4 as 4 itself instead of "4 tomatoes" "4 coins" etc. Parsers are its own thing.
 
 ## The three musketeers, I mean, combinators

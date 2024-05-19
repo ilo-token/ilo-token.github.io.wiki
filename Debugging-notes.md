@@ -13,9 +13,8 @@ A good example is the `many` combinator:
 ```ts
 export function many<T, U>(parser: Parser<T, U>): Parser<T, Array<U>> {
   return choice(
-    sequence(parser, many(parser))
-      .map(([first, rest]) => [first, ...rest]),
-    nothing().map(() => []),
+    sequence(parser, many(parser)).map(([first, rest]) => [first, ...rest]),
+    nothing().map(() => [])
   );
 }
 ```
@@ -27,9 +26,11 @@ We need to use the `lazy` combinator.
 ```ts
 export function many<T, U>(parser: Parser<T, U>): Parser<T, Array<U>> {
   return choice(
-    sequence(parser, lazy(() => many(parser)))
-      .map(([first, rest]) => [first, ...rest]),
-    nothing().map(() => []),
+    sequence(
+      parser,
+      lazy(() => many(parser))
+    ).map(([first, rest]) => [first, ...rest]),
+    nothing().map(() => [])
   );
 }
 ```
