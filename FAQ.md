@@ -31,4 +31,4 @@ You can still give it complicated sentences like giving the word so many modifie
 
 ## Why are the default error messages terrible
 
-We prioritized ease of development and left behind the consideration for good error messages. You may turn on telo misikeke error messages in the settings.
+We prioritized ease of development and left behind the consideration for good error messages. You may turn on telo misikeke error messages in the settings, which is a lot better.
