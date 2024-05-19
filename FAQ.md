@@ -28,3 +28,7 @@ You can still give it complicated sentences like giving the word so many modifie
 ## Why is it called "ilo Token"
 
 "Token" is derived from the ISO codes of Toki Pona and English: "tok" and "en". "Token" also happens to be a jargon in parsing, which is fitting.
+
+## Why are the default error messages terrible
+
+We prioritized ease of development and left behind the consideration for good error messages. You may turn on telo misikeke error messages in the settings.
