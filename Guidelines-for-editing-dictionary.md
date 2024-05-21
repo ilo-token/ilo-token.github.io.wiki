@@ -94,9 +94,32 @@ TODO - guidelines for disambiguating the classification of adjective
 
 ## Defining determiners
 
-To ilo Token, determiners and adjectives are different classification.
+To ilo Token, determiners and adjectives are different classification. Determiners acts as limiter instead of modifier.
 
-TODO
+You'll need to specify its classification as well as its grammatical number.
+
+Here's an example: `determiner("few", "quantifier", "plural")`
+
+Here are the classification of determiners:
+
+- `"article"` e.g. "the", "a", and "an"
+- `"demonstrative"` e.g. "that balloon"
+- `"distributive"` e.g. "every balloon"
+- `"interrogative"` e.g. "which balloon"
+- `"possessive"` e.g. "my balloon"
+- `"quantifier"` e.g. "few balloon"
+- `"relative"` (unused)
+
+Numerals like "5" and "7" are technically part of determiners but don't need to specify those as these are handled separately.
+
+TODO: link for more info
+
+And here are the grammatical number which limits the grammatical number of the noun.
+
+- `"zero"` &ndash; Special case of plural
+- `"singular"`
+- `"plural"`
+- `"both"` &ndash; The noun can be in either form
 
 ## Defining verb
 
