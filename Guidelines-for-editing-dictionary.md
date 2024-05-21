@@ -106,7 +106,7 @@ Here are the classification of determiners:
 - `"demonstrative"` e.g. "that balloon"
 - `"distributive"` e.g. "every balloon"
 - `"interrogative"` e.g. "which balloon"
-- `"possessive"` e.g. "my balloon"
+- `"possessive"` (unused, use the [pronoun definition](#defining-pronouns) instead)
 - `"quantifier"` e.g. "few balloon"
 - `"relative"` (unused)
 
@@ -188,11 +188,41 @@ TODO more
 
 ## Defining pronouns
 
-TODO
+`CONTENT_WORD_DEFINITION` will only accept personal pronouns and indefinite pronouns. If the pronoun is a determiner, then use [`determiner`](#defining-determiners) instead, unless it is a possessive personal pronoun. Other kinds of pronouns shall be considered special case.
+
+Defining personal pronoun is a little different. This is because there is no convenience function to use at all.
+
+```json5
+{
+  type: "personal pronoun",
+  singularSubject: "I",
+  singularObject: "me",
+  singularPossessive: "my",
+  pluralSubject: "we",
+  pluralObject: "us",
+  pluralPossessive: "our",
+}
+```
+
+If we look at sina, some are `null`. This is because "you" have no singular form. We only consider the grammatical number and not the semantic number.
+
+```json5
+{
+  type: "personal pronoun",
+  singularSubject: null,
+  singularObject: null,
+  singularPossessive: null,
+  pluralSubject: "you",
+  pluralObject: "you",
+  pluralPossessive: "your",
+}
+```
+
+For defining indefinite pronouns. We do have another function: `indefinitePronoun`. It's very simple to use: just `indefinitePronoun("everything")`
 
 ## Other definition - Adverbs and interjections
 
-TODO
+Defining adverbs and interjections is as easy as it gets: `adverb("nicely")`; `interjection("hello")`.
 
 ## Ordering of definition
 
