@@ -190,33 +190,36 @@ TODO more
 
 `CONTENT_WORD_DEFINITION` will only accept personal pronouns and indefinite pronouns. If the pronoun is a determiner, then use [`determiner`](#defining-determiners) instead, unless it is a possessive personal pronoun. Other kinds of pronouns shall be considered special case.
 
-Defining personal pronoun is a little different. This is because there is no convenience function to use at all.
+This is how we defined personal pronouns.
 
-```json5
-{
-  type: "personal pronoun",
+<!-- prettier-ignore-start -->
+
+```ts
+personalPronoun({
   singularSubject: "I",
   singularObject: "me",
   singularPossessive: "my",
   pluralSubject: "we",
   pluralObject: "us",
   pluralPossessive: "our",
-}
+})
 ```
 
-If we look at sina, some are `null`. This is because "you" have no singular form. We only consider the grammatical number and not the semantic number.
+<!-- prettier-ignore-end -->
 
-```json5
-{
-  type: "personal pronoun",
-  singularSubject: null,
-  singularObject: null,
-  singularPossessive: null,
+If we look at sina, some are left out. This is because "you" have no singular form. We only consider the grammatical number and not the semantic number.
+
+<!-- prettier-ignore-start -->
+
+```ts
+personalPronoun({
   pluralSubject: "you",
   pluralObject: "you",
   pluralPossessive: "your",
-}
+})
 ```
+
+<!-- prettier-ignore-end -->
 
 For defining indefinite pronouns. We do have another function: `indefinitePronoun`. It's very simple to use: just `indefinitePronoun("everything")`
 
