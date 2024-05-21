@@ -10,30 +10,37 @@ Some parsers are recursive, some are mutually recursive. Break the infinite recu
 
 A good example is the `many` combinator:
 
+<!-- prettier-ignore-start -->
+
 ```ts
 export function many<T, U>(parser: Parser<T, U>): Parser<T, Array<U>> {
   return choice(
-    sequence(parser, many(parser)).map(([first, rest]) => [first, ...rest]),
+    sequence(parser, many(parser))
+      .map(([first, rest]) => [first, ...rest]),
     nothing().map(() => [])
   );
 }
 ```
+
+<!-- prettier-ignore-end -->
 
 It makes sense for `many` to be recursive since we want `parser` to be parsed multiple times. In fact, this is considerably elegant in functional programming. However, if we look closely, this function never returns because it always calls itself!
 
 We need to use the `lazy` combinator.
 
+<!-- prettier-ignore-start -->
+
 ```ts
 export function many<T, U>(parser: Parser<T, U>): Parser<T, Array<U>> {
   return choice(
-    sequence(
-      parser,
-      lazy(() => many(parser))
-    ).map(([first, rest]) => [first, ...rest]),
+    sequence(parser, lazy(() => many(parser)))
+      .map(([first, rest]) => [first, ...rest]),
     nothing().map(() => [])
   );
 }
 ```
+
+<!-- prettier-ignore-end -->
 
 Now the `many` inside is only called when needed. At most cases, just adding `lazy` is enough. Although there are cases where this is not enough. We'll let you figure it out how it can happen if you're curious.
 
