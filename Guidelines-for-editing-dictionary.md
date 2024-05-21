@@ -1,6 +1,6 @@
 ⚠️ Warning: the dictionary is still influx. This document might be outdated.
 
-ilo Token have a dictionary at `./src/dictionary.ts`. It is like a typical dictionary but it's made for computers to read. Although it should be fairly human readable. The dictionary defines word to word translation of each word.
+ilo Token have a dictionary at [`./src/dictionary.ts`](https://github.com/ilo-token/ilo-token.github.io/blob/master/src/dictionary.ts). It is like a typical dictionary but it's made for computers to read. Although it should be fairly human readable. The dictionary defines word to word translation of each word.
 
 The developers of ilo Token welcomes anyone to contribute to the dictionary. jan Koko, one of the developers, felt it is best left to the community. However, this doesn't mean we'll accept your obscure nimisin. We only want to implement what's commonly used.
 
@@ -34,18 +34,21 @@ We recommend taking a look at the code first to get a sense of how they are writ
 In the code, you'll see the following declaration:
 
 ```ts
-export const PARTICLES = ...
-export const SPECIAL_CONTENT_WORD = ...
+export const PARTICLE_DEFINITION = ...
+export const SPECIAL_CONTENT_WORD_DEFINITION = ...
 export const PREPOSITION_DEFINITION = ...
 export const PREVERB_DEFINITION = ...
+export const NUMERAL_DEFINITION = ...
 export const CONTENT_WORD_DEFINITION = ...
 ```
 
-`PARTICLE` defines a list of all particles including semi-particles. The grammatical functions of these particles are defined in the parser.
+`PARTICLE_DEFINITION` defines definition of particles including semi-particles. The parser is responsible for handling particles.
 
-`SPECIAL_CONTENT_WORD` defines a list of content words that have special cases for translating. The special cases are handled within the translator. We prefer to keep this list as minimal as possible. We hate special cases!
+`SPECIAL_CONTENT_WORD_DEFINITION` defines definitions of content word that are considered special cases. The translator is responsible for handling these special cases. We prefer to keep this list as minimal as possible. We hate special cases!
 
-`PREPOSITION_DEFINITION` and `PREVERB_DEFINITION` defines word to word translation for preposition and preverb respectively.
+The definitions found in `PARTICLE_DEFINITION` and `SPECIAL_CONTENT_WORD_DEFINITION` aren't actually used much by the translator. These are only used when the user inputs a single word, in which case ilo Token would act like a dictionary.
+
+`PREPOSITION_DEFINITION`, `PREVERB_DEFINITION`, and `NUMERAL_DEFINITION` defines word to word translation for preposition, preverb, and numeral respectively. `PREVERB_DEFINITION` is currently empty as we still figure out how to translate preverbs.
 
 And finally, `CONTENT_WORD_DEFINITION` defines word to word translation of content words which follows a generalized way of translating. We prefer to keep things as general as possible!
 
@@ -53,7 +56,7 @@ Sorry for screaming! This is the convention for defining global constants.
 
 ## Adding comments
 
-This is a way to tell computers "just ignore what I've written here". In our code, it is denoted by double slash `//`. This is useful for disabling pieces of codes as well as writing notes meant for contributors instead of computers.
+This is a way to tell computers "just ignore what I've written here". In our code, it is denoted by double slash `//`. Whatever followed by `//` are ignored. This is useful for disabling pieces of codes as well as writing notes meant for contributors instead of computers.
 
 You may find a couple of comments in the code.
 
@@ -89,9 +92,9 @@ Here are the classification for adjectives. **These are not final and are subjec
 
 TODO - guidelines for disambiguating the classification of adjective
 
-## Defining determiners and numerals
+## Defining determiners
 
-To ilo Token, determiners and adjectives are all different classification. Numerals are part of determiner.
+To ilo Token, determiners and adjectives are different classification.
 
 TODO
 
@@ -105,7 +108,11 @@ TODO
 
 TODO
 
-## Other definition - Adverbs, interjections and personal pronouns
+## Defining personal pronouns
+
+TODO
+
+## Other definition - Adverbs, interjections, and indefinite pronouns
 
 TODO
 
@@ -124,11 +131,5 @@ ilo Token automatically expands the dictionary:
 TODO
 
 ## Avoiding ambiguous definitions
-
-TODO
-
-## Using Linku
-
-<https://github.com/lipu-linku/sona/blob/main/words/translations/eng/definitions.toml>
 
 TODO
