@@ -177,7 +177,14 @@ intransitiveVerb({
 
 ## Defining phrases
 
-TODO
+Sometimes, words translates into phrases. We have these functions for that!
+
+- `adjectiveNounPhrase`
+- `adverbAdjectivePhrase`
+- `compoundAdjective`
+- `verbObjectPhrase`
+
+TODO more
 
 ## Defining pronouns
 
