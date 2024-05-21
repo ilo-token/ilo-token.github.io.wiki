@@ -179,11 +179,11 @@ intransitiveVerb({
 
 TODO
 
-## Defining personal pronouns
+## Defining pronouns
 
 TODO
 
-## Other definition - Adverbs, interjections, and indefinite pronouns
+## Other definition - Adverbs and interjections
 
 TODO
 
