@@ -125,7 +125,55 @@ And here are the grammatical number which limits the grammatical number of the n
 
 Defining verb is a little complicated. We care about its present, past, past participle, and present participle forms (we call present participle "gerund"). We also care about whether it is transitive or not as well as which preposition it uses if it is transitive.
 
-TODO
+There are two functions for this: `verb` and `intransitiveVerb`. `verb` is for transitive verbs.
+
+The most basic use of `verb` is like this: `verb("trade(d)", "trading")`. This assumes the past participle form is the same as the past form.
+
+If you need to define a different past participle form. You'll have to use more complex definition:
+
+<!-- prettier-ignore-start -->
+
+```ts
+verb({
+  presentPast: "choose/chose",
+  pastParticiple: "chosen",
+  gerund: "choosing",
+})
+```
+
+<!-- prettier-ignore-end -->
+
+You may also use the complex form to define what preposition to use if the original text have an object.
+
+<!-- prettier-ignore-start -->
+
+```ts
+verb({
+  presentPast: "communicate(d)",
+  gerund: "communicating",
+  usePreposition: "about",
+})
+```
+
+<!-- prettier-ignore-end -->
+
+Don't get confused, "communicate" in this case aren't actually transitive in English. But we're considering it as transitive as the original word "toki" can take an object. So we're bending the definition of "transitive"... or let's just say we're just careful with words, we call it `verb`, not `transitiveVerb`.
+
+Defining intransitive verb is very similar to how you define transitive verb, only that you can't define preposition.
+
+<!-- prettier-ignore-start -->
+
+```ts
+intransitiveVerb("walk(ed)", "walking")
+// or
+intransitiveVerb({
+  presentPast: "fly/flew",
+  pastParticiple: "flown",
+  gerund: "flying",
+})
+```
+
+<!-- prettier-ignore-end -->
 
 ## Defining phrases
 
