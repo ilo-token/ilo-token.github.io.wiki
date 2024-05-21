@@ -64,7 +64,7 @@ You may find a couple of comments in the code.
 
 Take a peek inside `CONTENT_WORD_DEFINITION` and you'll see each definition is categorized by which part of speech it is in English
 
-## Defining noun
+## Defining nouns
 
 Use the function `noun`, `singularNoun` and `pluralNoun` to define noun. With noun, you have to provide singular and plural forms by using parenthesis or slash. Use parenthesis if the plural form is a simple addition of few letters and use slash if it's more than that. Use `singularNoun` or `pluralNoun` if such word doesn't have sensible singular or plural form respectively.
 
@@ -73,7 +73,7 @@ Use the function `noun`, `singularNoun` and `pluralNoun` to define noun. With no
 - `singularNoun("liquid")` &ndash; noun with no sensible plural form
 - `pluralNoun("savings")` &ndash; noun with no sensible singular form
 
-## Defining adjective
+## Defining adjectives
 
 Use the `adjective` function to define adjective. You'll need to classify what kind of adjective it is which is needed for reordering chains of adjectives. [Apparently, it's "Big Red Balloon" and not "Red Big Balloon"](https://youtu.be/mTm1tJYr5_M)
 
@@ -121,13 +121,13 @@ And here are the grammatical number which limits the grammatical number of the n
 - `"plural"`
 - `"both"` &ndash; The noun can be in either form
 
-## Defining verb
+## Defining verbs
 
 Defining verb is a little complicated. We care about its present, past, past participle, and present participle forms (we call present participle "gerund"). We also care about whether it is transitive or not as well as which preposition it uses if it is transitive.
 
 There are two functions for this: `verb` and `intransitiveVerb`. `verb` is for transitive verbs.
 
-The most basic use of `verb` is like this: `verb("trade(d)", "trading")`. This assumes the past participle form is the same as the past form.
+The most basic use of `verb` is like this: `verb("trade(d)", "trading")`. You may use parenthesis or slash much like in [noun](#defining-nouns). This assumes the past participle form is the same as the past form.
 
 If you need to define a different past participle form. You'll have to use more complex definition:
 
@@ -227,7 +227,7 @@ For defining indefinite pronouns. We do have another function: `indefinitePronou
 
 Defining adverbs and interjections is as easy as it gets: `adverb("nicely")`; `interjection("hello")`.
 
-## Ordering of definition
+## Ordering of definitions
 
 TODO
 
