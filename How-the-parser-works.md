@@ -1,8 +1,8 @@
 This is our problem: We need a parser that takes Toki Pona sentence and makes AST out of it. The parser must take account all the possibilities of how the sentence is going to be parsed: That "tawa" could be a preposition, or maybe it could be a modifier.
 
-There are many ways to approach this problem. One problem we have is we can't use external libraries, many parsing libraries only takes account of making just one AST, we need more than one. So we can only handwrite our own parser or handwrite a library and use it. I've chosen the latter. We need some flexibilities that the libraries provides.
+There are many ways to approach this problem. One problem we have is we can't use external libraries, many parsing libraries only takes account of making just one AST, we need more than one. So we can only handwrite our own parser or handwrite a library and use it. We need some flexibilities that the libraries provides so the latter option was chosen.
 
-So, what kind of library? I've opted to making parser combinator, a very nice way to compose parser.
+So, what kind of library? We've opted to making parser combinator, a very nice way to compose parser.
 
 ## What is parser combinator?
 
@@ -80,11 +80,11 @@ One attractive advantage of parser combinator is that it is easy to forgo making
 
 So what is partial parsing and why is it our problem?
 
-Partial parsing is a word that I came up to describe a specific behavior. Consider the phrases "sina pona a a". We intend this to be parsed as "sina pona (a a)" where these two "a"s are together. However, it is also possible to be parsed as "sina (pona a) a", where the first "a" emphasizes the "pona" and the second "a" emphasizes the whole sentence. The two "a"s has been partially parsed.
+Partial parsing is a word that we came up to describe a specific behavior. Consider the phrases "sina pona a a". We intend this to be parsed as "sina pona (a a)" where these two "a"s are together. However, it is also possible to be parsed as "sina (pona a) a", where the first "a" emphasizes the "pona" and the second "a" emphasizes the whole sentence. The two "a"s has been partially parsed.
 
 The parser is very permissive and that's by design! However, we don't want partial parsing in some cases. So instead, the lexer can group words and these grouped words are considered singular in the parser.
 
-If we're being pedantic with the terms, this is more than a lexer because it groups tokens or lexemes! But eh... I think this is fine.
+If we're being pedantic with the terms, this is more than a lexer because it groups tokens or lexemes! But eh... this is probably fine.
 
 ## A look into the lexer
 

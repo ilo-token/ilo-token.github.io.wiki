@@ -8,7 +8,7 @@ Here are the guidelines for editing definition list. It should feel like editing
 
 ## Relationship with lipu Linku
 
-[lipu Linku](https://linku.la/) is a popular open source Toki Pona dictionary. You may use this when making definition. This is what I used in early development of ilo Token. Some lipu Linku's definitions are up to date, making it a good source for ilo Token. However, notice the word "some" here, other still relies on pu or ku definitions and may not be up to date. lipu Linku still needs more work. If your contributing to ilo Token's dictionary, please contribute to lipu Linku as well!
+[lipu Linku](https://linku.la/) is a popular open source Toki Pona dictionary. You may use this when making definition. This is what jan Koko used in early development of ilo Token. Some lipu Linku's definitions are up to date, making it a good source for ilo Token. However, notice the word "some" here, other still relies on pu or ku definitions and may not be up to date. lipu Linku still needs more work. If your contributing to ilo Token's dictionary, please contribute to lipu Linku as well!
 
 [lipu Linku uses Crowdin for contribution](https://linku.crowdin.com/nimi-linku).
 
