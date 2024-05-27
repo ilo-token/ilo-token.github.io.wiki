@@ -13,8 +13,9 @@
 
 ## Guidelines for contributors
 
-- [Readme &ndash; Build instruction and other information about the source code](https://github.com/ilo-token/ilo-token.github.io/blob/master/README.md)
+- [Readme &ndash; Build instruction](https://github.com/ilo-token/ilo-token.github.io/blob/master/README.md)
 - [Contributing &ndash; General contributing instruction](https://github.com/ilo-token/ilo-token.github.io/blob/master/CONTRIBUTING.md)
+- [About the source codes and branches](About-the-source-codes-and-branches)
 - [Guidelines for editing dictionary](Guidelines-for-editing-dictionary)
 - [Debugging notes](Debugging-notes)
 
