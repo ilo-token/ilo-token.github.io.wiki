@@ -1,8 +1,6 @@
 ## Use telo misikeke error messages
 
-When turned on, ilo Token will use [telo misikeke](https://telo-misikeke.gitlab.io/) for error messages instead if possible. telo misikeke is an external tool for automatic spelling and grammar checking of toki pona texts.
-
-ilo Token is particularly permissive and so will only use "Errors" category in telo misikeke.
+ilo Token's own error messages are terrible and needs working, and so we borrowed functionality from [telo misikeke](https://telo-misikeke.gitlab.io/). telo misikeke is an external tool for automatic spelling and grammar checking of toki pona texts. When this settings is turned on, ilo Token will use telo misikeke for error messages instead if possible.
 
 ## Randomize output order
 
