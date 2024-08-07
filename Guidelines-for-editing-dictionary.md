@@ -174,6 +174,19 @@ pona:
   good(adj opinion)
 ```
 
+Here are the classification for adjectives. **These are not final and are subject to change.** [These are based on the list found on Wikipedia.](https://en.wikipedia.org/wiki/Adjective#Order)
+
+- `opinion`
+- `size`
+- `physical quality` &ndash; Particularly a visible quality e.g. flat, circular
+- `age`
+- `color`
+- `origin` &ndash; Where it comes from e.g. "land animal" or where it is located e.g. "nearby object"
+- `material` &ndash; Including the property of the material e.g. "hard object"
+- `qualifier` &ndash; Particularly a modifier of compound nouns e.g. "transgender person"
+
+TODO - guidelines for disambiguating the classification of adjective
+
 Adjectives may be followed by adverb.
 
 ```
@@ -189,19 +202,6 @@ linja:
 ```
 
 ilo Token may remove the "and" word when translating: "moku linja" becomes "long flexible food".
-
-Here are the classification for adjectives. **These are not final and are subject to change.** [These are based on the list found on Wikipedia.](https://en.wikipedia.org/wiki/Adjective#Order)
-
-- `opinion`
-- `size`
-- `physical quality` &ndash; Particularly a visible quality e.g. flat, circular
-- `age`
-- `color`
-- `origin` &ndash; Where it comes from e.g. "land animal" or where it is located e.g. "nearby object"
-- `material` &ndash; Including the property of the material e.g. "hard object"
-- `qualifier` &ndash; Particularly a modifier of compound nouns e.g. "transgender person"
-
-TODO - guidelines for disambiguating the classification of adjective
 
 ## Defining determiners
 
