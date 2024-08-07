@@ -1,6 +1,6 @@
 ⚠️ Warning: the dictionary is still influx. This document might be outdated.
 
-ilo Token have a dictionary at [`./src/dictionary.ts`](https://github.com/ilo-token/ilo-token.github.io/blob/master/src/dictionary.ts). It is like a typical dictionary but it's made for computers to read. Although it should be fairly human readable. The dictionary defines word to word translation of each word.
+ilo Token have a dictionary at [`./dictionary/dictionary.ts`](https://github.com/ilo-token/ilo-token.github.io/blob/master/dictionary/dictionary). It is like a typical dictionary but it's made for computers to read. Although it should be fairly human readable. The dictionary defines word to word translation of each word.
 
 The developers of ilo Token welcomes anyone to contribute to the dictionary. jan Koko, one of the developers, felt it is best left to the community. However, this doesn't mean we'll accept your obscure nimisin. We only want to implement what's commonly used.
 
@@ -29,55 +29,108 @@ Once words are added, it shall stay there, so words that has been in "common" ca
 
 ## Code Structure
 
-We recommend taking a look at the code first to get a sense of how they are written down. The most relevant pieces of codes are located above. Few helper functions and type definitions are tucked down below, You'll probably don't need to read those.
+We recommend taking a look at the code first to get a sense of how they are written down. You'll see that it is defined like the following:
 
-In the code, you'll see the following declaration:
+```
+word:
+  definitions;
+  definitions;
 
-```ts
-export const PARTICLE_DEFINITION = ...
-export const SPECIAL_CONTENT_WORD_DEFINITION = ...
-export const PREPOSITION_DEFINITION = ...
-export const PREVERB_DEFINITION = ...
-export const NUMERAL_DEFINITION = ...
-export const CONTENT_WORD_DEFINITION = ...
+another word:
+  definitions;
+  definitions;
 ```
 
-`PARTICLE_DEFINITION` defines definition of particles including semi-particles. The parser is responsible for handling particles.
+Syntax is important, please don't forget the semicolon.
 
-`SPECIAL_CONTENT_WORD_DEFINITION` defines definitions of content word that are considered special cases. The translator is responsible for handling these special cases. We prefer to keep this list as minimal as possible. We hate special cases!
+Sometimes, words are considered synonyms like "ale" and "ali". In these cases, we merge them together:
 
-The definitions found in `PARTICLE_DEFINITION` and `SPECIAL_CONTENT_WORD_DEFINITION` aren't actually used much by the translator. These are only used when the user inputs a single word, in which case ilo Token would act like a dictionary.
+```
+ale, ali:
+  everything(n singular);
+  anything(n singular);
+  entirety(n singular);
+  all(d distributive plural);
+  every(d distributive);
+  completely(av);
+  100(num);
+```
 
-`PREPOSITION_DEFINITION`, `PREVERB_DEFINITION`, and `NUMERAL_DEFINITION` defines word to word translation for preposition, preverb, and numeral respectively. `PREVERB_DEFINITION` is currently empty as we still figure out how to translate preverbs.
+Each definitions are tagged, these roughly corresponds to the English parts of speech but there are few special cases. These tags abbreviated.
 
-And finally, `CONTENT_WORD_DEFINITION` defines word to word translation of content words which follows a generalized way of translating. We prefer to keep things as general as possible!
+Sometimes, definitions may span multiple words making use of multiple tags. This allows us to define complex phrases:
 
-Sorry for screaming! This is the convention for defining global constants.
+```
+olin:
+  have(v) strong(aj opinion) emotional(aj opinion) bond(n singular) with(pp);
+```
+
+And a single tag may span over multiple words. These are considered a single unit.
+
+```
+open:
+  turn on(tra v)
+```
+
+If a definition contains a special symbol, make use of escape notation: simply prepend it with backslash `\`.
+
+```
+pu:
+  interact(v) with(pp) the(d article) Toki Pona\: The Language of Good(aj qualifier) book(n singular);
+```
 
 ## Adding comments
 
-This is a way to tell computers "just ignore what I've written here". In our code, it is denoted by double slash `//`. Whatever followed by `//` are ignored. This is useful for disabling pieces of codes as well as writing notes meant for contributors instead of computers.
+This is a way to tell computers "just ignore what I've written here". In the dictionary, it is denoted by double slash `#`. Whatever followed by `#` are ignored. This is useful for disabling pieces of codes as well as writing notes meant for contributors instead of computers.
 
 You may find a couple of comments in the code.
 
-## Defining content words
-
-Take a peek inside `CONTENT_WORD_DEFINITION` and you'll see each definition is categorized by which part of speech it is in English
-
 ## Defining nouns
 
-Use the function `noun`, `singularNoun` and `pluralNoun` to define noun. With noun, you have to provide singular and plural forms by using parenthesis or slash. Use parenthesis if the plural form is a simple addition of few letters and use slash if it's more than that. Use `singularNoun` or `pluralNoun` if such word doesn't have sensible singular or plural form respectively.
+Use the tag `(n)` to define words. You may also use this for pronouns since pronouns tend to act like a noun. However, don't use `(n)` for personal pronouns.
 
-- `noun("plant(s)")` &ndash; noun with simple plural form
-- `noun("leaf/leaves")` &ndash; noun with more complicated plural form
-- `singularNoun("liquid")` &ndash; noun with no sensible plural form
-- `pluralNoun("savings")` &ndash; noun with no sensible singular form
+```
+kasi:
+  plant(n);
+```
+
+You may add determiners and adjectives before it.
+
+```
+sewi:
+  highest(aj origin) part(n);
+```
+
+ilo Token will automatically apply conjugations e.g. singular and plural forms, but if you wish to force it to be singular only or plural only, add `singular` or `plural` to the tag.
+
+```
+telo:
+  liquid(n singular);
+
+mani:
+  savings(n plural);
+```
+
+In some cases, automatic conjugation can fail, these tends to happen with pronouns. In these cases, you may use slash `/` and manually define the singular and plural forms.
+
+```
+ni:
+  this/these(n);
+  that/those(n);
+
+seme:
+  what/what(n);
+  which/which(n);
+```
 
 ## Defining adjectives
 
-Use the `adjective` function to define adjective. You'll need to classify what kind of adjective it is which is needed for reordering chains of adjectives. [Apparently, it's "Big Red Balloon" and not "Red Big Balloon"](https://youtu.be/mTm1tJYr5_M)
+Use the `(adj)` function to define adjective. You'll need to classify what kind of adjective it is which is needed for reordering chains of adjectives. [Apparently, it's "Big Red Balloon" and not "Red Big Balloon"](https://youtu.be/mTm1tJYr5_M)
 
-Here's an example: `adjective("good", "opinion")`
+```
+pona:
+  good(adj opinion)
+```
 
 Here are the classification for adjectives. **These are not final and are subject to change.** [These are based on the list found on Wikipedia.](https://en.wikipedia.org/wiki/Adjective#Order)
 
@@ -91,6 +144,10 @@ Here are the classification for adjectives. **These are not final and are subjec
 - `"qualifier"` &ndash; Particularly a modifier of compound nouns e.g. "transgender person"
 
 TODO - guidelines for disambiguating the classification of adjective
+
+---
+
+# Everything after this are outdated
 
 ## Defining determiners
 
