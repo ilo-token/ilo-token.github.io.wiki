@@ -79,6 +79,14 @@ pu:
   interact(v) with(pp) the(d article) Toki Pona\: The Language of Good(aj qualifier) book(n singular);
 ```
 
+You may notice some definitions are separated by forward slash `/`. The function of these are dependent on what the tag is but it tends to be for defining different forms or conjugations.
+
+```
+ona:
+  they/them(pn plural);
+  it/it(pn singular);
+```
+
 ## Adding comments
 
 This is a way to tell computers "just ignore what I've written here". In the dictionary, it is denoted by double slash `#`. Whatever followed by `#` are ignored. This is useful for disabling pieces of codes as well as writing notes meant for contributors instead of computers.
@@ -87,7 +95,7 @@ You may find a couple of comments in the code.
 
 ## Defining nouns
 
-Use the tag `(n)` to define nouns. You may also use this for pronouns since pronouns tend to act like a noun. However, don't use `(n)` for personal pronouns.
+Use the tag `(n)` to define nouns. With some exceptions, you may also use this for pronouns since pronouns tend to act like a noun.
 
 ```
 kasi:
@@ -123,6 +131,27 @@ seme:
   which/which(n);
 ```
 
+## Defining personal pronouns
+
+Because personal pronouns has different forms when used as subject or object. We need to define them separately from nouns. Use the tag `(pn)` to define them.
+
+There is no automatic conjugation. Use slashes `/` and define them as follows: singular subject, singular object, plural subject, and then plural object.
+
+```
+mi:
+  I/me/we/us(pn);
+```
+
+Sometimes, pronouns only have a singular form or a plural form. In these cases, include `singular` or `plural` in the tag. You'll only need to write the subject and object form.
+
+```
+ona:
+  they/them(pn plural);
+  it/it(pn singular);
+```
+
+Remember to only consider the grammatical number and not the semantic number: `they/them`, while can refer to a singular person, is always grammatically plural as it always follows `are` when used as a subject.
+
 ## Defining adjectives
 
 Use the `(adj)` tag to define adjective. You'll need to classify what kind of adjective it is which is needed for reordering chains of adjectives. [Apparently, it's "Big Red Balloon" and not "Red Big Balloon"](https://youtu.be/mTm1tJYr5_M)
@@ -134,14 +163,14 @@ pona:
 
 Here are the classification for adjectives. **These are not final and are subject to change.** [These are based on the list found on Wikipedia.](https://en.wikipedia.org/wiki/Adjective#Order)
 
-- `"opinion"`
-- `"size"`
-- `"physical quality"` &ndash; Particularly a visible quality e.g. flat, circular
-- `"age"`
-- `"color"`
-- `"origin"` &ndash; Where it comes from e.g. "land animal" or where it is located e.g. "nearby object"
-- `"material"` &ndash; Including the property of the material e.g. "hard object"
-- `"qualifier"` &ndash; Particularly a modifier of compound nouns e.g. "transgender person"
+- `opinion`
+- `size`
+- `physical quality` &ndash; Particularly a visible quality e.g. flat, circular
+- `age`
+- `color`
+- `origin` &ndash; Where it comes from e.g. "land animal" or where it is located e.g. "nearby object"
+- `material` &ndash; Including the property of the material e.g. "hard object"
+- `qualifier` &ndash; Particularly a modifier of compound nouns e.g. "transgender person"
 
 TODO - guidelines for disambiguating the classification of adjective
 
@@ -242,43 +271,6 @@ Sometimes, words translates into phrases. We have these functions for that!
 - `verbObjectPhrase`
 
 TODO more
-
-## Defining pronouns
-
-`CONTENT_WORD_DEFINITION` will only accept personal pronouns and indefinite pronouns. If the pronoun is a determiner, then use [`determiner`](#defining-determiners) instead, unless it is a possessive personal pronoun. Other kinds of pronouns shall be considered special case.
-
-This is how we defined personal pronouns.
-
-<!-- prettier-ignore-start -->
-
-```ts
-personalPronoun({
-  singularSubject: "I",
-  singularObject: "me",
-  singularPossessive: "my",
-  pluralSubject: "we",
-  pluralObject: "us",
-  pluralPossessive: "our",
-})
-```
-
-<!-- prettier-ignore-end -->
-
-If we look at sina, some are left out. This is because "you" have no singular form. We only consider the grammatical number and not the semantic number.
-
-<!-- prettier-ignore-start -->
-
-```ts
-personalPronoun({
-  pluralSubject: "you",
-  pluralObject: "you",
-  pluralPossessive: "your",
-})
-```
-
-<!-- prettier-ignore-end -->
-
-For defining indefinite pronouns. We do have another function: `indefinitePronoun`. It's very simple to use: just `indefinitePronoun("everything")`
 
 ## Other definition - Adverbs and interjections
 
