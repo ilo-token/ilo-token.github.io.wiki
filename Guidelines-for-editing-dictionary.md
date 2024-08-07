@@ -201,7 +201,7 @@ linja:
   long(aj size) and(c) flexible(aj material);
 ```
 
-ilo Token may remove the "and" word when translating: "moku linja" becomes "long flexible food".
+ilo Token may remove the word "and" when translating: "moku linja" becomes "long flexible food".
 
 ## Defining determiners
 
