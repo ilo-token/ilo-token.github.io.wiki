@@ -89,7 +89,7 @@ ona:
 
 ## Adding comments
 
-This is a way to tell computers "just ignore what I've written here". In the dictionary, it is denoted by double slash `#`. Whatever followed by `#` are ignored. This is useful for disabling pieces of codes as well as writing notes meant for contributors instead of computers.
+This is a way to tell computers "just ignore what I've written here". In the dictionary, it is denoted by hash sign `#`. Whatever followed by `#` are ignored. This is useful for disabling pieces of codes as well as writing notes meant for contributors instead of computers.
 
 You may find a couple of comments in the code.
 
@@ -158,6 +158,8 @@ ona:
   they/them(pn plural);
   it/it(pn singular);
 ```
+
+Just an amusing side note: to ilo Token, it is `it/it` not `it/its`.
 
 Remember to only consider the grammatical number and not the semantic number: `they/them`, while can refer to a singular person, is always grammatically plural as it always follows `are` when used as a subject.
 
