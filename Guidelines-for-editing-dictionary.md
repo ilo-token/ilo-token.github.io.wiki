@@ -209,7 +209,7 @@ Use the tag `(d)`. You'll need to specify its classification:
 
 ```
 ale, ali:
-  every(d distributive)
+  every(d distributive);
 ```
 
 Here are the classification of determiners:
@@ -228,7 +228,7 @@ Sometimes, determiners limits what grammatical number the noun can be. In these 
 
 ```
 ale, ali:
-  all(d distributive plural)
+  all(d distributive plural);
 ```
 
 The determiner "all" forces the noun to be plural e.g. "all apples".
@@ -258,7 +258,7 @@ Use the tag `(num)`.
 
 ```
 luka:
-  5(num)
+  5(num);
 ```
 
 ---
