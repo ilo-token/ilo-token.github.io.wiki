@@ -87,7 +87,7 @@ You may find a couple of comments in the code.
 
 ## Defining nouns
 
-Use the tag `(n)` to define words. You may also use this for pronouns since pronouns tend to act like a noun. However, don't use `(n)` for personal pronouns.
+Use the tag `(n)` to define nouns. You may also use this for pronouns since pronouns tend to act like a noun. However, don't use `(n)` for personal pronouns.
 
 ```
 kasi:
@@ -111,7 +111,7 @@ mani:
   savings(n plural);
 ```
 
-In some cases, automatic conjugation can fail, these tends to happen with pronouns. In these cases, you may use slash `/` and manually define the singular and plural forms.
+In some cases, automatic conjugation can fail, these tends to happen with pronouns. In these cases, you may use slash `/` and manually define the singular and plural forms, or simply limit it as singular only or plural only as explained above.
 
 ```
 ni:
