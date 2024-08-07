@@ -254,7 +254,7 @@ ni:
 
 ## Defining numerals
 
-Numerals are technically part of determiner or noun. But since numbers in toki pona has interesting grammatical functions, numerals are defined separately. Remember these are for _exact_ numbers. For words describing a rough number e.g. "few", "many", [use determiner](#defining-determiners) instead.
+Numerals are technically part of determiner or noun. But since numbers in toki pona has interesting grammatical functions, numerals are defined separately. Remember these are for _exact_ numbers, like actual integers. For words describing a rough number e.g. "few", "many", [use determiner](#defining-determiners) instead.
 
 Use the tag `(num)`.
 
