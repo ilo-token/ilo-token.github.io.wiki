@@ -109,6 +109,15 @@ sewi:
   highest(aj origin) part(n);
 ```
 
+Adjectives before nouns may not be compounded. Just removing the `and` is a good work around.
+
+```
+palisa:
+  long(aj size) and(c) hard(aj material) thing(n); # bad
+
+  long(aj size) hard(aj material) thing(n); # good
+```
+
 ilo Token will automatically apply conjugations e.g. singular and plural forms, but if you wish to force it to be singular only or plural only, add `singular` or `plural` to the tag.
 
 ```
@@ -152,6 +161,8 @@ ona:
 
 Remember to only consider the grammatical number and not the semantic number: `they/them`, while can refer to a singular person, is always grammatically plural as it always follows `are` when used as a subject.
 
+Remember to define possessives as well, these are [determiners](#defining-determiners).
+
 ## Defining adjectives
 
 Use the `(adj)` tag to define adjective. You'll need to classify what kind of adjective it is which is needed for reordering chains of adjectives. [Apparently, it's "Big Red Balloon" and not "Red Big Balloon"](https://youtu.be/mTm1tJYr5_M)
@@ -160,6 +171,22 @@ Use the `(adj)` tag to define adjective. You'll need to classify what kind of ad
 pona:
   good(adj opinion)
 ```
+
+Adjectives may be followed by adverb.
+
+```
+jelo:
+  lime(av) yellow(aj color);
+```
+
+Adjectives may be compounded using `and(c)`. This form is currently limited: there can't be adverbs; there can't be more than 2 adjectives; and there can't be conjunctions other than "and". If lifting these limitations is needed please open an issue and tell why.
+
+```
+linja:
+  long(aj size) and(c) flexible(aj material);
+```
+
+ilo Token may remove the "and" word when translating: "moku linja" becomes "long flexible food".
 
 Here are the classification for adjectives. **These are not final and are subject to change.** [These are based on the list found on Wikipedia.](https://en.wikipedia.org/wiki/Adjective#Order)
 
@@ -174,38 +201,69 @@ Here are the classification for adjectives. **These are not final and are subjec
 
 TODO - guidelines for disambiguating the classification of adjective
 
----
-
-# Everything after this are outdated
-
 ## Defining determiners
 
 To ilo Token, determiners and adjectives are different classification. Determiners acts as limiter instead of modifier.
 
-You'll need to specify its classification as well as its grammatical number.
+Use the tag `(d)`. You'll need to specify its classification:
 
-Here's an example: `determiner("few", "quantifier", "plural")`
+```
+ale, ali:
+  every(d distributive)
+```
 
 Here are the classification of determiners:
 
-- `"article"` e.g. "the", "a", and "an"
-- `"demonstrative"` e.g. "that balloon"
-- `"distributive"` e.g. "every balloon"
-- `"interrogative"` e.g. "which balloon"
-- `"possessive"` (unused, use the [pronoun definition](#defining-pronouns) instead)
-- `"quantifier"` e.g. "few balloon"
-- `"relative"` (unused)
-
-Numerals like "5" and "7" are technically part of determiners but don't need to specify those as these are handled separately.
+- `article` e.g. "the", "a", and "an"
+- `demonstrative` e.g. "that balloon"
+- `distributive` e.g. "every balloon"
+- `interrogative` e.g. "which balloon"
+- `possessive` e.g. "my balloon"
+- `quantifier` e.g. "few balloons"
+- `relative` (unused)
 
 TODO: link for more info
 
-And here are the grammatical number which limits the grammatical number of the noun.
+Sometimes, determiners limits what grammatical number the noun can be. In these cases, define them inside the tag as well using keywords `singular` or `plural` after the determiner classification.
 
-- `"zero"` &ndash; Special case of plural
-- `"singular"`
-- `"plural"`
-- `"both"` &ndash; The noun can be in either form
+```
+ale, ali:
+  all(d distributive plural)
+```
+
+The determiner "all" forces the noun to be plural e.g. "all apples".
+
+Remember to only consider the grammatical number:
+
+```
+ala:
+  no(d quantifier plural);
+```
+
+Giving an example noun for an explanation: "no apples", while this refers to 0 apples, it is grammatically plural by its form.
+
+Sometimes, determiners _itself_ has singular or plural forms. In these cases, use slash `/`. There is no automatic conjugation for this.
+
+```
+ni:
+  this/these(d demonstrative);
+  that/those(d demonstrative);
+```
+
+## Defining numerals
+
+Numerals are technically part of determiner or noun. But since numbers in toki pona has interesting grammatical functions, numerals are defined separately. Remember these are for _exact_ numbers. For words describing a rough number e.g. "few", "many", [use determiner](#defining-determiners) instead.
+
+Use the tag `(num)`.
+
+```
+luka:
+  5(num)
+```
+
+---
+
+# Everything after this are outdated
 
 ## Defining verbs
 
@@ -265,9 +323,6 @@ intransitiveVerb({
 
 Sometimes, words translates into phrases. We have these functions for that!
 
-- `adjectiveNounPhrase`
-- `adverbAdjectivePhrase`
-- `compoundAdjective`
 - `verbObjectPhrase`
 
 TODO more
