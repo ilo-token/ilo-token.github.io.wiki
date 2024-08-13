@@ -22,6 +22,6 @@ This allows X ala X constructions to be parsed as series of modifiers e.g. "pona
 
 -->
 
-## Recognize "anu" as content word
+<!-- ## Recognize "anu" as content word
 
-Some people use "anu" as a content word meaning "choose". When turned on, ilo Token will recognize this.
+Some people use "anu" as a content word meaning "choose". When turned on, ilo Token will recognize this. -->
