@@ -1,6 +1,6 @@
 ## Use telo misikeke error messages
 
-ilo Token's own error messages are terrible and needs working, and so we borrowed functionality from [telo misikeke](https://telo-misikeke.gitlab.io/). telo misikeke is an external tool for automatic spelling and grammar checking of toki pona texts. When this settings is turned on, ilo Token will use telo misikeke for error messages instead if possible.
+ilo Token's own error messages are terrible and needs working, and so we borrowed functionality from [telo misikeke](https://telo-misikeke.gitlab.io/). telo misikeke is an external tool for automatic spelling and grammar checking of toki pona texts. When this setting is turned on, ilo Token will use telo misikeke for error messages instead if possible.
 
 ## Randomize output order
 
@@ -8,11 +8,17 @@ Exactly what it says. When turned on, ilo Token will randomize output order.
 
 ## Singular and plural forms
 
-TODO
+ilo Token will by default display both singular and plural forms of nouns if possible. This may clutter the output so alternative options exists:
+
+- Condensed &ndash; This will condense singular and plural form using parentheses or slashes like this: "food(s)", "leaf/leaves"
+- Show singular only &ndash; This will only display singular forms.
 
 ## Verb tenses
 
-TODO
+This setting is similar to previous setting but this applies to verbs and its tenses. By default, ilo Token will display simple past, simple present, and simple future tenses of verb. This could make the output a bit messy so you may choose different options:
+
+- Condensed &ndash; This will condense past, present, and future tenses of the verb into one using parentheses or slashes.
+- Show present only &ndash; This will only display present tense.
 
 <!--
 
