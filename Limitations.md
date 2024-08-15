@@ -9,18 +9,17 @@ The following are unrecognized by the translator. ✏️ means it is a limitatio
 <!-- Don't over-complicate, remove the obvious "no one will do this" limitations as well as nonstandard nasin's -->
 
 - ✏️ Whole sentences, the translator can only translate phrases
-- ✏️ "a" particle
-- ✏️ "pu" content word
 - ✏️ "X ala X" constructions
+- ✏️ "taso" or "kin" as particle
 - Multiple sentences (At most 2 sentences are allowed) [Here's why](FAQ#why-not-translate-multiple-sentences)
-- Non-pu vocabulary ("tonsi" is recognized)
+- Words outside of pu, ku suli, and su
 - Non-widespread Toki Pona additions or "nasin"
 - Quotation
 - Preverb with modifiers other than "ala"
 - Preposition with modifiers other than "ala"
 - Clause\* with both "li" and "o"
 - "kepeken" as headword or modifier
-- "taso" as headword (it can be used as modifier)
+- "taso" or "kin" as headword (it can be used as modifier)
 - "anu" as content word
 - Multiple "pi"
 
