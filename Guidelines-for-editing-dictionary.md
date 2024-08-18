@@ -174,18 +174,20 @@ pona:
   good(adj opinion)
 ```
 
-Here are the classification for adjectives. **These are not final and are subject to change.** [These are based on the list found on Wikipedia.](https://en.wikipedia.org/wiki/Adjective#Order)
+Here are the classification for adjectives and will be ordered from left to right. [These are based on the list found on Wikipedia.](https://en.wikipedia.org/wiki/Adjective#Order)
 
 - `opinion`
 - `size`
 - `physical quality` &ndash; Particularly a visible quality e.g. flat, circular
 - `age`
 - `color`
-- `origin` &ndash; Where it comes from e.g. "land animal" or where it is located e.g. "nearby object"
+- `origin` &ndash; Where it comes from or where it is located e.g. "nearby object"
 - `material` &ndash; Including the property of the material e.g. "hard object"
 - `qualifier` &ndash; Particularly a modifier of compound nouns e.g. "transgender person"
 
-TODO - guidelines for disambiguating the classification of adjective
+These are just rough categories to aid in sorting adjective and are not set in stone. If new categories are needed, please open a new issue.
+
+Some adjectives may belong in two or more categories, in these cases, test it out. Here's an example: the "land" in "land animal", it can be `origin` or `qualifier`. We'll try it with another adjective whose category is in the middle of `origin` and `qualifier`, let's say "hard" which is `material`. Then we'll test it: "hard land animal" or "land hard animal", the former feels less awkward, and so we can determine "land" in "land animal" is a `qualifier`.
 
 Adjectives may be followed by adverb.
 
@@ -218,13 +220,11 @@ Here are the classification of determiners:
 
 - `article` e.g. "the", "a", and "an"
 - `demonstrative` e.g. "that balloon"
-- `distributive` e.g. "every balloon"
+- `distributive` e.g. "every balloon" or "each balloon"
 - `interrogative` e.g. "which balloon"
 - `possessive` e.g. "my balloon"
-- `quantifier` e.g. "few balloons"
+- `quantifier` e.g. "few balloons" or "many balloons"
 - `relative` (unused)
-
-TODO: link for more info
 
 Sometimes, determiners limits what grammatical number the noun can be. In these cases, define them inside the tag as well using keywords `singular` or `plural` after the determiner classification.
 
