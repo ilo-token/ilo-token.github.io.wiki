@@ -71,8 +71,8 @@ Sometimes, word units are separated by forward slash `/`. The function of these 
 
 ```
 ona:
-  they/them(pn plural);
-  it/it(pn singular);
+  they/them(personal pronoun plural);
+  it/it(personal pronoun singular);
 ```
 
 A tag may contain more information.
