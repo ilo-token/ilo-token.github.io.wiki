@@ -305,7 +305,7 @@ pona:
   nicely(adv);
 
 mu:
-  bark(v);
+  bark(i);
 ```
 
 ## Definition Order
