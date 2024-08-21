@@ -142,21 +142,21 @@ seme:
 
 ## Defining personal pronouns
 
-Because personal pronouns has different forms when used as subject or object. We need to define them separately from nouns. Use the tag `(pn)` to define them.
+Because personal pronouns has different forms when used as subject or object. We need to define them separately from nouns. Use the tag `(personal pronoun)` to define them.
 
 There is no automatic conjugation. Use slashes `/` and define them as follows: singular subject, singular object, plural subject, and then plural object.
 
 ```
 mi:
-  I/me/we/us(pn);
+  I/me/we/us(personal pronoun);
 ```
 
 Sometimes, pronouns only have a singular form or a plural form. In these cases, include `singular` or `plural` in the tag. You'll only need to write the subject and object form.
 
 ```
 ona:
-  they/them(pn plural);
-  it/it(pn singular);
+  they/them(personal pronoun plural);
+  it/it(personal pronoun singular);
 ```
 
 Just an amusing side note: to ilo Token, it is `it/it` not `it/its`.
@@ -262,6 +262,8 @@ Use the tag `(num)`.
 luka:
   5(num);
 ```
+
+Numerals are hard-coded to all pu numerals: "ala", "wan", "tu", "luka", "mute", and "ale" or "ali". If other words have numeral definition, it will be simply ignored. If these pu numerals don't have numeral definition, an error may occur.
 
 ---
 
