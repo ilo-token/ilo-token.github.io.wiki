@@ -8,7 +8,7 @@ Here are the guidelines for editing definition list. It should feel like editing
 
 <!-- ## Relationship with lipu Linku
 
-[lipu Linku](https://linku.la/) is a popular open source Toki Pona dictionary. You may use this when making definition. This is what jan Koko used in early development of ilo Token. Some lipu Linku's definitions are up to date, making it a good source for ilo Token. However, notice the word "some" here, other still relies on pu or ku definitions and may not be up to date. lipu Linku still needs more work. If your contributing to ilo Token's dictionary, please contribute to lipu Linku as well!
+[lipu Linku] is a popular open source Toki Pona dictionary. You may use this when making definition. This is what jan Koko used in early development of ilo Token. Some lipu Linku's definitions are up to date, making it a good source for ilo Token. However, notice the word "some" here, other still relies on pu or ku definitions and may not be up to date. lipu Linku still needs more work. If your contributing to ilo Token's dictionary, please contribute to lipu Linku as well!
 
 [lipu Linku uses Crowdin for contribution](https://linku.crowdin.com/nimi-linku).
 
@@ -297,6 +297,18 @@ luka:
 
 Numerals are hard-coded to all pu numerals: "ala", "wan", "tu", "luka", "mute", and "ale" or "ali". If other words have numeral definition, it will be simply ignored. If these pu numerals don't have numeral definition, an error may occur.
 
+## Definition Order
+
+Order matters, ilo Token will try to use the first definition and output it first, although not always. So please reorder the definitions from most-likely definition to least.
+
+## Avoiding calques and ambiguous definitions
+
+We borrow definitions from [lipu Linku] which itself avoids calques. 
+
+TODO
+
+[lipu Linku]: https://linku.la/
+
 ---
 
 # Everything after this are outdated
@@ -367,10 +379,6 @@ TODO more
 
 Defining adverbs and interjections is as easy as it gets: `adverb("nicely")`; `interjection("hello")`.
 
-## Ordering of definitions
-
-TODO
-
 ## Avoiding duplicates
 
 ilo Token automatically expands the dictionary:
@@ -378,9 +386,5 @@ ilo Token automatically expands the dictionary:
 - ilo Token will use gerund forms of verb to expand noun and adjective definitions. The verb "listen" will also be used as noun "listening" as well as adjective such as in "listening tool".
 - ilo Token will take transitive verbs, take its past participle tense form, and expand the adjective definition. The verb "hunt" will also be used as an adjective such as in "hunted animal".
 - ilo Token will use nouns and suffix it with "-like" and "-related" to expand adjective definition. The noun "bird" will also be used as an adjective "bird-like" or "bird-related"
-
-TODO
-
-## Avoiding ambiguous definitions
 
 TODO
