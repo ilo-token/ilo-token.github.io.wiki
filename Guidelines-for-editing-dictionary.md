@@ -47,39 +47,27 @@ Sometimes, words are considered synonyms like "ale" and "ali". In these cases, w
 
 ```
 ale, ali:
-  everything(n singular);
-  anything(n singular);
-  entirety(n singular);
-  all(d distributive plural);
-  every(d distributive);
-  completely(av);
-  100(num);
+  definitions;
+  definitions;
 ```
 
-Each definitions are tagged, these roughly corresponds to the English parts of speech but there are few special cases. These tags abbreviated.
-
-Sometimes, definitions may span multiple words making use of multiple tags. This allows us to define complex phrases:
+Each definitions may contain any of these: word unit, tag, and placeholder. Consider the following.
 
 ```
-olin:
-  have(v) strong(aj opinion) emotional(aj opinion) bond(n singular) with(pp);
+seli:
+  burn(v) [object];
 ```
 
-And a single tag may span over multiple words. These are considered a single unit.
+`burn` is the word unit, `(v)` is the tag, and `[object]` is the placeholder. Word units and tags always comes together, the tag represents what kind the word is, usually its part of speech. Placeholders represents a place that ilo Token may fill in, although placeholders aren't used much.
+
+A word unit may span multiple words:
 
 ```
-open:
-  turn on(tra v)
+jan:
+  human being(n);
 ```
 
-If a definition contains a special symbol, make use of escape notation: simply prepend it with backslash `\`.
-
-```
-pu:
-  interact(v) with(pp) the(d article) Toki Pona\: The Language of Good(aj qualifier) book(n singular);
-```
-
-You may notice some definitions are separated by forward slash `/`. The function of these are dependent on what the tag is but it tends to be for defining different forms or conjugations.
+Sometimes, word units are separated by forward slash `/`. The function of these are dependent on what the tag is but it tends to be for defining different forms or conjugations.
 
 ```
 ona:
@@ -87,11 +75,45 @@ ona:
   it/it(pn singular);
 ```
 
+A tag may contain more information.
+
+```
+pan:
+  baked(adj qualifier) goods(n plural);
+```
+
+A definition may have multiple word units, tags, and placeholders, forming a phrase.
+
+```
+olin:
+  have(v) strong(adj opinion) emotional(adj opinion) bond(n singular) with(prep) [object];
+```
+
+All of these syntax isn't free-form, it must follow a certain pattern. ilo Token isn't going to magically understand it all. Definitions may be rewritten or simplified in order to fit within the limitations.
+
+"kokosila" for example has to be written like the following, we can't add the "in an environment where Toki Pona is more appropriate" part.
+
+```
+kokosila:
+  speak(v) a(d article singular) non-Toki Pona(adj qualifier) language(n singular);
+```
+
+The patterns are explained further below.
+
 ## Adding comments
 
 This is a way to tell computers "just ignore what I've written here". In the dictionary, it is denoted by hash sign `#`. Whatever followed by `#` are ignored. This is useful for disabling pieces of codes as well as writing notes meant for contributors instead of computers.
 
 You may find a couple of comments in the code.
+
+## Escaping
+
+If a word contains a special symbol, wrap it inside backticks `` ` ``, ilo Token will not include the backticks.
+
+```
+pu:
+  interact(v) with(prep) the(d article) book(n singular) titled(adj) `Toki Pona: The Language of Good`(proper n);
+```
 
 ## Defining nouns
 
@@ -117,6 +139,14 @@ palisa:
 
   long(aj size) hard(aj material) thing(n); # good
 ```
+
+You may add an adjective and proper noun after the noun.
+
+```
+pu:
+  the(d article) book(n) titled(adj) `Toki Pona: The Language of Good`(proper n);
+```
+
 
 ilo Token will automatically apply conjugations e.g. singular and plural forms, but if you wish to force it to be singular only or plural only, add `singular` or `plural` to the tag.
 
@@ -241,6 +271,8 @@ Remember to only consider the grammatical number:
 ala:
   no(d quantifier plural);
 ```
+
+NOTE: this is a bad example, "no apple" is in fact grammatical.
 
 Giving an example noun for an explanation: "no apples", while this refers to 0 apples, it is grammatically plural by its form.
 
