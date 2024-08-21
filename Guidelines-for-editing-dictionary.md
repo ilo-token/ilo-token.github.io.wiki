@@ -147,7 +147,6 @@ pu:
   the(d article) book(n) titled(adj) `Toki Pona: The Language of Good`(proper n);
 ```
 
-
 ilo Token will automatically apply conjugations e.g. singular and plural forms, but if you wish to force it to be singular only or plural only, add `singular` or `plural` to the tag.
 
 ```
@@ -297,13 +296,25 @@ luka:
 
 Numerals are hard-coded to all pu numerals: "ala", "wan", "tu", "luka", "mute", and "ale" or "ali". If other words have numeral definition, it will be simply ignored. If these pu numerals don't have numeral definition, an error may occur.
 
+## Defining adverbs and interjections
+
+Defining adverbs and interjections are as easy as it can get.
+
+```
+pona:
+  nicely(adv);
+
+mu:
+  bark(v);
+```
+
 ## Definition Order
 
 Order matters, ilo Token will try to use the first definition and output it first, although not always. So please reorder the definitions from most-likely definition to least.
 
 ## Avoiding calques and ambiguous definitions
 
-We borrow definitions from [lipu Linku] which itself avoids calques. 
+We borrow definitions from [lipu Linku] which itself avoids calques.
 
 TODO
 
@@ -374,10 +385,6 @@ Sometimes, words translates into phrases. We have these functions for that!
 - `verbObjectPhrase`
 
 TODO more
-
-## Other definition - Adverbs and interjections
-
-Defining adverbs and interjections is as easy as it gets: `adverb("nicely")`; `interjection("hello")`.
 
 ## Avoiding duplicates
 
