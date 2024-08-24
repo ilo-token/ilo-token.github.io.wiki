@@ -75,7 +75,7 @@ ona:
   it/it(personal pronoun singular);
 ```
 
-A tag may contain more information.
+A tag may contain more information which are sometimes needed depending on the tag.
 
 ```
 pan:
