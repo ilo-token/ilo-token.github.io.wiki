@@ -1,3 +1,7 @@
+## Why did you made ilo Token?
+
+I loved the idea of automated Toki Pona analysis or parsers that takes account of its many possible grammatical interpretation. Then another idea clicked: a translator that also takes account of its many possible _semantic_ interpretation. I loved this idea that I have to build it.
+
 ## Why can't it translate from English to Toki Pona?
 
 The translator is rule-based: Meaning before translating, it recognizes the patterns and construction of the Toki Pona text through traditional programming instead of neural networks. This is a lot of effort but it's doable due to the relatively simple rules of Toki Pona.
