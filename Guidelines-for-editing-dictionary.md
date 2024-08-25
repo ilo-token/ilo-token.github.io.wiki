@@ -308,6 +308,12 @@ mu:
   bark(i);
 ```
 
+## Defining fillers
+
+These are hardcoded to "a" and "n". If other words have filler definition, it will be simply ignored. If "a" or "n" don't have filler definition, an error may occur.
+
+TODO
+
 ## Definition Order
 
 Order matters, ilo Token will try to use the first definition and output it first, although not always. So please reorder the definitions from most-likely definition to least.
