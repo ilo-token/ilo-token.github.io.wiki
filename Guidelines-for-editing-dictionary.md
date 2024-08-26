@@ -359,6 +359,15 @@ kepeken:
   by means of(prep) [indirect object];
 ```
 
+## Defining noun-preposition phrase
+
+For example "kili lili" can mean "part of fruit". You may define this kind of definition like the following.
+
+```
+lili:
+  part(n) of(prep) [headword];
+```
+
 ## Defining particle definition
 
 Particles are hardcoded. These are only used in dictionary mode. Use the closest English word that the word can translate to.
