@@ -32,3 +32,11 @@ You can still give it complicated sentences like giving the word so many modifie
 ## Why is it called "ilo Token"
 
 "Token" is derived from the ISO codes of Toki Pona and English: "tok" and "en". "Token" also happens to be a jargon in parsing, which is fitting.
+
+## Why is the logo like that?
+
+![ilo Token logo](https://raw.githubusercontent.com/ilo-token/ilo-token.github.io/master/dist/images/192.png);
+
+It is a simplified representation of a flowchart. ilo Token's processes can be described with a bunch of flowcharts. This highlights ilo Token is rule-based as opposed to using machine learning.
+
+It's purple because it reminds me of ube halaya, one of my favorite foods.
