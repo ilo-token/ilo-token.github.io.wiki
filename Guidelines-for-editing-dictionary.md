@@ -296,9 +296,20 @@ luka:
 
 Numerals are hard-coded to all pu numerals: "ala", "wan", "tu", "luka", "mute", and "ale" or "ali". If other words have numeral definition, it will be simply ignored. If these pu numerals don't have numeral definition, an error may occur.
 
+## Defining adverbs
+
+Defining adverbs are as easy as it can get. Use the tag `(adv)`.
+
+```
+pona:
+  nicely(adv);
+```
+
 ## Defining fillers
 
 These are hardcoded to "a" and "n". If other words have filler definition, it will be simply ignored. If "a" or "n" don't have filler definition, an error may occur.
+
+Use the tag `(f)`.
 
 "a" and "n" are the only words permitted to be lengthened like "aaa" and "nnn". You'll have to provide different lengthening of the definition in a strict pattern.
 
@@ -324,16 +335,13 @@ a:
   ah(f);
 ```
 
-See also [interjection](#defining-adverbs-and-interjections).
+See also [interjection](#defining-interjections).
 
-## Defining adverbs and interjections
+## Defining interjections
 
-Defining adverbs and interjections are as easy as it can get.
+Defining interjections are as easy as it can get. Use the tag `(i)`.
 
 ```
-pona:
-  nicely(adv);
-
 mu:
   bark(i);
 ```
@@ -344,7 +352,7 @@ Don't use interjection for particles "a" and "n", use [filler](#defining-fillers
 
 ## Defining preposition
 
-Toki Pona preposition happens to be translatable into English preposition. Placeholder `[indirect object]` are needed.
+These are for Toki Pona prepositions. Toki Pona preposition happens to be translatable into English preposition. Use the tag `(prep)`. Placeholder `[indirect object]` are needed.
 
 ```
 lon:
@@ -372,7 +380,7 @@ lili:
 
 ## Defining particle definition
 
-Particles are hardcoded. These are only used in dictionary mode. Use the closest English word that the word can translate to.
+These are for defining particles. Although particles are hardcoded. These are only used in dictionary mode. Use the closest English word that the word can translate to. Use the tag `(particle def)`.
 
 ```
 anu:
