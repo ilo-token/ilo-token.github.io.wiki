@@ -3,6 +3,7 @@ The translator can't do the following:
 - Translate English into Toki Pona. [Here's why](FAQ#why-cant-it-translate-from-english-to-toki-pona).
 - Translate possibly lexicalized compounds such as translating "tomo tawa" into "vehicle".
 - Translate Tokiponized proper words into Untokiponized words such as translating "Manka" into "Minecraft".
+- Translate every possible translation of the text: There can be valid interpretation that ilo Token doesn't cover.
 
 The following are unrecognized by the translator. ✏️ means it is a limitation due to being work in progress and it will be lifted soon.
 
