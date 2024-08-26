@@ -340,6 +340,8 @@ mu:
 
 Interjection definitions are only used when the Toki Pona word is used alone or with "a" in the sentence.
 
+Don't use interjection for particles "a" and "n", use [filler](#defining-fillers) instead.
+
 ## Defining preposition
 
 Toki Pona preposition happens to be translatable into English preposition. Placeholder `[indirect object]` are needed.
