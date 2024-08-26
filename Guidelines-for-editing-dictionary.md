@@ -340,6 +340,41 @@ mu:
 
 Interjection definitions are only used when the Toki Pona word is used alone or with "a" in the sentence.
 
+## Defining preposition
+
+Toki Pona preposition happens to be translatable into English preposition. Placeholder `[indirect object]` are needed.
+
+```
+lon:
+  in(prep) [indirect object];
+```
+
+A bit of laziness on my (the developer) part: You may define adjective-preposition phrase as well as nested preposition as a single preposition.
+
+```
+sama:
+  similar to(prep) [indirect object];
+
+kepeken:
+  by means of(prep) [indirect object];
+```
+
+## Defining particle definition
+
+Particles are hardcoded. These are only used in dictionary mode. Use the closest English word that the word can translate to.
+
+```
+anu:
+  or(particle def);
+```
+
+You may instead describe how the word is used, wrap it in square brackets `[]`, you'll have to wrap it in backticks `` ` `` too because square brackets are special characters used for placeholders.
+
+```
+a:
+  `[placed after something for emphasis or emotion]`(particle def);
+```
+
 ## Definition Order
 
 Order matters, ilo Token will try to use the first definition and output it first, although not always. So please reorder the definitions from most-likely definition to least.
