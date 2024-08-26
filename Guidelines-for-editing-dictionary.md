@@ -58,7 +58,7 @@ seli:
   burn(v) [object];
 ```
 
-`burn` is the word unit, `(v)` is the tag, and `[object]` is the placeholder. Word units and tags always comes together, the tag represents what kind the word is, usually its part of speech. Placeholders represents a place that ilo Token may fill in, although placeholders aren't used much.
+`burn` is the word unit, `(v)` is the tag, and `[object]` is the placeholder. Word units and tags always comes together, the tag represents what kind the word is, usually its part of speech. Placeholders represents a place that ilo Token may fill in, although placeholders aren't used much. Placeholders are mainly used to keep the definitions as unambiguous as possible.
 
 A word unit may span multiple words:
 
