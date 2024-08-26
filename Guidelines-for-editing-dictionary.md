@@ -296,6 +296,36 @@ luka:
 
 Numerals are hard-coded to all pu numerals: "ala", "wan", "tu", "luka", "mute", and "ale" or "ali". If other words have numeral definition, it will be simply ignored. If these pu numerals don't have numeral definition, an error may occur.
 
+## Defining fillers
+
+These are hardcoded to "a" and "n". If other words have filler definition, it will be simply ignored. If "a" or "n" don't have filler definition, an error may occur.
+
+"a" and "n" are the only words permitted to be lengthened like "aaa" and "nnn". You'll have to provide different lengthening of the definition in a strict pattern.
+
+```
+a:
+  ah/aah/aaah(f);
+
+n:
+  hm/hmm/hmmm(f);
+```
+
+You may just provide just 2 but we recommend sticking to 3.
+
+```
+a:
+  ah/aah(f);
+```
+
+You may not provide any lengthening at all, these won't be used when "a" or "n" are lengthened.
+
+```
+a:
+  ah(f);
+```
+
+See also [interjection](#defining-adverbs-and-interjections).
+
 ## Defining adverbs and interjections
 
 Defining adverbs and interjections are as easy as it can get.
@@ -308,11 +338,7 @@ mu:
   bark(i);
 ```
 
-## Defining fillers
-
-These are hardcoded to "a" and "n". If other words have filler definition, it will be simply ignored. If "a" or "n" don't have filler definition, an error may occur.
-
-TODO
+Interjection definitions are only used when the Toki Pona word is used alone or with "a" in the sentence.
 
 ## Definition Order
 
