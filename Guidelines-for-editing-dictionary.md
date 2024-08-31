@@ -408,7 +408,7 @@ ilo Token will show many output, and it may be very numerous. To counteract this
 
 ## Using [lipu Linku]
 
-I recommend using [lipu Linku] as a reference. Which itself is very high quality. You may borrow definitions from it. You may deviate from lipu Linku if needed.
+I recommend using [lipu Linku] as a reference. ilo Token is very high quality. You may borrow definitions from it. You may deviate from lipu Linku if needed.
 
 [lipu Linku]: https://linku.la/
 
