@@ -335,6 +335,8 @@ a:
   ah(f);
 ```
 
+Translating "a" to "so" and "a a a" to "hahaha" are hardcoded in the code. You don't need to define them.
+
 See also [interjection](#defining-interjections).
 
 ## Defining interjections
