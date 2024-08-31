@@ -305,6 +305,8 @@ pona:
   nicely(adv);
 ```
 
+Don't add `so(adv)` to the word "a", this is hardcoded instead. `(adv)` definitions are for content words.
+
 ## Defining fillers
 
 These are hardcoded to "a" and "n". If other words have filler definition, it will be simply ignored. If "a" or "n" don't have filler definition, an error may occur.
@@ -335,7 +337,7 @@ a:
   ah(f);
 ```
 
-Translating "a" to "so" and "a a a" to "hahaha" are hardcoded in the code. You don't need to define them.
+Translating "a a a" to "hahaha" is hardcoded in the code. You don't need to define them.
 
 See also [interjection](#defining-interjections).
 
@@ -350,7 +352,7 @@ mu:
 
 Interjection definitions are only used when the Toki Pona word is used alone or with "a" in the sentence.
 
-Don't use interjection for particles "a" and "n", use [filler](#defining-fillers) instead.
+Don't use interjection for particles "a" and "n", use [filler](#defining-fillers) instead. `(i)` definitions are for content words.
 
 ## Defining preposition
 
