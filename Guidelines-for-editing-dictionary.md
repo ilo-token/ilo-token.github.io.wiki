@@ -398,11 +398,17 @@ a:
 
 Order matters, ilo Token will try to use the first definition and output it first, although not always. So please reorder the definitions from most-likely definition to least.
 
-## Avoiding calques and ambiguous definitions
+## Avoiding calques and confusing definitions
 
-We borrow definitions from [lipu Linku] which itself avoids calques.
+We borrow definitions from [lipu Linku] which itself avoids calques. However, we still need to avoid words that _generally_ has multiple meaning that could be confused at. For example, the word "cool", which is simultaneously the word for "lete" and "epiku" which have different meaning, so the word "cool" should be avoided.
 
-TODO
+## Shrinking down definition number
+
+ilo Token will show many output, and it may be very numerous. To counteract this, please reduce the number of definition if possible, try to use words with broad meaning that aligns well with the Toki Pona word.
+
+## Using [lipu Linku]
+
+I recommend using [lipu Linku] as a reference. Which itself is very high quality. You may borrow definitions from it. You may deviate from lipu Linku if needed.
 
 [lipu Linku]: https://linku.la/
 
