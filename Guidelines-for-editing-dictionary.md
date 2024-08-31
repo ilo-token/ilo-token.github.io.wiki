@@ -311,7 +311,7 @@ These are hardcoded to "a" and "n". If other words have filler definition, it wi
 
 Use the tag `(f)`.
 
-"a" and "n" are the only words permitted to be lengthened like "aaa" and "nnn". You'll have to provide different lengthening of the definition in a strict pattern.
+"a" and "n" are the only words permitted to be elongated like "aaa" and "nnn". You'll have to provide different elongation of the definition in a strict pattern: Only one letter can be repeated and it must be in a consistent increasing pattern.
 
 ```
 a:
@@ -321,14 +321,14 @@ n:
   hm/hmm/hmmm(f);
 ```
 
-You may just provide just 2 but we recommend sticking to 3.
+You may just provide just 2 forms but we recommend sticking to 3.
 
 ```
 a:
   ah/aah(f);
 ```
 
-You may not provide any lengthening at all, these won't be used when "a" or "n" are lengthened.
+You may not provide any elongation at all, these won't be used when "a" or "n" are elongated.
 
 ```
 a:
