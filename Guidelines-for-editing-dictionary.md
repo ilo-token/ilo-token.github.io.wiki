@@ -131,7 +131,7 @@ sewi:
   highest(aj origin) part(n);
 ```
 
-Adjectives before nouns may not be compounded. Just removing the `and` is a good work around.
+Adjectives before nouns may not be compounded. Just removing the word `and` is a good work around.
 
 ```
 palisa:
@@ -268,12 +268,12 @@ Remember to only consider the grammatical number:
 
 ```
 ala:
-  no(d quantifier plural);
+  zero(d quantifier plural);
 ```
 
-NOTE: this is a bad example, "no apple" is in fact grammatical.
+Giving an example noun for an explanation: "zero apples", while this refers to zero apples, it is grammatically plural by its form.
 
-Giving an example noun for an explanation: "no apples", while this refers to 0 apples, it is grammatically plural by its form.
+Take note that we are using "zero" as an example here, don't actually use this example. "zero" is better defined as `0(num)` using [numeral definition](#defining-numerals).
 
 Sometimes, determiners _itself_ has singular or plural forms. In these cases, use slash `/`. There is no automatic conjugation for this.
 
@@ -287,7 +287,7 @@ ni:
 
 Numerals are technically part of determiner or noun. But since numbers in toki pona has interesting grammatical functions, numerals are defined separately. Remember these are for _exact_ numbers, like actual integers. For words describing a rough number e.g. "few", "many", [use determiner](#defining-determiners) instead.
 
-Use the tag `(num)`.
+Use the tag `(num)`. Use arabic numerals instead of english word in latin. Use `5`, not `five`.
 
 ```
 luka:
@@ -313,7 +313,7 @@ These are hardcoded to "a" and "n". If other words have filler definition, it wi
 
 Use the tag `(f)`.
 
-"a" and "n" are the only words permitted to be elongated like "aaa" and "nnn". You'll have to provide different elongation of the definition in a strict pattern: Only one letter can be repeated and it must be in a consistent increasing pattern.
+"a" and "n" are the only words permitted to be elongated like "aaa" and "nnn". You'll have to provide different length elongation in a strict pattern: Only one letter can be repeated and it must be in a consistent increasing pattern.
 
 ```
 a:
@@ -363,7 +363,7 @@ lon:
   in(prep) [indirect object];
 ```
 
-A bit of laziness on my (the developer) part: You may define adjective-preposition phrase as well as nested preposition as a single preposition.
+A bit of laziness on the developer's part: You may define adjective-preposition phrase as well as nested preposition as a single preposition.
 
 ```
 sama:
