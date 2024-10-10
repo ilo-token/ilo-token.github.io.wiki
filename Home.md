@@ -4,7 +4,6 @@
 - [Changelog](https://github.com/ilo-token/ilo-token.github.io/blob/master/CHANGELOG.md)
 - [Limitations](Limitations)
 - [Settings help](Settings-help)
-- [nasin pi ilo Token](nasin-pi-ilo-Token)
 
 ## How the codes works
 
