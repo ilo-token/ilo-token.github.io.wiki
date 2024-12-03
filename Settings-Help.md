@@ -17,7 +17,7 @@ ilo Token will by default display many different conjugations if possible. For n
 
 This allows X ala X constructions to be parsed as series of modifiers e.g. "pona ala pona" will be translated as "nicely not good" along with its usual translation "is good?". Such interpretation is rare but possible.
 
-## Allow separate repeated modifier
+## Allow separate repeated modifiers
 
 This is different from reduplication. To ilo Token, in "pona mute mute", "mute mute" counts as a single element, a reduplication, and will simply be translated as a reduplication in English like "very very good".
 
