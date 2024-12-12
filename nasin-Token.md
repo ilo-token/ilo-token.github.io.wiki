@@ -2,9 +2,9 @@ This is a document of ilo Token's own style of Toki Pona. It'll be mainly focuse
 
 ## Uh oh, prescriptivism
 
-ilo Token is inherently prescriptive. It is a bunch of rules, that's how ilo Token is. I tried my best to keep everything as descriptive as possible. ilo Token's limitations are documented. Error messages are "unexpected" instead of "incorrect". However, ilo Token uses telo misikeke for error messages and that is out of our control.
+ilo Token is inherently prescriptive. It is a bunch of rules, that's how ilo Token is. I tried my best to keep everything as descriptive as possible. ilo Token's limitations are documented. Error messages are "unexpected" instead of "incorrect". However, ilo Token also uses telo misikeke for error messages and that is out of our control.
 
-But at its core, ilo Token is composed of a bunch of rules. This document shall describe ilo Token's grammar rules and will never be meant for people to abide to.
+But at its core, ilo Token is composed of a bunch of rules. This document shall describe ilo Token's grammar rules and will never be meant for people to abide to. Don't try to learn Toki Pona with this, you'll be confused.
 
 Just remember these rules can change. You're welcome to challenge ilo Token's nasin for better.
 
