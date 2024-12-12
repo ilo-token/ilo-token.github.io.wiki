@@ -36,7 +36,7 @@ We've came up with an a priori term for this: partial parsing. Partial parsing h
 
 Partial parsing can be very granular. For example "kili luka tu wan", the "luka" can be considered separate from "tu wan", and "tu wan" can be grouped together.
 
-This is how ilo Token parses Toki Pona texts. However this doesn't mean it's going to be translated and shown in the final output. ilo Token avoids multiple number determiner or quantifier determiner, you won't see "5 3 fruits", but you can see "2 singular fruits" since "singular" is an adjective.
+This is how ilo Token parses Toki Pona texts. However this doesn't mean it's going to be translated and shown in the final output. ilo Token avoids multiple numerical determiner or quantifier determiner, you won't see "5 3 fruits", but you can see "2 singular fruits" since "singular" is an adjective.
 
 There are exceptions to partial parsing word unit: X ala X constructions and reduplicated modifiers such as "pona mute mute" aren't partially parsed unless turned on by the settings. Phrases such as "sitelen sitelen" are allowed to be partially parsed since the first "sitelen" is a headword, not a modifier.
 
