@@ -50,4 +50,43 @@ Perhaps this is a bias in jan Koko's part but interpreting X ala X not as an int
 
 Perhaps this is another bias in jan Koko's part. However, the main reason this is disallowed is for reducing output number. It'll be explained later as it'll need further context.
 
+## nasin nanpa pona
+
+ilo Token recognizes [nasin nanpa pona](https://sona.pona.la/wiki/nasin_nanpa_pona). The pu system is recognized as usual. As a recap, the pu system works by adding the numbers:
+
+| Word    | Number |
+| ------- | -----: |
+| ala     |      0 |
+| wan     |      1 |
+| tu      |      2 |
+| luka    |      5 |
+| mute    |     20 |
+| ale/ali |    100 |
+
+So 6 is "luka wan" and 36 is "mute luka luka luka wan".
+
+This isn't one to one. 20 could be "mute" but could also be "luka luka luka luka". This fact is often used for disambiguation.
+
+There is a restriction however: It must be in descending order. So it's "luka wan", but not "wan luka". Restricting the order seems necessary for supporting nasin nanpa pona where order partly matters.
+
+Another restriction is: "ala" can only use to mean 0, it cannot be used for adding. We cannot use "luka ala" to mean 5. This restriction seems obvious but is worth mentioning for completeness.
+
+TODO
+
+For completeness, here's the complete syntax rule in EBNF:
+
+```ebnf
+sub hundred = {"mute"}, {"luka"}, {"tu"}, {"wan"};
+
+non empty sub hundred = sub hundred - "";
+
+ale = "ale" | "ali";
+
+hundredths unit = non empty sub hundred, ale, {ale};
+
+number = "ala"
+       | hundredths unit, {hundredths unit}, sub hundred
+       | {ale}, sub hundred;
+```
+
 ## Phrases
