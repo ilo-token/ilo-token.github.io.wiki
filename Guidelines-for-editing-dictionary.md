@@ -27,6 +27,25 @@ The target vocabulary for ilo Token is:
 
 Once words are added, it shall stay there, so words that has been in "common" category but later moved to lower categories shall stay in ilo Token.
 
+<!--
+
+Here are words with full support. Maintainers are encouraged to implement and maintain these words.
+
+- Words listed in pu.
+- Words listed in nimi ku suli.
+- Words used in su.
+- Words listed in lipu Linku from core to common.
+
+Here are words with partial support:
+
+- Words listed in lipu Linku from uncommon to obscure.
+
+Maintainers aren't obligated to implement nor maintain partially supported words. However, such words are welcome and will be accepted through contribution. Partially supported words won't warrant code changes which is needed for particles, preverbs, and other words with special qualities.
+
+Once a word is added, it shall stay there, unless it moves up from partial support to full support.
+
+-->
+
 ## Code Structure
 
 We recommend taking a look at the code first to get a sense of how they are written down. You'll see that it is defined like the following:
