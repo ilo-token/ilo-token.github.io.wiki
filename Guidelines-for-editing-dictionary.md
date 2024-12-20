@@ -272,7 +272,8 @@ Here are the classification of determiners:
 - `interrogative` e.g. "which balloon"
 - `possessive` e.g. "my balloon"
 - `quantifier` e.g. "few balloons" or "many balloons"
-- `relative` (unused)
+- `negative` e.g. "not balloon"
+- `numeral` e.g. "1 balloon" &ndash; For pu numbers, use [numerals](#defining-numerals) instead
 
 Sometimes, determiners limits what grammatical number the noun can be. In these cases, define them inside the tag as well using keywords `singular` or `plural` after the determiner classification.
 
