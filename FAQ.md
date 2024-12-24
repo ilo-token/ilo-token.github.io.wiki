@@ -35,8 +35,12 @@ You can still give it complicated sentences like giving the word so many modifie
 
 ## Why is the logo like that?
 
-![ilo Token logo](https://raw.githubusercontent.com/ilo-token/ilo-token.github.io/master/dist/images/192.png);
+![ilo Token logo](https://raw.githubusercontent.com/ilo-token/ilo-token.github.io/master/dist/images/192.png)
 
 It is a simplified representation of a flowchart. ilo Token's processes can be described with a bunch of flowcharts. This highlights ilo Token is rule-based as opposed to using machine learning.
 
 It's purple because it reminds me of ube halaya, one of my favorite foods.
+
+## Why is it so slow?
+
+Programming is always about weighing the pros and cons and potentially compromising. We've chosen good maintainability, speedy development, and better translation quality over optimization. Over time we'll develop ilo Token further and it may become faster.
