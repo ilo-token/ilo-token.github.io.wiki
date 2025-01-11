@@ -15,13 +15,13 @@ ilo Token will by default display many different conjugations if possible. For n
 
 ## Allow X ala X partial parsing
 
-This allows X ala X constructions to be parsed as series of modifiers e.g. "pona ala pona" will be translated as "nicely not good" along with its usual translation "is good?". Such interpretation is rare but possible.
+This allows X ala X constructions to be parsed as series of modifiers e.g. "pona ala pona" will be translated as "nicely not good" along with its usual translation "good or not good?". Such interpretation is rare but possible.
 
 ## Allow separate repeated modifiers
 
 This is different from reduplication. To ilo Token, in "pona mute mute", "mute mute" counts as a single element, a reduplication, and will simply be translated as a reduplication in English like "very very good".
 
-If this setting is enabled, repeated modifier can be considered separate so "pona mute mute" can be translated as "many 20 positive qualities". Although this specific translation is filtered out out due to different reason. It is rare to separate repeated modifiers as opposed to considering it as reduplication but it is possible.
+If this setting is enabled, repeated modifier can be considered separate so "pona mute mute" can be translated as "many 20 positive qualities". Although this specific translation is filtered out out due to different reason.
 
 <!--
 ## Recognize "anu" as content word
