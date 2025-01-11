@@ -9,6 +9,7 @@
 
 - [The Output data type](The-output-data-type)
 - [How the parser works](How-the-parser-works)
+- [nasin Token](nasin-Token)
 
 ## Guidelines for contributors
 

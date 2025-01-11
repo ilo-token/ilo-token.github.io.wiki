@@ -1,16 +1,16 @@
 ## Why did you made ilo Token?
 
-I loved the idea of automated Toki Pona analysis or parsers that takes account of many possible grammatical interpretation of the input Toki Pona texts. That "tawa" could be a preposition or a modifier, such tool will output both. Then another idea clicked: a translator that also takes account of its many possible _semantic_ interpretation. Now we're dealing with the meaning of the word itself, that "sike" could mean a circle or a cycle. I loved this idea that I have to build it.
+jan Koko loved the idea of automated Toki Pona analysis or parsers that takes account of many possible grammatical interpretation of the input Toki Pona texts. That "tawa" could be a preposition or a modifier, such tool will output both. Then another idea clicked: a translator that also takes account of its many possible _semantic_ interpretation. Now we're dealing with the meaning of the word itself, that "sike" could mean a circle or a cycle. jan Koko loved this idea that they have to build it.
 
 ## Why can't it translate from English to Toki Pona?
 
-The translator is rule-based: Meaning before translating, it recognizes the patterns and construction of the Toki Pona text through traditional programming instead of neural networks. This is a lot of effort but it's doable due to the relatively simple rules of Toki Pona.
+The translator is rule-based: Meaning before translating, it recognizes the patterns and construction of the Toki Pona text through traditional programming instead of machine learning. This is a lot of effort but it's doable due to the relatively simple rules of Toki Pona.
 
 If we instead start at English and translate it into Toki Pona, now we're dealing with the rules of English, which is very huge and inconsistent.
 
-jan Koko personally think instead of rule-based approach, using neural networks would be preferable for English (or any language) to Toki Pona machine translation. That is, if there's enough data set available. Otherwise, the translation would be inaccurate. There isn't much data set available in Toki Pona because the language is still young. [There are already existing machine learning translators nonetheless][machine learning translators].
+jan Koko personally think instead of rule-based approach, using machine learning would be preferable for English (or any language) to Toki Pona machine translation. That is, if there's enough data set available. Otherwise, the translation would be inaccurate. There isn't much data set available in Toki Pona because the language is still young. [There are already existing machine learning translators nonetheless][machine learning translators].
 
-## Why not use AI/neural networks/machine learning
+## Why not use AI/machine learning/machine learning
 
 When using machine learning, we need huge amount of data set, like a lot. Otherwise, the translation would be very inaccurate. There isn't much data set in Toki Pona because the language is still young. [There are already existing machine learning translators nonetheless][machine learning translators].
 
@@ -23,9 +23,9 @@ The translator is limited to translating at most 2 sentences. There are two reas
 1. The translator considers many ways the original Toki Pona text could be interpreted and outputs multiple results. If it accepts multiple sentences, the output would grow exponentially as there are many sentences.
 2. When the original Toki Pona text spans multiple sentences, it's important to take note of context between sentences, which the translator cannot do. This is the main reason we disallow it.
 
-By allowing 2 sentences, we could translate sentences that uses "ni:".
+By allowing 2 sentences, we could translate sentences that uses "ni:", we could also translate sentences in form "X o, Y" which are technically 2 sentences according to ilo Token.
 
-You can still give it complicated sentences like giving the word so many modifiers or give the sentence so many predicates. We found no reason to limit that. Be careful not to crash the browser however.
+You can still give it complicated sentences like giving the word so many modifiers or give the sentence so many predicates. We found no reason to limit that. However, ilo Token may "give up" on complex sentences as it runs out of possible translation methods. Be careful not to crash the browser as well.
 
 [machine learning translators]: https://sona.pona.la/wiki/Machine_translation#Machine_learning
 
@@ -39,7 +39,7 @@ You can still give it complicated sentences like giving the word so many modifie
 
 It is a simplified representation of a flowchart. ilo Token's processes can be described with a bunch of flowcharts. This highlights ilo Token is rule-based as opposed to using machine learning.
 
-It's purple because it reminds me of ube halaya, one of my favorite foods.
+It's purple because it reminds me of ube halaya, one of jan Koko's favorite foods.
 
 ## Why is it so slow?
 

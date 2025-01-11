@@ -1,7 +1,7 @@
 The translator can't do the following:
 
 - Translate English into Toki Pona. [Here's why](FAQ#why-cant-it-translate-from-english-to-toki-pona).
-- Translate possibly lexicalized compounds such as translating "tomo tawa" into "vehicle".
+- Translate compounds as a whole such as translating "tomo tawa" into "vehicle".
 - Translate Tokiponized proper words into Untokiponized words such as translating "Manka" into "Minecraft".
 - Translate every possible translation of the text: There can be valid interpretation that ilo Token doesn't cover.
 
@@ -27,6 +27,10 @@ The following are unrecognized by the translator. ✏️ means it is a limitatio
 There are even more pedantic limitations listed in the source code: [`src/filter.ts`](https://github.com/ilo-token/ilo-token.github.io/blob/master/src/filter.ts). Some of the limitations might be lifted later.
 
 \*Clause refers to the whole sentence or part of sentence found before and after the "la" particle.
+
+## Disclaimer
+
+ilo Token is not authoritative. The accuracy of translations must always be questioned. Errors doesn't mean the Toki Pona text is invalid. The output translations aren't exhaustive: There can be valid interpretation that ilo Token doesn't cover.
 
 <!--
 ## Recognized Comma Placement
