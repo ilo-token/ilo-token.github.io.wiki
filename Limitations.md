@@ -1,7 +1,7 @@
 The translator can't do the following:
 
 - Translate English into Toki Pona. [Here's why](FAQ#why-cant-it-translate-from-english-to-toki-pona).
-- Translate compounds as a whole such as translating "tomo tawa" into "vehicle".
+- Translate compounds as a whole such as translating "tomo tawa" into "vehicle". [Here's why](FAQ#why-not-translate-compounds-as-one-word).
 - Translate Tokiponized proper words into Untokiponized words such as translating "Manka" into "Minecraft".
 - Translate every possible translation of the text: There can be valid interpretation that ilo Token doesn't cover.
 

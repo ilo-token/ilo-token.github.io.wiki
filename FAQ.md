@@ -44,3 +44,7 @@ It's purple because it reminds me of ube halaya, one of jan Koko's favorite food
 ## Why is it so slow?
 
 Programming is always about weighing the pros and cons and potentially compromising. We've chosen good maintainability, speedy development, and better translation quality over optimization. Over time we'll develop ilo Token further and it may become faster.
+
+## Why not translate compounds as one word?
+
+It's theoretically possible to do this by having compound to word dictionary. However, we didn't do it for two reasons: First, we want to discourage [lexicalization](https://sona.pona.la/wiki/Lexicalization). Second, we don't want to compete with Sonja's Toki Pona Dictionary. If you want compound to word translations, [buy the book](https://www.amazon.com/dp/0978292367/).
