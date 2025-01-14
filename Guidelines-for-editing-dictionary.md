@@ -1,20 +1,20 @@
 ⚠️ Warning: the dictionary is still influx. This document might be outdated.
 
-ilo Token have a [dictionary](https://github.com/ilo-token/ilo-token.github.io/blob/master/dist/dictionary). It is like a typical dictionary but it's made for computers to read. Although it should be fairly human readable. The dictionary defines word to word (or word to phrase) translation of each word.
+ilo Token have a [dictionary]. It is like a typical dictionary but it's made for computers to read. Although it should be fairly human readable. The dictionary defines word to word or word to phrase translation of each word.
 
 The developers of ilo Token welcomes anyone to contribute to the dictionary. jan Koko, one of the developers, felt it is best left to the community. However, this doesn't mean we'll accept your obscure nimisin. We only want to implement what's commonly used.
 
 Here are the guidelines for editing definition list. It should feel like editing a JSON file! In fact, you don't need to learn programming in order to contribute!
 
-<!-- ## Relationship with lipu Linku
+## The Custom Dictionary Editor
 
-[lipu Linku] is a popular open source Toki Pona dictionary. You may use this when making definition. This is what jan Koko used in early development of ilo Token. Some lipu Linku's definitions are up to date, making it a good source for ilo Token. However, notice the word "some" here, other still relies on pu or ku definitions and may not be up to date. lipu Linku still needs more work. If your contributing to ilo Token's dictionary, please contribute to lipu Linku as well!
+The custom dictionary editor enables users to edit the dictionary without needing to use GitHub.
 
-[lipu Linku uses Crowdin for contribution](https://linku.crowdin.com/nimi-linku).
+Any changes applied to the custom dictionary doesn't apply to the default dictionary.
 
-Do note that ilo Token's dictionary and lipu Linku are very different to each other and built for different reasons: lipu Linku is a regular dictionary meant for humans while ilo Token's dictionary is meant for computers to construct sentences. ilo Token's dictionary and lipu Linku may diverge on some parts. -->
+TODO
 
-## Target Vocabulary
+## Target Vocabulary for Default Dictionary
 
 We're not going to add more words. Unless it gets added in lipu Linku in "common" category.
 
@@ -48,7 +48,7 @@ Once a word is added, it shall stay there, unless it moves up from partial suppo
 
 ## Code Structure
 
-We recommend taking a look at the code first to get a sense of how they are written down. You'll see that it is defined like the following:
+We recommend [taking a look at the default dictionary][dictionary] first to get a sense of how they are written down. You'll see that it is defined like the following:
 
 ```
 word:
@@ -435,6 +435,7 @@ ilo Token will show many output, and it may be very numerous. To counteract this
 We recommend using [lipu Linku] as a reference. lipu Linku is very high quality. You may borrow definitions from it. You may deviate from lipu Linku if needed. Consider contributing to lipu Linku as well.
 
 [lipu Linku]: https://linku.la/
+[dictionary]: https://github.com/ilo-token/ilo-token.github.io/blob/master/dist/dictionary
 
 ---
 
