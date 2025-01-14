@@ -435,7 +435,7 @@ ilo Token will show many output, and it may be very numerous. To counteract this
 We recommend using [lipu Linku] as a reference. lipu Linku is very high quality. You may borrow definitions from it. You may deviate from lipu Linku if needed. Consider contributing to lipu Linku as well.
 
 [lipu Linku]: https://linku.la/
-[dictionary]: https://github.com/ilo-token/ilo-token.github.io/blob/master/dist/dictionary
+[dictionary]: https://github.com/ilo-token/ilo-token.github.io/blob/master/dictionary/dictionary
 
 ---
 
