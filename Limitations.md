@@ -12,6 +12,8 @@ The following are unrecognized by the translator. ✏️ means it is a limitatio
 - ✏️ Whole sentences, the translator can only translate phrases
 - ✏️ "X ala X" constructions
 - ✏️ "taso" or "kin" as particle
+- ✏️ "nanpa X la"
+- ✏️ "anu la" or just "anu" then a full sentence
 - Multiple sentences (At most 2 sentences are allowed) [Here's why](FAQ#why-not-translate-multiple-sentences)
 - Words outside of pu, ku suli, and su
 - Non-widespread Toki Pona additions or "nasin"
