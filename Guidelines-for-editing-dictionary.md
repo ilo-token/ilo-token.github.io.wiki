@@ -131,7 +131,7 @@ If a word contains a special symbol, wrap it inside backticks `` ` ``, ilo Token
 
 ```
 pu:
-  interact(v) with(prep) the(d article) book(n singular) titled(adj) `Toki Pona: The Language of Good`(proper n);
+  interact(v) with(prep) the(d article) book(n singular) titled(adj) Toki Pona`:` The Language of Good(proper n);
 ```
 
 ## Defining nouns
@@ -415,7 +415,7 @@ You may instead describe how the word is used, wrap it in square brackets `[]`, 
 
 ```
 a:
-  `[placed after something for emphasis or emotion]`(particle def);
+  `[`placed after something for emphasis or emotion`]`(particle def);
 ```
 
 ## Definition Order
