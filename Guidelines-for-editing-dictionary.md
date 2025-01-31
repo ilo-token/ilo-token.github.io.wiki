@@ -163,9 +163,11 @@ Adjectives before nouns may not be compounded. Just removing the word `and` is a
 
 ```
 palisa:
-  long(adj size) and(c) hard(adj material) thing(n); # bad
+  # bad
+  long(adj size) and(c) hard(adj material) thing(n);
 
-  long(adj size) hard(adj material) thing(n); # good
+  # good
+  long(adj size) hard(adj material) thing(n);
 ```
 
 You may add an adjective and proper noun after the noun.
@@ -185,7 +187,7 @@ mani:
   savings(n plural);
 ```
 
-In some cases, automatic conjugation can fail, these tends to happen with pronouns. In these cases, you may use slash `/` and manually define the singular and plural forms, or simply limit it as singular only or plural only as explained above.
+In some cases, automatic conjugation can fail, these tends to happen with pronouns. In these cases, you may use slash `/` and manually define the singular and plural forms, or limit it as singular only or plural only if needed as explained above.
 
 ```
 ni:
@@ -399,7 +401,7 @@ These are hardcoded to "a" and "n". If other words have filler definition, it wi
 
 Use the tag `(f)`.
 
-"a" and "n" are the only words permitted to be elongated like "aaa" and "nnn". You'll have to provide different length elongation in a strict pattern: Only one letter can be repeated and it must be in a consistent increasing pattern.
+"a" and "n" are the only words permitted to be elongated like "aaa" and "nnn". You'll have to provide different length elongation in a strict pattern: Only one letter can be repeated and it must be in a consistent increasing pattern only increasing by one.
 
 ```
 a:
@@ -426,6 +428,8 @@ a:
 Translating "a a a" to "hahaha" is hardcoded in the code. You don't need to define them.
 
 See also [interjection](#defining-interjections).
+
+For uncommon words such as "wa", consider using [interjection](#defining-interjections) instead. This means it cannot be elongated.
 
 ## Defining interjections
 
