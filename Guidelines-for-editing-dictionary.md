@@ -147,23 +147,23 @@ You may add determiners and adjectives before it.
 
 ```
 sewi:
-  highest(aj origin) part(n);
+  highest(adj origin) part(n);
 ```
 
 Adjectives before nouns may not be compounded. Just removing the word `and` is a good work around.
 
 ```
 palisa:
-  long(aj size) and(c) hard(aj material) thing(n); # bad
+  long(adj size) and(c) hard(adj material) thing(n); # bad
 
-  long(aj size) hard(aj material) thing(n); # good
+  long(adj size) hard(adj material) thing(n); # good
 ```
 
 You may add an adjective and proper noun after the noun.
 
 ```
 pu:
-  the(d article) book(n) titled(adj) `Toki Pona: The Language of Good`(proper n);
+  the(d article) book(n) titled(adj) Toki Pona`:` The Language of Good(n proper);
 ```
 
 ilo Token will automatically apply conjugations e.g. singular and plural forms, but if you wish to force it to be singular only or plural only, add `singular` or `plural` to the tag.
@@ -241,14 +241,14 @@ Adjectives may be followed by adverb.
 
 ```
 jelo:
-  lime(av) yellow(aj color);
+  lime(av) yellow(adj color);
 ```
 
 Adjectives may be compounded using `and(c)`. This form is currently limited: there can't be adverbs; there can't be more than 2 adjectives; and there can't be conjunctions other than "and". If lifting these limitations is needed please open an issue and tell why.
 
 ```
 linja:
-  long(aj size) and(c) flexible(aj material);
+  long(adj size) and(c) flexible(adj material);
 ```
 
 ilo Token may remove the word "and" when translating: "moku linja" becomes "long flexible food".
