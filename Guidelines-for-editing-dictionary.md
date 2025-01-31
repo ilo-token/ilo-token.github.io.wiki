@@ -316,6 +316,63 @@ luka:
 
 Numerals are hardcoded to all pu numerals: "ala", "wan", "tu", "luka", "mute", and "ale" or "ali". If other words have numeral definition, it will be simply ignored. If these pu numerals don't have numeral definition, an error may occur.
 
+If you wish to extend ilo Token with non-pu numerals, use determiner and noun definition instead.
+
+```
+san:
+  3(n singular);
+  3(d numeral plural);
+```
+
+## Defining verbs
+
+Use the tag `(v)` to define verbs.
+
+```
+awen:
+  continue(v);
+```
+
+Verb definitions may come with direct or indirect objects.
+
+```
+musi:
+  have(v) fun(n singular);
+
+ku:
+  interact(v) with(prep) the(d article) Toki Pona(adj qualifier) Dictionary(n singular);
+```
+
+Use the placeholder `[object]` for transitive verbs. You may use prepositions.
+
+```
+ante:
+  change(v) [object];
+
+lukin, oko:
+  look(v) at(prep) [object];
+```
+
+Verb definitions are also used for preverbs. ilo Token supports translating preverbs into linking verbs, finite verbs, and modal verbs. Make sure to use the `[predicate]` placeholder. With finite verb, you can add an English particle.
+
+```
+awen:
+  remain(v linking) [predicate];
+
+alasa:
+  try(v) to(particle) [predicate];
+
+ken:
+  can(v modal) [predicate];
+```
+
+The automatic conjugation may fail. In these cases, provide all the needed conjugations with the following order: present plural or infinitive, present singular, then finally past.
+
+```
+mu:
+  hiss/hisses/hissed(v);
+```
+
 ## Defining adverbs
 
 Defining adverbs are as easy as it can get. Use the tag `(adv)`.
@@ -436,61 +493,3 @@ We recommend using [lipu Linku] as a reference. lipu Linku is very high quality.
 
 [lipu Linku]: https://linku.la/
 [dictionary]: https://github.com/ilo-token/ilo-token.github.io/blob/master/dictionary/dictionary
-
----
-
-# Everything after this are outdated
-
-## Defining verbs
-
-Defining verb is a little complicated. We care about its present, past, past participle, and present participle forms (we call present participle "gerund"). We also care about whether it is transitive or not as well as which preposition it uses if it is transitive.
-
-There are two functions for this: `verb` and `intransitiveVerb`. `verb` is for transitive verbs.
-
-The most basic use of `verb` is like this: `verb("trade(d)", "trading")`. You may use parenthesis or slash much like in [noun](#defining-nouns). This assumes the past participle form is the same as the past form.
-
-If you need to define a different past participle form. You'll have to use more complex definition:
-
-<!-- prettier-ignore-start -->
-
-```ts
-verb({
-  presentPast: "choose/chose",
-  pastParticiple: "chosen",
-  gerund: "choosing",
-})
-```
-
-<!-- prettier-ignore-end -->
-
-You may also use the complex form to define what preposition to use if the original text have an object.
-
-<!-- prettier-ignore-start -->
-
-```ts
-verb({
-  presentPast: "communicate(d)",
-  gerund: "communicating",
-  usePreposition: "about",
-})
-```
-
-<!-- prettier-ignore-end -->
-
-Don't get confused, "communicate" in this case aren't actually transitive in English. But we're considering it as transitive as the original word "toki" can take an object. So we're bending the definition of "transitive"... or let's just say we're just careful with words, we call it `verb`, not `transitiveVerb`.
-
-Defining intransitive verb is very similar to how you define transitive verb, only that you can't define preposition.
-
-<!-- prettier-ignore-start -->
-
-```ts
-intransitiveVerb("walk(ed)", "walking")
-// or
-intransitiveVerb({
-  presentPast: "fly/flew",
-  pastParticiple: "flown",
-  gerund: "flying",
-})
-```
-
-<!-- prettier-ignore-end -->
