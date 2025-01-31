@@ -461,7 +461,7 @@ lili:
 
 ## Defining particle definition
 
-These are for defining particles. Although particles are hardcoded. These are only used in dictionary mode. Use the closest English word that the word can translate to. Use the tag `(particle def)`.
+These are for Toki Pona particles. The functionality of particles are hardcoded and cannot be customized with dictionary alone. These definitions are only used in dictionary mode when ilo Token is queried with a single word. Use the closest English word that the word can translate to. Use the tag `(particle def)`.
 
 ```
 anu:
