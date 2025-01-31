@@ -1,18 +1,12 @@
 ⚠️ Warning: the dictionary is still influx. This document might be outdated.
 
-ilo Token have a [dictionary]. It is like a typical dictionary but it's made for computers to read. Although it should be fairly human readable. The dictionary defines word to word or word to phrase translation of each word.
+ilo Token make use of dictionary. It is like a typical dictionary but it's made for computers to read. Although it should be fairly human readable. The dictionary defines word to word or word to phrase translation of each word.
 
-The developers of ilo Token welcomes anyone to contribute to the dictionary. jan Koko, one of the developers, felt it is best left to the community. However, this doesn't mean we'll accept your obscure nimisin. We only want to implement what's commonly used.
+ilo Token has two dictionaries: default dictionary and custom dictionary.
 
-Here are the guidelines for editing definition list. It should feel like editing a JSON file! In fact, you don't need to learn programming in order to contribute!
+The default dictionary contains definitions that everyone will see. [The default dictionary lives within the source code][default dictionary] and may be changed by anyone through GitHub.
 
-## The Custom Dictionary Editor
-
-The custom dictionary editor enables users to edit the dictionary without needing to use GitHub.
-
-Any changes applied to the custom dictionary doesn't apply to the default dictionary.
-
-TODO
+The custom dictionary lives within the website and is different for everyone. The main purpose of custom dictionary is to be able to customize the dictionary and test it without bothering to use GitHub. Although the custom dictionary can be used to extend ilo Token with more non-pu words. It comes with limitations however.
 
 ## Target Vocabulary for Default Dictionary
 
@@ -46,9 +40,24 @@ Once a word is added, it shall stay there, unless it moves up from partial suppo
 
 -->
 
+## Using the Custom Dictionary
+
+In order to use the custom dictionary, you need to be familiar with the syntax of the dictionary. You can read the syntax guidelines further below.
+
+TODO
+
+## Custom Dictionary Limitations
+
+If you're interested in extending ilo Token with more non-pu words, know that the dictionary is designed only for words in the default dictionary. Some but not all limitations include:
+
+- No more particles such as "alu".
+- With preverbs, your only choice are linking verbs, finite verbs, and modal verbs.
+
+Some words may need workaround to be implemented, this is true for [numerals](#defining-numerals) and [fillers](#defining-fillers).
+
 ## Code Structure
 
-We recommend [taking a look at the default dictionary][dictionary] first to get a sense of how they are written down. You'll see that it is defined like the following:
+We recommend [taking a look at the default dictionary][default dictionary] first to get a sense of how they are written down. You'll see that it is defined like the following:
 
 ```
 word:
@@ -492,4 +501,4 @@ ilo Token will show many output, and it may be very numerous. To counteract this
 We recommend using [lipu Linku] as a reference. lipu Linku is very high quality. You may borrow definitions from it. You may deviate from lipu Linku if needed. Consider contributing to lipu Linku as well.
 
 [lipu Linku]: https://linku.la/
-[dictionary]: https://github.com/ilo-token/ilo-token.github.io/blob/master/dictionary/dictionary
+[default dictionary]: https://github.com/ilo-token/ilo-token.github.io/blob/master/dictionary/dictionary
