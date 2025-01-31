@@ -2,13 +2,13 @@
 
 ilo Token make use of dictionary. It is like a typical dictionary but it's made for computers to read. Although it should be fairly human readable. The dictionary defines word to word or word to phrase translation of each word.
 
-ilo Token has two dictionaries: default dictionary and custom dictionary.
+ilo Token has two dictionaries: global dictionary and custom dictionary.
 
-The default dictionary contains definitions that everyone will see. [The default dictionary lives within the source code][default dictionary] and may be changed by anyone through GitHub.
+The global dictionary contains definitions that everyone will see. [The global dictionary lives within the source code][global dictionary] and may be changed by anyone through GitHub.
 
 The custom dictionary lives within the website and is different for everyone. The main purpose of custom dictionary is to be able to customize the dictionary and test it without bothering to use GitHub. Although the custom dictionary can be used to extend ilo Token with more non-pu words. It comes with limitations however.
 
-## Target Vocabulary for Default Dictionary
+## Target Vocabulary for Global Dictionary
 
 We're not going to add more words. Unless it gets added in lipu Linku in "common" category.
 
@@ -48,7 +48,7 @@ TODO
 
 ## Custom Dictionary Limitations
 
-If you're interested in extending ilo Token with more non-pu words, know that the dictionary is designed only for words in the default dictionary. Some but not all limitations include:
+If you're interested in extending ilo Token with more non-pu words, know that the dictionary is designed only for words in the global dictionary. Some but not all limitations include:
 
 - No more particles such as "alu".
 - With preverbs, your only choice are linking verbs, finite verbs, and modal verbs.
@@ -57,7 +57,7 @@ Some words may need workaround to be implemented, this is true for [numerals](#d
 
 ## Code Structure
 
-We recommend [taking a look at the default dictionary][default dictionary] first to get a sense of how they are written down. You'll see that it is defined like the following:
+We recommend [taking a look at the global dictionary][global dictionary] first to get a sense of how they are written down. You'll see that it is defined like the following:
 
 ```
 word:
@@ -501,4 +501,4 @@ ilo Token will show many output, and it may be very numerous. To counteract this
 We recommend using [lipu Linku] as a reference. lipu Linku is very high quality. You may borrow definitions from it. You may deviate from lipu Linku if needed. Consider contributing to lipu Linku as well.
 
 [lipu Linku]: https://linku.la/
-[default dictionary]: https://github.com/ilo-token/ilo-token.github.io/blob/master/dictionary/dictionary
+[global dictionary]: https://github.com/ilo-token/ilo-token.github.io/blob/master/dictionary/dictionary
