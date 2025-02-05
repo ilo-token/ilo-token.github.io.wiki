@@ -337,11 +337,14 @@ san:
 
 ## Defining verbs
 
-Use the tag `(v)` to define verbs.
+Use the tag `(v)` to define verbs. Verbs may follow particles treating as the two as a singular word.
 
 ```
 awen:
   continue(v);
+
+open:
+  turn on(v) [object];
 ```
 
 Verb definitions may come with direct or indirect objects.
@@ -364,14 +367,14 @@ lukin, oko:
   look(v) at(prep) [object];
 ```
 
-Verb definitions are also used for preverbs. ilo Token supports translating preverbs into linking verbs, finite verbs, and modal verbs. Make sure to use the `[predicate]` placeholder. With finite verb, you can add an English particle.
+Verb definitions are also used for preverbs. ilo Token supports translating preverbs into linking verbs, finite verbs, and modal verbs. Make sure to use the `[predicate]` placeholder.
 
 ```
 awen:
   remain(v linking) [predicate];
 
 alasa:
-  try(v) to(particle) [predicate];
+  try to(v) [predicate];
 
 ken:
   can(v modal) [predicate];
