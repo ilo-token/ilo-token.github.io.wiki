@@ -380,6 +380,8 @@ ken:
   can(v modal) [predicate];
 ```
 
+These preverbial definitions are also used for non-preverbs: "mi alasa" will translate to "I try to".
+
 The automatic conjugation may fail. In these cases, provide all the needed conjugations with the following order: present plural or infinitive, present singular, then finally past.
 
 ```
