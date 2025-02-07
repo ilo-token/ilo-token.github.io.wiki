@@ -4,9 +4,9 @@ ilo Token make use of dictionary. It is like a typical dictionary but it's made 
 
 ilo Token has two dictionaries: global dictionary and custom dictionary.
 
-The global dictionary contains definitions that everyone will see. [The global dictionary lives within the source code][global dictionary] and may be changed by anyone through GitHub.
+The global dictionary contains definitions that everyone will see. [The global dictionary lives within the source code][global dictionary] and may be edited by anyone through GitHub. Of course not all edit e.g. vandalism are welcome.
 
-The custom dictionary lives within the website and is different for everyone. The main purpose of custom dictionary is to be able to customize the dictionary and test it without bothering to use GitHub. Although the custom dictionary can be used to extend ilo Token with more non-pu words. It comes with limitations however.
+The custom dictionary lives within the website and is different for everyone. The main purpose of custom dictionary is to be able to customize the dictionary and test it without bothering to use GitHub. Although the custom dictionary can be used to extend ilo Token with more non-pu words. You can also make ilo Token recognize "anu" as a content word meaning "to choose" or "to decide". It comes with limitations however.
 
 ## Target Vocabulary for Global Dictionary
 
@@ -48,12 +48,12 @@ TODO
 
 ## Custom Dictionary Limitations
 
-If you're interested in extending ilo Token with more non-pu words, know that the dictionary is designed only for words in the global dictionary. Some but not all limitations include:
+If you're interested in extending ilo Token with more non-pu words, know that the dictionary is designed only for words in the global dictionary. Even the global dictionary comes with limitations. Some but not all limitations include:
 
 - No more particles such as "alu".
 - With preverbs, your only choice are linking verbs, finite verbs, and modal verbs.
 
-Some words may need workaround to be implemented, this is true for [numerals](#defining-numerals) and [fillers](#defining-fillers).
+Some words may need workarounds to be implemented, this is true for [numerals](#defining-numerals) and [fillers](#defining-fillers).
 
 ## Code Structure
 
