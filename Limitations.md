@@ -26,7 +26,7 @@ The following are unrecognized by the translator. The pencil emoji ✏️ means 
 - Quotation
 - Preverb with modifiers other than "ala"
 - Preposition with modifiers other than "ala"
-- Clause\* with both "li" and "o"
+- Sentence with both "li" and "o" (if separated by "la", it is fine)
 - "kepeken" as headword or modifier
 - "taso" or "kin" as headword (it can be used as modifier)
 - "anu" as content word
@@ -46,8 +46,6 @@ The following unrecognized elements can be resolved by making use of the [custom
 [custom dictionary]: Guidelines-for-editing-dictionary
 
 There are even more pedantic limitations listed in the source code: [`src/parser/filter.ts`](https://github.com/ilo-token/ilo-token.github.io/blob/master/src/parser/filter.ts). Some of the limitations might be lifted later.
-
-\*Clause refers to the whole sentence or part of sentence found before and after the "la" particle.
 
 ## Disclaimer
 
