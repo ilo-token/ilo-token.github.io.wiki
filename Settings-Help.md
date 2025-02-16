@@ -6,9 +6,13 @@ ilo Token's own error messages are terrible and needs working, and so we borrowe
 
 Exactly what it says. When turned on, ilo Token will randomize output order.
 
+## Multiline input
+
+This enables users to insert newline in the text box by pressing `Enter` with `Ctrl + Enter` for translation. ilo Token will always recognize multiline text regardless of this setting. One can always use `Shift + Enter` to insert newline.
+
 ## Singular and plural forms / Verb tenses
 
-ilo Token will by default display many different conjugations if possible. For nouns, they are singular and plural forms. For verbs, they are simple past, simple present, and simple future. This may clutter the output so alternative options exists:
+ilo Token will by default display many different conjugations if possible. For nouns, these are singular and plural forms. For verbs, these are simple past, simple present, and simple future. This may clutter the output so alternative options exists:
 
 - Condensed &ndash; This will condense different conjugations using parentheses or slashes like this: "food(s)", "leaf/leaves".
 - Show singular only / Show present only &ndash; This will only display singular form or present tense if possible.
@@ -22,9 +26,3 @@ This allows X ala X constructions to be parsed as series of modifiers e.g. "pona
 This is different from reduplication. To ilo Token, in "pona mute mute", "mute mute" counts as a single element, a reduplication, and will simply be translated as a reduplication in English like "very very good".
 
 If this setting is enabled, repeated modifier can be considered separate so "pona mute mute" can be translated as "many 20 positive qualities". Although this specific translation is filtered out out due to different reason.
-
-<!--
-## Recognize "anu" as content word
-
-Some people use "anu" as a content word meaning "choose". When turned on, ilo Token will recognize this.
--->

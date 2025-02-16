@@ -21,25 +21,6 @@ The target vocabulary for ilo Token is:
 
 Once words are added, it shall stay there, so words that has been in "common" category but later moved to lower categories shall stay in ilo Token.
 
-<!--
-
-Here are words with full support. Maintainers are encouraged to implement and maintain these words.
-
-- Words listed in pu.
-- Words listed in nimi ku suli.
-- Words used in su.
-- Words listed in lipu Linku from core to common.
-
-Here are words with partial support:
-
-- Words listed in lipu Linku from uncommon to obscure.
-
-Maintainers aren't obligated to implement nor maintain partially supported words. However, such words are welcome and will be accepted through contribution. Partially supported words won't warrant code changes which is needed for particles, preverbs, and other words with special qualities.
-
-Once a word is added, it shall stay there, unless it moves up from partial support to full support.
-
--->
-
 ## Using the Custom Dictionary
 
 In order to use the custom dictionary, you need to be familiar with the syntax of the dictionary. You can read the syntax guidelines further below.
@@ -57,7 +38,7 @@ Some words may need workarounds to be implemented, this is true for [numerals](#
 
 ## Code Structure
 
-We recommend [taking a look at the global dictionary][global dictionary] first to get a sense of how they are written down. You'll see that it is defined like the following:
+We recommend [taking a look at the global dictionary][global dictionary] first to get a sense of how it is written down. You'll see that it is defined like the following:
 
 ```
 word:
@@ -205,17 +186,19 @@ Because personal pronouns has different forms when used as subject or object. We
 
 There is no automatic conjugation. Use slashes `/` and define them as follows: singular subject, singular object, plural subject, and then plural object.
 
+You also need to specify whether it is first, second, or third person.
+
 ```
 mi:
-  I/me/we/us(personal pronoun);
+  I/me/we/us(personal pronoun first);
 ```
 
 Sometimes, pronouns only have a singular form or a plural form. In these cases, include `singular` or `plural` in the tag. You'll only need to write the subject and object form.
 
 ```
 ona:
-  they/them(personal pronoun plural);
-  it/it(personal pronoun singular);
+  they/them(personal pronoun third plural);
+  it/it(personal pronoun third singular);
 ```
 
 Just an amusing side note: to ilo Token, it is `it/it` not `it/its`.

@@ -1,3 +1,5 @@
+⚠️ Warning: This document is outdated.
+
 The [`src/output.md`](https://github.com/ilo-token/ilo-token.github.io/blob/master/src/output.ts) exposes `Output` class. `Output` is simply a wrapper for array data type. However, unlike array, `Output` also encodes error as a property. Error data types in JavaScript are often thrown but here, it is used as a typical data.
 
 We need this to handle vague constructions of Toki Pona. Since many things in Toki Pona could mean many things.

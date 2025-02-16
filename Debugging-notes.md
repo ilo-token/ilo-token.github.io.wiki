@@ -4,8 +4,6 @@ With any of these problems, if you're stuck, don't be afraid to ask for help!
 
 ## Infinite recursion of parsers
 
-Suspect codes: `src/parser-lib.ts`, `src/lexer.ts`, `src/ast-parser.ts`, or `src/dictionary-parser.ts`.
-
 Some parsers are recursive, some are mutually recursive. Break the infinite recursion by making use of the `lazy` combinator.
 
 A good example is the `many` combinator:
@@ -49,8 +47,6 @@ Parsers can be mutually recursive in a complicated way however. Sadly, we have t
 There could be a tool that automatically makes call graph that allows us to hide nodes so we can focus only on parsers. Again sadly, we can't find a good one at least in VSCode. So far, what we've find doesn't allow us to hide nodes. TODO links
 
 ## Parsing many nothing
-
-Suspect codes: `src/parser-lib.ts`, `src/lexer.ts`, `src/ast-parser.ts`, or `src/dictionary-parser.ts`.
 
 Considering `many(parser)` or `all(parser)`, if `parser` can parse nothing, then the two constructions will result in infinite recursion. We'll let you figure it out why that's the case. This happens in the derivative combinators as well: `manyAtLeastOnce` and `allAtLeastOnce`.
 
