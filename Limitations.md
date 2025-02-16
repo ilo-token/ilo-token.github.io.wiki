@@ -21,7 +21,7 @@ The following are unrecognized by the translator. The pencil emoji ✏️ means 
 - ✏️ Multiline text (Lifted in the next version!)
 - Multiple sentences (At most 2 sentences are allowed) [Here's why](FAQ#why-not-translate-multiple-sentences)
 - Long text (>500)
-- Words outside of pu, ku suli, and su (ilo Token will be extendable in the next version via custom dictionary!)
+- Words outside of pu, ku suli, and su (ilo Token will be extendable in the next version via [custom dictionary]!)
 - Non-widespread Toki Pona additions or "nasin"
 - Quotation
 - Preverb with modifiers other than "ala"
@@ -31,6 +31,19 @@ The following are unrecognized by the translator. The pencil emoji ✏️ means 
 - "taso" or "kin" as headword (it can be used as modifier)
 - "anu" as content word
 - Multiple "pi"
+
+<!--
+The following unrecognized elements can be resolved by making use of the [custom dictionary].
+
+- Words outside of pu, ku suli, and su
+- "kepeken" as headword or modifier e.g. "kepeken e" ([setup available])
+- "taso" or "kin" as headword (it can be used as modifier)
+- "anu" as content word ([setup available])
+
+[setup available]: Custom-dictionary-setup
+-->
+
+[custom dictionary]: Guidelines-for-editing-dictionary
 
 There are even more pedantic limitations listed in the source code: [`src/parser/filter.ts`](https://github.com/ilo-token/ilo-token.github.io/blob/master/src/parser/filter.ts). Some of the limitations might be lifted later.
 
