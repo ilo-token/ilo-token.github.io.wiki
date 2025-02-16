@@ -1,12 +1,8 @@
-These setups will modify existing words in the global dictionary.
+These setups will modify existing words in the global dictionary. To use these, use the Add Word field first, enter the Toki Pona word and then press enter. This will import the definition from the global dictionary. Extend it with following snippets as desired.
 
 ## "anu" as content word
 
 ```
-anu:
-  `[`separates multiple possibilities, replacing another particle`]`(particle def);
-  or(particle def);
-
   choose(v) [object];
   decide(v);
 
@@ -17,10 +13,6 @@ anu:
 ## "kepeken e"
 
 ```
-kepeken:
-  using(prep) [indirect object];
-  by means of(prep) [indirect object];
-
   use(v) [object];
 ```
 
@@ -28,4 +20,17 @@ If you want to get extra and make ilo Token recognize "kepeken" in the subject o
 
 ```
   using(n gerund);
+```
+
+## "toki" as hello
+
+```
+  hello(i);
+```
+
+## "pakala" as fuck
+
+```
+  fuck up(v);
+  fuck(i);
 ```
