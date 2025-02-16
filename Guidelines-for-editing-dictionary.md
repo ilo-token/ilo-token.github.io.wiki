@@ -6,7 +6,7 @@ ilo Token has two dictionaries: global dictionary and custom dictionary.
 
 The global dictionary contains definitions that everyone will see. [The global dictionary lives within the source code][global dictionary] and may be edited by anyone through GitHub. Of course not all edit e.g. vandalism are welcome.
 
-The custom dictionary lives within the website and is different for everyone. The main purpose of custom dictionary is to be able to customize the dictionary and test it without bothering to use GitHub. Although the custom dictionary can be used to extend ilo Token with more non-pu words. You can also make ilo Token recognize "anu" as a content word meaning "to choose" or "to decide". It comes with limitations however.
+The custom dictionary lives within the website and is different for everyone. The main purpose of custom dictionary is to be able to customize the dictionary and test it without bothering to use GitHub. Although the custom dictionary can be used to extend ilo Token with more non-pu words. It comes with limitations however.
 
 ## Target Vocabulary for Global Dictionary
 
@@ -23,7 +23,7 @@ Once words are added, it shall stay there, so words that has been in "common" ca
 
 ## Using the Custom Dictionary
 
-In order to use the custom dictionary, you need to be familiar with the syntax of the dictionary. You can read the syntax guidelines further below.
+In order to use the custom dictionary, you need to be familiar with the syntax of the dictionary. You can read the syntax guidelines further below. [We also provide some quick dictionary setups](Custom-dictionary-setup).
 
 TODO
 

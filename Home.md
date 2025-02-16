@@ -4,6 +4,7 @@
 - [Changelog](https://github.com/ilo-token/ilo-token.github.io/blob/master/CHANGELOG.md)
 - [Limitations](Limitations)
 - [Settings help](Settings-help)
+- [Custom dictionary setup](Custom-dictionary-setup)
 
 ## How the codes works
 
