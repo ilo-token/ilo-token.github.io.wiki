@@ -18,6 +18,7 @@ The following are unrecognized by the translator. The pencil emoji ✏️ means 
 - ✏️ Preverb
 - ✏️ Preposition as predicate
 - ✏️ Preposition before "la"
+- ✏️ "o" imperative sentence
 - ✏️ Multiline text (Lifted in the next version!)
 - Multiple sentences (At most 2 sentences are allowed) [Here's why](FAQ#why-not-translate-multiple-sentences)
 - Long text (>500)
@@ -26,9 +27,9 @@ The following are unrecognized by the translator. The pencil emoji ✏️ means 
 - Quotation
 - Preverb with modifiers other than "ala"
 - Preposition with modifiers other than "ala"
-- Sentence with both "li" and "o" (if separated by "la", it is fine)
+- Sentence with both "li" and "o" (If separated by "la", it is recognized)
 - "kepeken" as headword or modifier
-- "taso" or "kin" as headword (it can be used as modifier)
+- "taso" or "kin" as headword (It can be used as modifier)
 - "anu" as content word
 - Multiple "pi"
 
@@ -37,7 +38,7 @@ The following unrecognized elements can be resolved by making use of the [custom
 
 - Words outside of pu, ku suli, and su
 - "kepeken" as headword or modifier e.g. "kepeken e" ([setup available])
-- "taso" or "kin" as headword (it can be used as modifier)
+- "taso" or "kin" as headword (It can be used as modifier)
 - "anu" as content word ([setup available])
 
 [setup available]: Custom-dictionary-setup
