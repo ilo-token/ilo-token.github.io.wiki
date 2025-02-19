@@ -10,30 +10,22 @@ The following are unrecognized by the translator. The pencil emoji ✏️ means 
 
 <!-- Don't over-complicate, remove the obvious "no one will do this" limitations as well as nonstandard nasin's -->
 
-- ✏️ Whole sentences, the translator can only translate phrases (Lifted in the next version!)
 - ✏️ "X ala X" constructions
 - ✏️ "taso" or "kin" as sentence starting particle
 - ✏️ "nanpa X la"
 - ✏️ "anu la" or just "anu" before a full sentence
 - ✏️ Preverb
-- ✏️ Preposition as predicate
-- ✏️ Preposition before "la"
+- ✏️ Preposition
 - ✏️ "o" imperative sentence
-- ✏️ Multiline text (Lifted in the next version!)
 - Multiple sentences (At most 2 sentences are allowed) [Here's why](FAQ#why-not-translate-multiple-sentences)
 - Long text (>500)
-- Words outside of pu, ku suli, and su (ilo Token will be extendable in the next version via [custom dictionary]!)
 - Non-widespread Toki Pona additions or "nasin"
 - Quotation
 - Preverb with modifiers other than "ala"
 - Preposition with modifiers other than "ala"
 - Sentence with both "li" and "o" (If separated by "la", it is recognized)
-- "kepeken" as headword or modifier
-- "taso" or "kin" as headword (It can be used as modifier)
-- "anu" as content word
 - Multiple "pi"
 
-<!--
 The following unrecognized elements can be resolved by making use of the [custom dictionary].
 
 - Words outside of pu, ku suli, and su
@@ -42,8 +34,6 @@ The following unrecognized elements can be resolved by making use of the [custom
 - "anu" as content word ([setup available])
 
 [setup available]: Custom-dictionary-setup
--->
-
 [custom dictionary]: Guidelines-for-editing-dictionary
 
 There are even more pedantic limitations listed in the source code: [`src/parser/filter.ts`](https://github.com/ilo-token/ilo-token.github.io/blob/master/src/parser/filter.ts). Some of the limitations might be lifted later.
