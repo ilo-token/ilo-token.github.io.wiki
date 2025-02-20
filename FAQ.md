@@ -4,9 +4,9 @@ jan Koko loved the idea of automated Toki Pona analysis or parsers that takes ac
 
 ## Why can't it translate from English to Toki Pona?
 
-The translator is rule-based: Meaning before translating, it recognizes the patterns and construction of the Toki Pona text through traditional programming instead of machine learning. This is a lot of effort but it's doable due to the relatively simple rules of Toki Pona.
+The scope of rule-based translation from Toki Pona to English is smaller. Parsing Toki Pona is easier and we can use a subset of English as the translation target. Going the other way have larger scope. The grammar and vocabulary of English is very huge and inconsistent. Not to say this is impossible, there are natural language processing or NLP tools to make this easy, but it is definitely harder.
 
-If we instead start at English and translate it into Toki Pona, now we're dealing with the rules of English, which is very huge and inconsistent.
+By "smaller" and "easier" we don't mean it is trivial. ilo Token itself have thousands lines of codes. It just mean it is easier than translating the other way around.
 
 jan Koko personally think instead of rule-based approach, using machine learning would be preferable for English (or any language) to Toki Pona machine translation. That is, if there's enough data set available. Otherwise, the translation would be inaccurate. There isn't much data set available in Toki Pona because the language is still young. [There are already existing machine learning translators nonetheless][machine learning translators].
 
@@ -25,8 +25,6 @@ The translator is limited to translating at most 2 sentences. There are two reas
 
 By allowing 2 sentences, we could translate sentences that uses "ni:", we could also translate sentences in form "X o, Y" which are technically 2 sentences according to ilo Token.
 
-You can still give it complicated sentences like giving the word so many modifiers or give the sentence so many predicates. We found no reason to limit that. However, ilo Token may "give up" on complex sentences as it runs out of possible translation methods. Be careful not to crash the browser as well.
-
 [machine learning translators]: https://sona.pona.la/wiki/Machine_translation#Machine_learning
 
 ## Why is it called "ilo Token"
@@ -41,7 +39,9 @@ It is a simplified representation of a flowchart. ilo Token's processes can be d
 
 ## Why is it so slow?
 
+<!--
 Upon testing, it appears Chromium based browsers performs really well. Chromium based browsers includes Chrome, Edge, Brave, and Opera. Firefox appears to be a little slow for ilo Token. We haven't tested it on Safari.
+-->
 
 Programming is always about weighing the pros and cons and potentially compromising. We've chosen good maintainability, speedy development, and better translation quality over optimization. Over time we'll develop ilo Token further and it may become faster.
 
