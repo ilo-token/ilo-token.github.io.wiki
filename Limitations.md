@@ -10,13 +10,13 @@ The following are unrecognized by the translator. The pencil emoji ✏️ means 
 
 <!-- Don't over-complicate, remove the obvious "no one will do this" limitations as well as nonstandard nasin's -->
 
-- ✏️ "X ala X" constructions
-- ✏️ "taso" or "kin" as sentence starting particle
-- ✏️ "nanpa X la"
-- ✏️ "anu la" or just "anu" before a full sentence
-- ✏️ Preverb
-- ✏️ Preposition
-- ✏️ "o" imperative sentence
+- ✏️ "X ala X" constructions (#57)
+- ✏️ "taso" or "kin" as sentence starting particle (#69)
+- ✏️ "nanpa X la" (#49)
+- ✏️ "anu la" or just "anu" before a full sentence (#50)
+- ✏️ Preverb (#59)
+- ✏️ Preposition (#58)
+- ✏️ "o" imperative sentence (#60)
 - Multiple sentences (At most 2 sentences are allowed) [Here's why](FAQ#why-not-translate-multiple-sentences)
 - Long text (>500)
 - Non-widespread Toki Pona additions or "nasin"
