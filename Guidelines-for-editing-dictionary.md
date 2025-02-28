@@ -8,15 +8,13 @@ The global dictionary contains definitions that everyone will see. [The global d
 
 The custom dictionary lives within the website and is different for everyone. The main purpose of custom dictionary is to be able to customize the dictionary and test it without bothering to use GitHub. Although the custom dictionary can be used to extend ilo Token with more non-pu words. It comes with limitations however.
 
-If you think your custom dictionary setup is better than the global dictionary. Please tell us so it can be added to the global dictionary:
+## Note to readers
+
+We want this document to be as approachable and accessible as possible. We don't want it to be overly technical. If something is confusing, we'll consider that a software bug! Please report it:
 
 - [GitHub](https://github.com/ilo-token/ilo-token.github.io), you're already here! (Public) ([Contributing Instruction](https://github.com/ilo-token/ilo-token.github.io/blob/master/CONTRIBUTING.md))
 - [Google forms](https://docs.google.com/forms/d/e/1FAIpQLSfdDEMbde9mieybZdbZr8haRzNzGsg0BVkuTIzuHaATCdcrlw/viewform?usp=sf_link) (Private)
 - [Email](mailto:neverrare@proton.me) (Private)
-
-## Note to readers
-
-We want this document to be as approachable and accessible as possible. We don't want it to be overly technical. If something is confusing, we'll consider that a software bug! Please report it.
 
 ## Target Vocabulary for Global Dictionary
 
@@ -47,6 +45,12 @@ kokosila:
 ```
 
 Particles are hardcoded and therefore cannot be completely removed.
+
+If you think your custom dictionary setup is better than the global dictionary. Please tell us so it can be added to the global dictionary:
+
+- [GitHub](https://github.com/ilo-token/ilo-token.github.io), you're already here! (Public) ([Contributing Instruction](https://github.com/ilo-token/ilo-token.github.io/blob/master/CONTRIBUTING.md))
+- [Google forms](https://docs.google.com/forms/d/e/1FAIpQLSfdDEMbde9mieybZdbZr8haRzNzGsg0BVkuTIzuHaATCdcrlw/viewform?usp=sf_link) (Private)
+- [Email](mailto:neverrare@proton.me) (Private)
 
 ## Custom Dictionary Limitations
 
