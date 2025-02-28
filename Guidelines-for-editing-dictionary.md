@@ -393,6 +393,8 @@ Don't add `so(adv)` to the word "a", this is hardcoded instead. `(adv)` definiti
 
 These are hardcoded to "a" and "n". If other words have filler definition, it will be simply ignored. If "a" or "n" don't have filler definition, an error may occur.
 
+> The next version will support custom filler definition. Wait for it! 🙂 [See the changelog](https://github.com/ilo-token/ilo-token.github.io/blob/master/CHANGELOG.md)
+
 Use the tag `(f)`.
 
 "a" and "n" are the only words permitted to be elongated like "aaa" and "nnn". You'll have to provide different length elongation in a strict pattern: Only one letter can be repeated and it must be in a consistent increasing pattern only increasing by one.
