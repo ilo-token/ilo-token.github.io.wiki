@@ -4,9 +4,15 @@ ilo Token make use of dictionary. It is like a typical dictionary but it's made 
 
 ilo Token has two dictionaries: global dictionary and custom dictionary.
 
-The global dictionary contains definitions that everyone will see. [The global dictionary lives within the source code][global dictionary] and may be edited by anyone through GitHub. Of course not all edit e.g. vandalism are welcome.
+The global dictionary contains definitions that everyone will see. [The global dictionary lives within the source code][global dictionary] and may be edited by anyone through GitHub.
 
 The custom dictionary lives within the website and is different for everyone. The main purpose of custom dictionary is to be able to customize the dictionary and test it without bothering to use GitHub. Although the custom dictionary can be used to extend ilo Token with more non-pu words. It comes with limitations however.
+
+If you think your custom dictionary setup is better than the global dictionary. Please tell us so it can be added to the global dictionary:
+
+- [GitHub](https://github.com/ilo-token/ilo-token.github.io), you're already here! (Public) ([Contributing Instruction](https://github.com/ilo-token/ilo-token.github.io/blob/master/CONTRIBUTING.md))
+- [Google forms](https://docs.google.com/forms/d/e/1FAIpQLSfdDEMbde9mieybZdbZr8haRzNzGsg0BVkuTIzuHaATCdcrlw/viewform?usp=sf_link) (Private)
+- [Email](mailto:neverrare@proton.me) (Private)
 
 ## Target Vocabulary for Global Dictionary
 
