@@ -14,6 +14,10 @@ If you think your custom dictionary setup is better than the global dictionary. 
 - [Google forms](https://docs.google.com/forms/d/e/1FAIpQLSfdDEMbde9mieybZdbZr8haRzNzGsg0BVkuTIzuHaATCdcrlw/viewform?usp=sf_link) (Private)
 - [Email](mailto:neverrare@proton.me) (Private)
 
+## Note to readers
+
+We want this document to be as approachable and accessible as possible. We don't want it to be overly technical. If something is confusing, we'll consider that a software bug! Please report it.
+
 ## Target Vocabulary for Global Dictionary
 
 We're not going to add more words. Unless it gets added in lipu Linku in "common" category.
@@ -31,14 +35,26 @@ Once words are added, it shall stay there, so words that has been in "common" ca
 
 In order to use the custom dictionary, you need to be familiar with the syntax of the dictionary. You can read the syntax guidelines further below. [We also provide some quick dictionary setups](Custom-dictionary-setup).
 
-TODO
+The interface should be straightforward. At the top of the modal window is the Add Word text box. It is used to import existing definitions from the global dictionary so you can then extend or modify it.
+
+At the center is the custom dictionary. You don't need to add every word there. You can just add words you'll modify or introduce.
+
+You can "delete" words in which ilo Token will no longer recognize it. This is done by adding the definition head but leaving the body blank. Add comments so you know it's intentional.
+
+```
+kokosila:
+  # (deleted)
+```
+
+Particles are hardcoded and therefore cannot be completely removed.
 
 ## Custom Dictionary Limitations
 
 If you're interested in extending ilo Token with more non-pu words, know that the dictionary is designed only for words in the global dictionary. Even the global dictionary comes with limitations. Some but not all limitations include:
 
-- No more particles such as "alu".
+- No more particles and other grammatical words such as "alu".
 - With preverbs, your only choice are linking verbs, finite verbs, and modal verbs.
+- Words starting with uppercase letter such as "Pingo" is undefinable since it is different from the convention. It can only be recognized as a proper word. "kalamARR" however is definable.
 
 Some words may need workarounds to be implemented, this is true for [numerals](#defining-numerals) and [fillers](#defining-fillers).
 
