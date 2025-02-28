@@ -24,7 +24,7 @@ The following are unrecognized by the translator. The pencil emoji ✏️ means 
 - Preverb with modifiers other than "ala"
 - Preposition with modifiers other than "ala"
 - Sentence with both "li" and "o" (If separated by "la", it is recognized)
-- Multiple "pi"
+- Multiple "pi" (partly recognized, some constructions are recognized, some aren't)
 
 The following unrecognized elements can be resolved by making use of the [custom dictionary].
 
