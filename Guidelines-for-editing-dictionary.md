@@ -336,6 +336,8 @@ luka:
 
 Numerals are hardcoded to all pu numerals: "ala", "wan", "tu", "luka", "mute", and "ale" or "ali". If other words have numeral definition, it will be simply ignored. If these pu numerals don't have numeral definition, an error may occur.
 
+> The next version will support custom numeral definition. Wait for it! 🙂 [See the changelog](https://github.com/ilo-token/ilo-token.github.io/blob/master/CHANGELOG.md)
+
 If you wish to extend ilo Token with non-pu numerals, use determiner and noun definition instead.
 
 ```
