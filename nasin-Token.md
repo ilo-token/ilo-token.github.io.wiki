@@ -1,3 +1,5 @@
+⚠️ Warning: This document is outdated.
+
 This is a document of ilo Token's own style of Toki Pona. It'll be mainly focused at the grammar.
 
 ## Uh oh, prescriptivism
