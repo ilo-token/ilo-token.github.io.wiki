@@ -150,6 +150,8 @@ pu:
   interact(v) with(prep) the(d article) book(n singular) titled(adj) Toki Pona`:` The Language of Good(proper n);
 ```
 
+The following symbols are needed to be escaped. Not all are currently in use but are reserved for future use in case the syntax changes. `#`, `(`, `)`, `*`, `+`, `/`, `:`, `;`, `<`, `=`, `>`, `@`, `[`, `\`, `]`, `^`, `` ` ``, `{`, `|`, `}`, `~`.
+
 ## Defining nouns
 
 Use the tag `(n)` to define nouns. With some exceptions, you may also use this for pronouns since pronouns tend to act like a noun.
