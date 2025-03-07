@@ -150,6 +150,8 @@ pu:
   interact(v) with(prep) the(d article) book(n singular) titled(adj) Toki Pona`:` The Language of Good(proper n);
 ```
 
+You can wrap backticks itself in case you're wondering: ` ``` `.
+
 The following symbols are needed to be escaped. Not all are currently in use but are reserved for future use in case the syntax changes. `#`, `(`, `)`, `*`, `+`, `/`, `:`, `;`, `<`, `=`, `>`, `@`, `[`, `\`, `]`, `^`, `` ` ``, `{`, `|`, `}`, `~`.
 
 ## Defining nouns
