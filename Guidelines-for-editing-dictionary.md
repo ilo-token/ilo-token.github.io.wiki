@@ -57,7 +57,7 @@ If you think your custom dictionary setup is better than the global dictionary. 
 If you're interested in extending ilo Token with more non-pu words, know that the dictionary is designed only for words in the global dictionary. Even the global dictionary comes with limitations. Some but not all limitations include:
 
 - No more particles and other grammatical words such as "alu".
-- With preverbs, your only choice are linking verbs, finite verbs, and modal verbs.
+- With preverbs, your only choice are linking verbs, catenative verbs, and modal verbs.
 - Words starting with uppercase letter such as "Pingo" is undefinable since it is different from the convention. It can only be recognized as a proper word. "kalamARR" however is definable.
 
 Some words may need workarounds to be implemented, this is true for [numerals](#defining-numerals) and [fillers](#defining-fillers).
@@ -382,7 +382,7 @@ lukin, oko:
   look(v) at(prep) [object];
 ```
 
-Verb definitions are also used for preverbs. ilo Token supports translating preverbs into linking verbs, finite verbs, and modal verbs. Make sure to use the `[predicate]` placeholder.
+Verb definitions are also used for preverbs. ilo Token supports translating preverbs into linking verbs, catenative verbs, and modal verbs. Make sure to use the `[predicate]` placeholder.
 
 ```
 awen:
