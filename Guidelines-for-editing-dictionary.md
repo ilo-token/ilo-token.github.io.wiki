@@ -210,6 +210,8 @@ seme:
   which/which(n);
 ```
 
+TODO: mention gerund
+
 ## Defining personal pronouns
 
 Because personal pronouns has different forms when used as subject or object. We need to define them separately from nouns. Use the tag `(personal pronoun)` to define them.
@@ -276,6 +278,8 @@ linja:
 ```
 
 ilo Token may remove the word "and" when translating: "moku linja" becomes "long flexible food".
+
+TODO: mention gerund-like
 
 ## Defining determiners
 
