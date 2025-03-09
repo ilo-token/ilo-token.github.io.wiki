@@ -16,7 +16,6 @@ The following are unrecognized by the translator. The pencil emoji ✏️ means 
 - ✏️ "anu la" or just "anu" before a full sentence ([#50](https://github.com/ilo-token/ilo-token.github.io/issues/50))
 - ✏️ Preverb ([#59](https://github.com/ilo-token/ilo-token.github.io/issues/59))
 - ✏️ Preposition ([#58](https://github.com/ilo-token/ilo-token.github.io/issues/58))
-- ✏️ "o" imperative sentence ([#60](https://github.com/ilo-token/ilo-token.github.io/issues/60))
 - Multiple sentences (At most 2 sentences are allowed) [Here's why](FAQ#why-not-translate-multiple-sentences)
 - Long text (>500)
 - Non-widespread Toki Pona additions or "nasin"
