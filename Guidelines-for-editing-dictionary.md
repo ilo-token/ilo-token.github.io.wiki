@@ -342,18 +342,6 @@ luka:
   5(num);
 ```
 
-Numerals are hardcoded to all pu numerals: "ala", "wan", "tu", "luka", "mute", and "ale" or "ali". If other words have numeral definition, it will be simply ignored. If these pu numerals don't have numeral definition, an error may occur.
-
-> The next version will support custom numeral definition. Wait for it! 🙂 [See the changelog](https://github.com/ilo-token/ilo-token.github.io/blob/master/CHANGELOG.md)
-
-If you wish to extend ilo Token with non-pu numerals, use determiner and noun definition instead.
-
-```
-san:
-  3(n singular);
-  3(d numeral plural);
-```
-
 ## Defining verbs
 
 Use the tag `(v)` to define verbs. Verbs may follow particles treating as the two as a singular word.
@@ -421,13 +409,9 @@ Don't add `so(adv)` to the word "a", this is hardcoded instead. `(adv)` definiti
 
 ## Defining fillers
 
-These are hardcoded to "a" and "n". If other words have filler definition, it will be simply ignored. If "a" or "n" don't have filler definition, an error may occur.
+These are for words "a", "n" and other similar words. Use the tag `(f)`.
 
-> The next version will support custom filler definition. Wait for it! 🙂 [See the changelog](https://github.com/ilo-token/ilo-token.github.io/blob/master/CHANGELOG.md)
-
-Use the tag `(f)`.
-
-"a" and "n" are the only words permitted to be elongated like "aaa" and "nnn". You'll have to provide different length elongation in a strict pattern: Only one letter can be repeated and it must be in a consistent increasing pattern only increasing by one.
+Fillers are permitted to be elongated. You'll have to provide different length elongation in a strict pattern: Only one letter can be repeated and it must be in a consistent increasing pattern only increasing by one.
 
 ```
 a:
@@ -454,8 +438,6 @@ a:
 Translating "a a a" to "hahaha" is hardcoded in the code. You don't need to define them.
 
 See also [interjection](#defining-interjections).
-
-For uncommon words such as "wa", consider using [interjection](#defining-interjections) instead. This means it cannot be elongated.
 
 ## Defining interjections
 
