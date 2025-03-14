@@ -1,4 +1,4 @@
-These setups will modify existing words in the global dictionary. To use these, use the Add Word field first, enter the Toki Pona word and then press enter. This will import the definition from the global dictionary. Extend it with following snippets as desired.
+These setups will modify existing words in the global dictionary. To use these, use the Import Word field first, enter the Toki Pona word and then press enter. This will import the definition from the global dictionary. Extend it with following snippets as desired.
 
 ## "anu" as content word
 
