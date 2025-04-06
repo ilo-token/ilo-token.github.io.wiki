@@ -2,7 +2,7 @@
 
 Default setting: unchecked.
 
-ilo Token's own error messages are terrible and needs working, and so we borrowed functionality from [telo misikeke](https://telo-misikeke.gitlab.io/). telo misikeke is an external tool for automatic spelling and grammar checking of toki pona texts. When this setting is turned on, ilo Token will use telo misikeke for error messages instead if possible.
+ilo Token's own error messages are terrible and needs working, and so we borrowed functionality from [telo misikeke](https://telo-misikeke.gitlab.io/). telo misikeke is an external tool for automatic spelling and grammar checking of Toki Pona texts. When this setting is turned on, ilo Token will use telo misikeke for error messages instead if possible.
 
 ## Randomize output order
 

@@ -10,7 +10,7 @@ The custom dictionary lives within the website and is different for everyone. Th
 
 ## Note to readers
 
-We want this document to be as approachable and accessible as possible. We don't want it to be overly technical. If something is confusing, we'll consider that a software bug! Please report it:
+We want this document to be as approachable and accessible as possible. We don't want it to be overly technical. If something is confusing, please report it:
 
 - [GitHub](https://github.com/ilo-token/ilo-token.github.io), you're already here! (Public) ([Contributing Instruction](https://github.com/ilo-token/ilo-token.github.io/blob/master/CONTRIBUTING.md))
 - [Google forms](https://docs.google.com/forms/d/e/1FAIpQLSfdDEMbde9mieybZdbZr8haRzNzGsg0BVkuTIzuHaATCdcrlw/viewform?usp=sf_link) (Private)
@@ -331,7 +331,7 @@ ni:
 
 ## Defining numerals
 
-Numerals are technically part of determiner or noun. But since numbers in toki pona has interesting grammatical functions, numerals are defined separately. Remember these are for _exact_ numbers, like actual integers. For words describing a rough number e.g. "few", "many", [use determiner](#defining-determiners) instead.
+Numerals are technically part of determiner or noun. But since numbers in Toki Pona has interesting grammatical functions, numerals are defined separately. Remember these are for _exact_ numbers, like actual integers. For words describing a rough number e.g. "few", "many", [use determiner](#defining-determiners) instead.
 
 Use the tag `(num)`. Use arabic numerals instead of english word in latin. Use `5`, not `five`.
 
