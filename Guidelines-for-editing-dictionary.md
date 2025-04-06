@@ -16,7 +16,7 @@ We want this document to be as approachable and accessible as possible. We don't
 - [Google forms](https://docs.google.com/forms/d/e/1FAIpQLSfdDEMbde9mieybZdbZr8haRzNzGsg0BVkuTIzuHaATCdcrlw/viewform?usp=sf_link) (Private)
 - [Email](mailto:neverrare@proton.me) (Private)
 
-## Target Vocabulary for Global Dictionary
+## Target vocabulary for global dictionary
 
 We're not going to add more words. Unless it gets added in lipu Linku in "common" category.
 
@@ -29,7 +29,7 @@ The target vocabulary for ilo Token is:
 
 Once words are added, it shall stay there, so words that has been in "common" category but later moved to lower categories shall stay in ilo Token.
 
-## Using the Custom Dictionary
+## Using the custom dictionary
 
 In order to use the custom dictionary, you need to be familiar with the syntax of the dictionary. You can read the syntax guidelines further below; Make use of the table of contents found in the sidebar. [We also provide some quick dictionary setups](Custom-dictionary-setup).
 
@@ -52,7 +52,7 @@ If you think your custom dictionary setup is better than the global dictionary. 
 - [Google forms](https://docs.google.com/forms/d/e/1FAIpQLSfdDEMbde9mieybZdbZr8haRzNzGsg0BVkuTIzuHaATCdcrlw/viewform?usp=sf_link) (Private)
 - [Email](mailto:neverrare@proton.me) (Private)
 
-## Custom Dictionary Limitations
+## Custom dictionary limitations
 
 If you're interested in extending ilo Token with more non-pu words, know that the dictionary is designed only for words in the global dictionary. Even the global dictionary comes with limitations. Some but not all limitations include:
 
@@ -60,7 +60,7 @@ If you're interested in extending ilo Token with more non-pu words, know that th
 - With preverbs, your only choice are linking verbs, catenative verbs, and modal verbs.
 - Words starting with uppercase letter such as "Pingo" is undefinable since it is different from the convention. It can only be recognized as a proper word. "kalamARR" however is definable.
 
-## Code Structure
+## Code structure
 
 We recommend [taking a look at the global dictionary][global dictionary] first to get a sense of how it is written down. You'll see that it is defined like the following:
 
@@ -494,7 +494,7 @@ a:
     `[`placed after something for emphasis or emotion`]`(particle def);
 ```
 
-## Definition Order
+## Definition order
 
 Order matters, ilo Token will try to use the first definition and output it first, although not always. So please reorder the definitions from most-likely definition to least.
 

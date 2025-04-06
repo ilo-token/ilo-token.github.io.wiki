@@ -1,4 +1,4 @@
-# Table of Contents
+# Table of contents
 
 - [FAQ](FAQ)
 - [Changelog](https://github.com/ilo-token/ilo-token.github.io/blob/master/CHANGELOG.md)
