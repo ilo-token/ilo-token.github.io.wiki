@@ -60,8 +60,6 @@ If you're interested in extending ilo Token with more non-pu words, know that th
 - With preverbs, your only choice are linking verbs, catenative verbs, and modal verbs.
 - Words starting with uppercase letter such as "Pingo" is undefinable since it is different from the convention. It can only be recognized as a proper word. "kalamARR" however is definable.
 
-Some words may need workarounds to be implemented, this is true for [numerals](#defining-numerals) and [fillers](#defining-fillers).
-
 ## Code Structure
 
 We recommend [taking a look at the global dictionary][global dictionary] first to get a sense of how it is written down. You'll see that it is defined like the following:
