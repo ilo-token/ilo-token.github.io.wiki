@@ -3,34 +3,34 @@ These setups will modify existing words in the global dictionary. To use these, 
 ## "anu" as content word
 
 ```
-  choose(v) [object];
-  decide(v);
+    choose(v) [object];
+    decide(v);
 
-  choosing(n gerund);
-  deciding(n gerund);
+    choosing(n gerund);
+    deciding(n gerund);
 ```
 
 ## "kepeken e"
 
 ```
-  use(v) [object];
+    use(v) [object];
 ```
 
 If you want to get extra and make ilo Token recognize "kepeken" in the subject or object as content word, add the following definition.
 
 ```
-  using(n gerund);
+    using(n gerund);
 ```
 
 ## "toki" as hello
 
 ```
-  hello(i);
+    hello(i);
 ```
 
 ## "pakala" as fuck
 
 ```
-  fuck up(v);
-  fuck(i);
+    fuck up(v);
+    fuck(i);
 ```
