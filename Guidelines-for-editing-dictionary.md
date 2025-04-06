@@ -41,7 +41,7 @@ You can "delete" words in which ilo Token will no longer recognize it. This is d
 
 ```
 kokosila:
-  # (deleted)
+    # (deleted)
 ```
 
 Particles are hardcoded and therefore cannot be completely removed.
@@ -66,12 +66,12 @@ We recommend [taking a look at the global dictionary][global dictionary] first t
 
 ```
 word:
-  definitions;
-  definitions;
+    definitions;
+    definitions;
 
 another word:
-  definitions;
-  definitions;
+    definitions;
+    definitions;
 ```
 
 Syntax is important, please don't forget the semicolon.
@@ -80,15 +80,15 @@ Sometimes, words are considered synonyms like "ale" and "ali". In these cases, w
 
 ```
 ale, ali:
-  definitions;
-  definitions;
+    definitions;
+    definitions;
 ```
 
 Each definitions may contain any of these: word unit, tag, and placeholder. Consider the following.
 
 ```
 seli:
-  burn(v) [object];
+    burn(v) [object];
 ```
 
 `burn` is the word unit, `(v)` is the tag, and `[object]` is the placeholder. Word units and tags always comes together, the tag represents what kind the word is, usually its part of speech. Placeholders represents a place that ilo Token may fill in, although placeholders aren't used much. Placeholders are mainly used to keep the definitions as unambiguous as possible.
@@ -97,29 +97,29 @@ A word unit may span multiple words:
 
 ```
 jan:
-  human being(n);
+    human being(n);
 ```
 
 Sometimes, word units are separated by forward slash `/`. The function of these are dependent on what the tag is but it tends to be for defining different forms or conjugations.
 
 ```
 ona:
-  they/them(personal pronoun plural);
-  it/it(personal pronoun singular);
+    they/them(personal pronoun plural);
+    it/it(personal pronoun singular);
 ```
 
 A tag may contain more information which are sometimes needed depending on the tag.
 
 ```
 pan:
-  baked(adj qualifier) goods(n plural);
+    baked(adj qualifier) goods(n plural);
 ```
 
 A definition may have multiple word units, tags, and placeholders, forming a phrase.
 
 ```
 olin:
-  have(v) strong(adj opinion) emotional(adj opinion) bond(n singular) with(prep) [object];
+    have(v) strong(adj opinion) emotional(adj opinion) bond(n singular) with(prep) [object];
 ```
 
 All of these syntax isn't free-form, it must follow a certain pattern. ilo Token isn't going to magically understand it all. Definitions may be rewritten or simplified in order to fit within the limitations.
@@ -128,7 +128,7 @@ All of these syntax isn't free-form, it must follow a certain pattern. ilo Token
 
 ```
 kokosila:
-  speak(v) a(d article singular) non-Toki Pona(adj qualifier) language(n singular);
+    speak(v) a(d article singular) non-Toki Pona(adj qualifier) language(n singular);
 ```
 
 The patterns are explained further below.
@@ -145,7 +145,7 @@ If a word contains a special symbol, wrap it inside backticks `` ` ``, ilo Token
 
 ```
 pu:
-  interact(v) with(prep) the(d article) book(n singular) titled(adj) Toki Pona`:` The Language of Good(proper n);
+    interact(v) with(prep) the(d article) book(n singular) titled(adj) Toki Pona`:` The Language of Good(proper n);
 ```
 
 You can wrap backticks itself in case you're wondering: ` ``` `.
@@ -158,54 +158,54 @@ Use the tag `(n)` to define nouns. With some exceptions, you may also use this f
 
 ```
 kasi:
-  plant(n);
+    plant(n);
 ```
 
 You may add determiners and adjectives before it.
 
 ```
 sewi:
-  highest(adj origin) part(n);
+    highest(adj origin) part(n);
 ```
 
 Adjectives before nouns may not be compounded. Just removing the word `and` is a good work around.
 
 ```
 palisa:
-  # bad
-  long(adj size) and(c) hard(adj material) thing(n);
+    # bad
+    long(adj size) and(c) hard(adj material) thing(n);
 
-  # good
-  long(adj size) hard(adj material) thing(n);
+    # good
+    long(adj size) hard(adj material) thing(n);
 ```
 
 You may add an adjective and proper noun after the noun.
 
 ```
 pu:
-  the(d article) book(n) titled(adj) Toki Pona`:` The Language of Good(n proper);
+    the(d article) book(n) titled(adj) Toki Pona`:` The Language of Good(n proper);
 ```
 
 ilo Token will automatically apply conjugations e.g. singular and plural forms, but if you wish to force it to be singular only or plural only, add `singular` or `plural` to the tag.
 
 ```
 telo:
-  liquid(n singular);
+    liquid(n singular);
 
 mani:
-  savings(n plural);
+    savings(n plural);
 ```
 
 In some cases, automatic conjugation can fail, these tends to happen with pronouns. In these cases, you may use slash `/` and manually define the singular and plural forms, or limit it as singular only or plural only if needed as explained above.
 
 ```
 ni:
-  this/these(n);
-  that/those(n);
+    this/these(n);
+    that/those(n);
 
 seme:
-  what/what(n);
-  which/which(n);
+    what/what(n);
+    which/which(n);
 ```
 
 TODO: mention gerund
@@ -220,15 +220,15 @@ You also need to specify whether it is first, second, or third person.
 
 ```
 mi:
-  I/me/we/us(personal pronoun first);
+    I/me/we/us(personal pronoun first);
 ```
 
 Sometimes, pronouns only have a singular form or a plural form. In these cases, include `singular` or `plural` in the tag. You'll only need to write the subject and object form.
 
 ```
 ona:
-  they/them(personal pronoun third plural);
-  it/it(personal pronoun third singular);
+    they/them(personal pronoun third plural);
+    it/it(personal pronoun third singular);
 ```
 
 Just an amusing side note: to ilo Token, it is `it/it` not `it/its`.
@@ -243,7 +243,7 @@ Use the `(adj)` tag to define adjective. You'll need to classify what kind of ad
 
 ```
 pona:
-  good(adj opinion)
+    good(adj opinion)
 ```
 
 Here are the classification for adjectives and will be ordered from left to right. [These are based on the list found on Wikipedia.](https://en.wikipedia.org/wiki/Adjective#Order)
@@ -265,14 +265,14 @@ Adjectives may be followed by adverb.
 
 ```
 jelo:
-  lime(av) yellow(adj color);
+    lime(av) yellow(adj color);
 ```
 
 Adjectives may be compounded using `and(c)`. This form is currently limited: there can't be adverbs; there can't be more than 2 adjectives; and there can't be conjunctions other than "and". If lifting these limitations is needed please open an issue and tell why.
 
 ```
 linja:
-  long(adj size) and(c) flexible(adj material);
+    long(adj size) and(c) flexible(adj material);
 ```
 
 ilo Token may remove the word "and" when translating: "moku linja" becomes "long flexible food".
@@ -287,7 +287,7 @@ Use the tag `(d)`. You'll need to specify its classification:
 
 ```
 ale, ali:
-  every(d distributive);
+    every(d distributive);
 ```
 
 Here are the classification of determiners:
@@ -305,7 +305,7 @@ Sometimes, determiners limits what grammatical number the noun can be. In these 
 
 ```
 ale, ali:
-  all(d distributive plural);
+    all(d distributive plural);
 ```
 
 The determiner "all" forces the noun to be plural e.g. "all apples".
@@ -314,7 +314,7 @@ Remember to only consider the grammatical number:
 
 ```
 ala:
-  zero(d quantifier plural);
+    zero(d quantifier plural);
 ```
 
 Giving an example noun for an explanation: "zero apples", while this refers to zero apples, it is grammatically plural by its form.
@@ -325,8 +325,8 @@ Sometimes, determiners _itself_ has singular or plural forms. In these cases, us
 
 ```
 ni:
-  this/these(d demonstrative);
-  that/those(d demonstrative);
+    this/these(d demonstrative);
+    that/those(d demonstrative);
 ```
 
 ## Defining numerals
@@ -337,7 +337,7 @@ Use the tag `(num)`. Use arabic numerals instead of english word in latin. Use `
 
 ```
 luka:
-  5(num);
+    5(num);
 ```
 
 ## Defining verbs
@@ -346,43 +346,43 @@ Use the tag `(v)` to define verbs. Verbs may follow particles treating as the tw
 
 ```
 awen:
-  continue(v);
+    continue(v);
 
 open:
-  turn on(v) [object];
+    turn on(v) [object];
 ```
 
 Verb definitions may come with direct or indirect objects.
 
 ```
 musi:
-  have(v) fun(n singular);
+    have(v) fun(n singular);
 
 ku:
-  interact(v) with(prep) the(d article) Toki Pona(adj qualifier) Dictionary(n singular);
+    interact(v) with(prep) the(d article) Toki Pona(adj qualifier) Dictionary(n singular);
 ```
 
 Use the placeholder `[object]` for transitive verbs. You may use prepositions.
 
 ```
 ante:
-  change(v) [object];
+    change(v) [object];
 
 lukin, oko:
-  look(v) at(prep) [object];
+    look(v) at(prep) [object];
 ```
 
 Verb definitions are also used for preverbs. ilo Token supports translating preverbs into linking verbs, catenative verbs, and modal verbs. Make sure to use the `[predicate]` placeholder.
 
 ```
 awen:
-  remain(v linking) [predicate];
+    remain(v linking) [predicate];
 
 alasa:
-  try to(v) [predicate];
+    try to(v) [predicate];
 
 ken:
-  can(v modal) [predicate];
+    can(v modal) [predicate];
 ```
 
 These preverbial definitions are also used for non-preverbs: "mi alasa" will translate to "I try to".
@@ -391,7 +391,7 @@ The automatic conjugation may fail. In these cases, provide all the needed conju
 
 ```
 mu:
-  hiss/hisses/hissed(v);
+    hiss/hisses/hissed(v);
 ```
 
 ## Defining adverbs
@@ -400,7 +400,7 @@ Defining adverbs are as easy as it can get. Use the tag `(adv)`.
 
 ```
 pona:
-  nicely(adv);
+    nicely(adv);
 ```
 
 Don't add `so(adv)` to the word "a", this is hardcoded instead. `(adv)` definitions are for content words.
@@ -413,24 +413,24 @@ Fillers are permitted to be elongated. You'll have to provide different length e
 
 ```
 a:
-  ah/aah/aaah(f);
+    ah/aah/aaah(f);
 
 n:
-  hm/hmm/hmmm(f);
+    hm/hmm/hmmm(f);
 ```
 
 You may just provide just 2 forms but we recommend sticking to 3.
 
 ```
 a:
-  ah/aah(f);
+    ah/aah(f);
 ```
 
 You may not provide any elongation at all, these won't be used when "a" or "n" are elongated.
 
 ```
 a:
-  ah(f);
+    ah(f);
 ```
 
 Translating "a a a" to "hahaha" is hardcoded in the code. You don't need to define them.
@@ -443,7 +443,7 @@ Defining interjections are as easy as it can get. Use the tag `(i)`.
 
 ```
 mu:
-  bark(i);
+    bark(i);
 ```
 
 Interjection definitions are only used when the Toki Pona word is used alone or with "a" in the sentence.
@@ -456,17 +456,17 @@ These are for Toki Pona prepositions. Toki Pona preposition happens to be transl
 
 ```
 lon:
-  in(prep) [indirect object];
+    in(prep) [indirect object];
 ```
 
 A bit of laziness on the developer's part: You may define adjective-preposition phrase as well as nested preposition as a single preposition.
 
 ```
 sama:
-  similar to(prep) [indirect object];
+    similar to(prep) [indirect object];
 
 kepeken:
-  by means of(prep) [indirect object];
+    by means of(prep) [indirect object];
 ```
 
 ## Defining noun-preposition phrase
@@ -475,7 +475,7 @@ For example "kili lili" can mean "part of fruit". You may define this kind of de
 
 ```
 lili:
-  part(n) of(prep) [headword];
+    part(n) of(prep) [headword];
 ```
 
 ## Defining particle definition
@@ -484,14 +484,14 @@ These are for Toki Pona particles. The functionality of particles are hardcoded 
 
 ```
 anu:
-  or(particle def);
+    or(particle def);
 ```
 
 You may instead describe how the word is used, wrap it in square brackets `[]`, you'll have to wrap it in backticks `` ` `` too because square brackets are special characters used for placeholders.
 
 ```
 a:
-  `[`placed after something for emphasis or emotion`]`(particle def);
+    `[`placed after something for emphasis or emotion`]`(particle def);
 ```
 
 ## Definition Order
