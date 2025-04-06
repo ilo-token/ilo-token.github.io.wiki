@@ -31,7 +31,7 @@ Once words are added, it shall stay there, so words that has been in "common" ca
 
 ## Using the Custom Dictionary
 
-In order to use the custom dictionary, you need to be familiar with the syntax of the dictionary. You can read the syntax guidelines further below. [We also provide some quick dictionary setups](Custom-dictionary-setup).
+In order to use the custom dictionary, you need to be familiar with the syntax of the dictionary. You can read the syntax guidelines further below; Make use of the table of contents found in the sidebar. [We also provide some quick dictionary setups](Custom-dictionary-setup).
 
 The interface should be straightforward. At the top of the modal window is the Import Word text box. It is used to import existing definitions from the global dictionary so you can then extend or modify it.
 
