@@ -39,15 +39,6 @@ At the center is the custom dictionary. You don't need to add every word there. 
 
 At the bottom counts how many errors there are in the custom dictionary, click it to reveal error messages so you can fix it. You can click error messages to point you where the error occurred.
 
-You can "delete" words in which ilo Token will no longer recognize it. This is done by adding the definition head but leaving the body blank. Add comments so you know it's intentional.
-
-```
-kokosila:
-    # (deleted)
-```
-
-Particles are hardcoded and therefore cannot be completely removed.
-
 If you think your custom dictionary setup is better than the global dictionary. Please tell us so it can be added to the global dictionary:
 
 - [GitHub](https://github.com/ilo-token/ilo-token.github.io), you're already here! (Public) ([Contributing Instruction](https://github.com/ilo-token/ilo-token.github.io/blob/master/CONTRIBUTING.md))
@@ -495,6 +486,17 @@ You may instead describe how the word is used, wrap it in square brackets `[]`, 
 a:
     `[`placed after something for emphasis or emotion`]`(particle def);
 ```
+
+## Removing words using custom dictionary.
+
+You can "delete" words in which ilo Token will no longer recognize it. This is done by adding the definition head but leaving the body blank. Add comments so you know it's intentional.
+
+```
+kokosila:
+    # (deleted)
+```
+
+Particles are hardcoded and therefore cannot be completely removed.
 
 ## Definition order
 
