@@ -37,6 +37,8 @@ The interface should be straightforward. At the top of the modal window is the I
 
 At the center is the custom dictionary. You don't need to add every word there. You can just add words you'll modify or introduce.
 
+At the bottom counts how many errors there are in the custom dictionary, click it to reveal error messages so you can fix it. You can click error messages to point you where the error occurred.
+
 You can "delete" words in which ilo Token will no longer recognize it. This is done by adding the definition head but leaving the body blank. Add comments so you know it's intentional.
 
 ```
