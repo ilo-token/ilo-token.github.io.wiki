@@ -396,6 +396,13 @@ pona:
     nicely(adv);
 ```
 
+You can mark an adverb as negative. When encountered with verb, ilo Token will perform special hardcoded verb negation e.g. "I do not continue".
+
+```
+ala:
+    not(adv negative);
+```
+
 Don't add `so(adv)` to the word "a", this is hardcoded instead. `(adv)` definitions are for content words.
 
 ## Defining fillers
