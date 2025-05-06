@@ -41,4 +41,6 @@ If this setting is enabled, repeated modifier can be considered separate so "pon
 
 ## Use hardcoded "anu la" translation
 
+Default setting: unchecked.
+
 This will disable hardcoded "anu la" translation in case you want to define "anu" as content word using the custom dictionary.
