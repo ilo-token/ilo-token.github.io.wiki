@@ -11,8 +11,9 @@ The following are unrecognized by the translator. The pencil emoji ✏️ means 
 <!-- Don't over-complicate, remove the obvious "no one will do this" limitations as well as nonstandard nasin's -->
 
 - ✏️ "X ala X" constructions ([#57](https://github.com/ilo-token/ilo-token.github.io/issues/57))
-- ✏️ "taso" or "kin" as sentence starting particle ([#69](https://github.com/ilo-token/ilo-token.github.io/issues/69))
-- ✏️ "anu la" or just "anu" before a full sentence ([#50](https://github.com/ilo-token/ilo-token.github.io/issues/50))
+- ✏️ "taso" or "kin" as sentence starting particle (✅ lifted on the next version!) ([#69](https://github.com/ilo-token/ilo-token.github.io/issues/69))
+- ✏️ "anu" as sentence starting particle (✅ lifted on the next version!) ([#50](https://github.com/ilo-token/ilo-token.github.io/issues/50))
+- ✏️ "anu la" ([#50](https://github.com/ilo-token/ilo-token.github.io/issues/50))
 - ✏️ Preverb ([#59](https://github.com/ilo-token/ilo-token.github.io/issues/59))
 - Multiple sentences (At most 2 sentences are allowed) [Here's why](FAQ#why-not-translate-multiple-sentences)
 - Long text (>500)
