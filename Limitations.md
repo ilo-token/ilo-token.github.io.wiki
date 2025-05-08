@@ -27,7 +27,7 @@ The following are unrecognized by the translator. The pencil emoji ✏️ means 
 The following unrecognized elements can be resolved by making use of the [custom dictionary].
 
 - Words outside of pu, ku suli, and su
-- "kepeken" as headword or modifier e.g. "kepeken e" ([setup available])
+- "kepeken" as headword or modifier e.g. "kepeken e" (✅ lifted on the next version!) ([setup available])
 - "taso" or "kin" as headword (It can be used as modifier)
 - "anu" as content word ([setup available])
 

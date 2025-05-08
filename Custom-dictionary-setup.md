@@ -12,6 +12,8 @@ These setups will modify existing words in the global dictionary. To use these, 
 
 ## "kepeken e"
 
+**Note**: On the next version, "kepeken e" will be recognized.
+
 ```
     use(v) [object];
 ```
