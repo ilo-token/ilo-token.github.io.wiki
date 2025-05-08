@@ -35,6 +35,8 @@ This allows X ala X constructions to be parsed as series of modifiers e.g. "pona
 
 Default setting: unchecked.
 
+**Note**: This setting will be removed in the future and will be hardcoded to be turned on.
+
 This is different from reduplication. To ilo Token, in "pona mute mute", "mute mute" counts as a single element, a reduplication, and will simply be translated as a reduplication in English like "very very good".
 
 If this setting is enabled, repeated modifier can be considered separate so "pona mute mute" can be translated as "many 20 positive qualities". Although this specific translation is filtered out out due to different reason.
