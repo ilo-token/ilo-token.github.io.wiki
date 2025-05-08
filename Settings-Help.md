@@ -38,9 +38,3 @@ Default setting: unchecked.
 This is different from reduplication. To ilo Token, in "pona mute mute", "mute mute" counts as a single element, a reduplication, and will simply be translated as a reduplication in English like "very very good".
 
 If this setting is enabled, repeated modifier can be considered separate so "pona mute mute" can be translated as "many 20 positive qualities". Although this specific translation is filtered out out due to different reason.
-
-## Use hardcoded "anu la" translation
-
-Default setting: unchecked.
-
-This will disable hardcoded "anu la" translation in case you want to define "anu" as content word using the custom dictionary.
