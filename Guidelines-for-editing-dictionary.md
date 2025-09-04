@@ -93,7 +93,7 @@ jan:
     human being(n);
 ```
 
-Sometimes, word units are separated by forward slash `/`. The function of these are dependent on what the tag is but it tends to be for defining different forms or conjugations.
+Sometimes, word units are separated by forward slash `/`. The function of these are dependent on what the tag is but it tends to be for defining different inflections.
 
 ```
 ona:
@@ -179,7 +179,7 @@ pu:
     the(d article) book(n) titled(adj) Toki Pona`:` The Language of Good(n proper);
 ```
 
-ilo Token will automatically apply conjugations e.g. singular and plural forms, but if you wish to force it to be singular only or plural only, add `singular` or `plural` to the tag.
+ilo Token will automatically apply declensions e.g. singular and plural forms, but if you wish to force it to be singular only or plural only, add `singular` or `plural` to the tag.
 
 ```
 telo:
@@ -189,7 +189,7 @@ mani:
     savings(n plural);
 ```
 
-In some cases, automatic conjugation can fail, these tends to happen with pronouns. In these cases, you may use slash `/` and manually define the singular and plural forms, or limit it as singular only or plural only if needed as explained above.
+In some cases, automatic declension can fail, these tends to happen with pronouns. In these cases, you may use slash `/` and manually define the singular and plural forms, or limit it as singular only or plural only if needed as explained above.
 
 ```
 ni:
@@ -207,7 +207,7 @@ TODO: mention gerund
 
 Because personal pronouns has different forms when used as subject or object. We need to define them separately from nouns. Use the tag `(personal pronoun)` to define them.
 
-There is no automatic conjugation. Use slashes `/` and define them as follows: singular subject, singular object, plural subject, and then plural object.
+There is no automatic declension. Use slashes `/` and define them as follows: singular subject, singular object, plural subject, and then plural object.
 
 You also need to specify whether it is first, second, or third person.
 
@@ -314,7 +314,7 @@ Giving an example noun for an explanation: "zero apples", while this refers to z
 
 Take note that we are using "zero" as an example here, don't actually use this example. "zero" is better defined as `0(num)` using [numeral definition](#defining-numerals).
 
-Sometimes, determiners _itself_ has singular or plural forms. In these cases, use slash `/`. There is no automatic conjugation for this.
+Sometimes, determiners _itself_ has singular or plural forms. In these cases, use slash `/`. There is no automatic declension for this.
 
 ```
 ni:
