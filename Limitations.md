@@ -11,10 +11,6 @@ The following are unrecognized by the translator. The pencil emoji ✏️ means 
 <!-- Don't over-complicate, remove the obvious "no one will do this" limitations as well as nonstandard nasin's -->
 
 - ✏️ "X ala X" constructions ([#57](https://github.com/ilo-token/ilo-token.github.io/issues/57))
-- ✏️ "taso" or "kin" as sentence starting particle (✅ lifted on the next version!) ([#69](https://github.com/ilo-token/ilo-token.github.io/issues/69))
-- ✏️ "anu" as sentence starting particle (✅ lifted on the next version!) ([#50](https://github.com/ilo-token/ilo-token.github.io/issues/50))
-- ✏️ "anu la" (✅ lifted on the next version!) ([#50](https://github.com/ilo-token/ilo-token.github.io/issues/50))
-- ✏️ Preverb (✅ lifted on the next version!) ([#59](https://github.com/ilo-token/ilo-token.github.io/issues/59))
 - Multiple sentences (At most 2 sentences are allowed) [Here's why](FAQ#why-not-translate-multiple-sentences)
 - Long text (>500)
 - Non-widespread Toki Pona additions or "nasin"
@@ -27,7 +23,6 @@ The following are unrecognized by the translator. The pencil emoji ✏️ means 
 The following unrecognized elements can be resolved by making use of the [custom dictionary].
 
 - Words outside of pu, ku suli, and su
-- "kepeken" as headword or modifier e.g. "kepeken e" (✅ lifted on the next version!) ([setup available])
 - "taso" or "kin" as headword (It can be used as modifier)
 - "anu" as content word ([setup available])
 

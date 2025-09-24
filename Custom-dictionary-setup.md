@@ -10,20 +10,6 @@ These setups will modify existing words in the global dictionary. To use these, 
     deciding(n gerund);
 ```
 
-## "kepeken e"
-
-**Note**: On the next version, "kepeken e" will be recognized.
-
-```
-    use(v) [object];
-```
-
-If you want to get extra and make ilo Token recognize "kepeken" in the subject or object as content word, add the following definition.
-
-```
-    using(n gerund);
-```
-
 ## "toki" as hello
 
 ```
