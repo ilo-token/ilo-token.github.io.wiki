@@ -1,11 +1,3 @@
-## Use telo misikeke error messages
-
-Default setting: checked.
-
-**Note**: This feature will be removed in the future.
-
-ilo Token's own error messages are terrible and needs working, and so we borrowed functionality from [telo misikeke](https://telo-misikeke.gitlab.io/). telo misikeke is an external tool for automatic spelling and grammar checking of Toki Pona texts. When this setting is turned on, ilo Token will use telo misikeke for error messages instead if possible.
-
 ## Randomize output order
 
 Default setting: unchecked.
@@ -32,13 +24,3 @@ ilo Token will by default display many different inflections if possible. For no
 Default setting: unchecked.
 
 This allows X ala X constructions to be parsed as series of modifiers e.g. "pona ala pona" will be translated as "nicely not good" along with its usual translation "good or not good?". Such interpretation is rare but possible.
-
-## Allow separate repeated modifiers
-
-Default setting: unchecked.
-
-**Note**: This setting will be removed in the future and will be hardcoded to be turned on.
-
-This is different from reduplication. To ilo Token, in "pona mute mute", "mute mute" counts as a single element, a reduplication, and will simply be translated as a reduplication in English like "very very good".
-
-If this setting is enabled, repeated modifier can be considered separate so "pona mute mute" can be translated as "many 20 positive qualities". Although this specific translation is filtered out out due to different reason.
