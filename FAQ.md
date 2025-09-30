@@ -37,10 +37,6 @@ By allowing 2 sentences, we could translate sentences that uses "ni:", we could 
 
 It is a simplified representation of a flowchart. ilo Token's processes can be described with a bunch of flowcharts. This highlights ilo Token is rule-based as opposed to using machine learning.
 
-## Why is it so slow?
-
-It is due to the number of output translation: ilo Token has to process many data. We consider this a bug and might be fixed in the future.
-
 ## Why not translate compounds as one word?
 
 It's theoretically possible to do this by having compound to word dictionary. However, we didn't do it for two reasons: First, we want to discourage [lexicalization](https://sona.pona.la/wiki/Lexicalization). Second, we don't want to compete with Sonja's Toki Pona Dictionary. If you want compound to word translations, [buy the book](https://www.amazon.com/dp/0978292367/).
