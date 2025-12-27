@@ -6,7 +6,7 @@ The translator can't do the following:
 - Infer original names from cartouches with su-style abbreviation.
 - Provide every possible translation of the text: There can be valid interpretation that ilo Token doesn't cover.
 
-The following are unrecognized by the translator. The pencil emoji ✏️ means it is a limitation due to being work in progress and it will be lifted soon.
+The following are unrecognized by the translator. The pencil emoji ✏️ means it is a limitation due to being work in progress and it will be lifted soon. ⚠️ It's possible that I missed other things; If you see unrecognized constructions that isn't on this list, please tell me.
 
 <!-- Don't over-complicate, remove the obvious "no one will do this" limitations as well as nonstandard nasin's -->
 
