@@ -39,4 +39,4 @@ It is a simplified representation of a flowchart. ilo Token's processes can be d
 
 ## Why not translate compounds as one word?
 
-This could lead to encouraging [lexicalization](https://sona.pona.la/wiki/Lexicalization). However, this can still be added with warnings and disclaimers. I believe learners shouldn't be deprived of information but be warned when necessary. Another reason this isn't implemented yet is this requires a lot of effort to be developed. It's under consideration however.
+This could lead to encouraging [lexicalization](https://sona.pona.la/wiki/Lexicalization). However, this can still be added as an optional feature with disclaimers. I believe learners shouldn't be deprived of information but be warned when necessary. Another reason this isn't implemented yet is this requires a lot of effort to be developed. It's under consideration however.
