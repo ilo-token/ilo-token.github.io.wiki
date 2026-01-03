@@ -39,4 +39,4 @@ It is a simplified representation of a flowchart. ilo Token's processes can be d
 
 ## Why not translate compounds as one word?
 
-It's theoretically possible to do this by having compound to word dictionary. However, we didn't do it for two reasons: First, we want to discourage [lexicalization](https://sona.pona.la/wiki/Lexicalization). Second, we don't want to compete with Sonja's Toki Pona Dictionary. If you want compound to word translations, [buy the book](https://www.amazon.com/dp/0978292367/).
+This could lead to encouraging [lexicalization](https://sona.pona.la/wiki/Lexicalization). However, this can still be added with warnings and disclaimers. I believe learners shouldn't be deprived of information but be warned when necessary. Another reason this isn't implemented yet is this requires a lot of effort to be developed. It's under consideration however.
