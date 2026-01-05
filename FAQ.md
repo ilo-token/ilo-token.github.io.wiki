@@ -40,3 +40,14 @@ It is a simplified representation of a flowchart. ilo Token's processes can be d
 ## Why not translate compounds as one word?
 
 This could lead to encouraging [lexicalization](https://sona.pona.la/wiki/Lexicalization). However, this can still be added as an optional feature with disclaimers. I believe learners shouldn't be deprived of information but be warned when necessary. Another reason this isn't implemented yet is this requires a lot of effort to be developed. It's under consideration however.
+
+## Why it doesn't understand X?
+
+Marginal words are not implemented due to following reason:
+
+- We want to capture how the word is used, not just how the coiner intended it to be.
+- Marginal words tend to be experimental.
+
+For marginal grammatical words and features. This is a lot more difficult to implement than semantic words. It's not worth doing when it's for few people.
+
+I don't believe ilo Token should be a place for experimentation. Just implementing and maintaining core words is already difficult enough.
