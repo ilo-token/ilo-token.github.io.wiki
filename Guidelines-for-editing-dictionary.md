@@ -14,7 +14,7 @@ be used to extend ilo Token with more non-pu words. However, it comes with limit
 
 ## Note to readers
 
-We want this document to be as approachable and accessible as possible. We don't want it to be overly technical. If
+It is preferable this document is as approachable, accessible, and without technicality as much as possible. If
 something is confusing, please report it:
 
 - [GitHub](https://github.com/ilo-token/ilo-token.github.io), you're already here! (
@@ -25,7 +25,7 @@ something is confusing, please report it:
 
 ## Target vocabulary for global dictionary
 
-We're not going to add more words. Unless it gets added in lipu Linku in "common" category.
+Most likely, no words are going to be added. Unless it gets added in lipu Linku in "common" category.
 
 The target vocabulary for ilo Token is:
 
@@ -41,7 +41,7 @@ categories shall stay in ilo Token.
 
 In order to use the custom dictionary, you need to be familiar with the syntax of the dictionary. You can read the
 syntax guidelines further below; Make use of the table of contents found in the
-sidebar. [We also provide some quick dictionary setups](Custom-dictionary-setup).
+sidebar. [There are quick custom dictionary setup](Custom-dictionary-setup).
 
 The interface should be straightforward. At the top of the modal window is the Import Word text box. It is used to
 import existing definitions from the global dictionary so you can then extend or modify it.
@@ -73,7 +73,7 @@ in the global dictionary. Even the global dictionary comes with limitations. Som
 
 ## Code structure
 
-We recommend [taking a look at the global dictionary][global dictionary] first to get a sense of how it is written down.
+[Please take a look at the global dictionary][global dictionary] first to get a sense of how it is written down.
 You'll see that it is defined like the following:
 
 ```
@@ -88,7 +88,7 @@ another word:
 
 Syntax is important, please don't forget the semicolon.
 
-Sometimes, words are considered synonyms like "ale" and "ali". In these cases, we merge them together:
+Sometimes, words are considered synonyms like "ale" and "ali". In these cases, these are merged:
 
 ```
 ale, ali:
@@ -141,7 +141,7 @@ olin:
 All of these syntax isn't free-form, it must follow a certain pattern. ilo Token isn't going to magically understand it
 all. Definitions may be rewritten or simplified in order to fit within the limitations.
 
-"kokosila" for example has to be written like the following, we can't add the "in an environment where Toki Pona is more
+"kokosila" for example has to be written like the following, there is no "in an environment where Toki Pona is more
 appropriate" part.
 
 ```
@@ -238,8 +238,8 @@ TODO: mention gerund
 
 ## Defining personal pronouns
 
-Because personal pronouns has different forms when used as subject or object. We need to define them separately from
-nouns. Use the tag `(personal pronoun)` to define them.
+Because personal pronouns has different forms when used as subject or object. These are defined separately from nouns.
+Use the tag `(personal pronoun)` to define them.
 
 There is no automatic declension. Use slashes `/` and define them as follows: singular subject, singular object, plural
 subject, and then plural object.
@@ -294,9 +294,9 @@ These are just rough categories to aid in sorting adjective and are not set in s
 please open a new issue.
 
 Some adjectives may belong in two or more categories, in these cases, test it out. Here's an example: the "land" in "
-land animal", it can be `origin` or `qualifier`. We'll try it with another adjective whose category is in the middle of
-`origin` and `qualifier`, let's say "hard" which is `material`. Then we'll test it: "hard land animal" or "land hard
-animal", the former feels less awkward, and so we can determine "land" in "land animal" is a `qualifier`.
+land animal", it can be `origin` or `qualifier`. Try it with another adjective whose category is in the middle of
+`origin` and `qualifier`, let's say "hard" which is `material`. Then test it: "hard land animal" or "land hard
+animal", the former feels less awkward, and so it can be determined "land" in "land animal" is a `qualifier`.
 
 Adjectives may be followed by adverb.
 
@@ -360,7 +360,7 @@ ala:
 Giving an example noun for an explanation: "zero apples", while this refers to zero apples, it is grammatically plural
 by its form.
 
-Take note that we are using "zero" as an example here, don't actually use this example. "zero" is better defined as
+Take note that "zero" is used as an example here, don't actually use this example. "zero" is better defined as
 `0(num)` using [numeral definition](#defining-numerals).
 
 Sometimes, determiners _itself_ has singular or plural forms. In these cases, use slash `/`. There is no automatic
@@ -475,7 +475,7 @@ n:
     hm/hmm/hmmm(f);
 ```
 
-You may provide just 2 forms, but we recommend sticking to 3.
+You may provide just 2 forms, but sticking to 3 is recommended.
 
 ```
 a:
@@ -575,8 +575,9 @@ reorder the definitions from most-likely definition to least.
 
 ## Avoiding calques and confusing definitions
 
-We borrow definitions from [lipu Linku] which itself avoids calques. However, we still need to avoid words that
-_generally_ has multiple meaning that could be confused at. For example, the word "cool", which is simultaneously the
+ilo Token borrows definitions from [lipu Linku] which itself avoids calques. However, words that
+_generally_ has multiple meaning that could be confused at should be avoided. For example, the word "cool", which is
+simultaneously the
 word for "lete" and "epiku" which have different meaning, so the word "cool" should be avoided.
 
 ## Shrinking down definition number
@@ -586,7 +587,8 @@ if possible, try to use words with broad meaning that aligns well with the Toki 
 
 ## Using [lipu Linku]
 
-We recommend using [lipu Linku] as a reference. lipu Linku is very high quality. You may borrow definitions from it. You
+Using [lipu Linku] as a reference is recommended. lipu Linku is very high quality. You may borrow definitions from it.
+You
 may deviate from lipu Linku if needed. Consider contributing to lipu Linku as well.
 
 [lipu Linku]: https://linku.la/

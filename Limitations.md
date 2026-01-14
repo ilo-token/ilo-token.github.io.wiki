@@ -8,8 +8,8 @@ The translator can't do the following:
 - Provide every possible translation of the text: There can be valid interpretation that ilo Token doesn't cover.
 
 The following are unrecognized by the translator. The pencil emoji ✏️ means it is a limitation due to being work in
-progress, and it will be lifted soon. It's possible that I missed other things; If you see unrecognized constructions
-that isn't on this list, please tell me.
+progress, and it will be lifted soon. It's possible that other things are missed; If you see unrecognized constructions
+that isn't on this list, please tell.
 
 <!-- Don't over-complicate, remove the obvious "no one will do this" limitations as well as nonstandard nasin's -->
 
