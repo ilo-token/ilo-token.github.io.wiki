@@ -1,9 +1,9 @@
 ## Why did you make ilo Token?
 
-jan Koko loved the idea of automated Toki Pona analysis or parsers that takes account of many possible grammatical
+ko Koko loved the idea of automated Toki Pona analysis or parsers that takes account of many possible grammatical
 interpretation of the input Toki Pona texts. That "tawa" could be a preposition or a modifier, such tool will output
 both. Then another idea clicked: a translator that also takes account of its many possible _semantic_ interpretation.
-That "sike" could mean a circle or a cycle. jan Koko loved this
+That "sike" could mean a circle or a cycle. ko Koko loved this
 idea that they have to build it.
 
 ## Why can't it translate from English to Toki Pona?
@@ -17,7 +17,7 @@ By "smaller" and "easier" it doesn't mean it is trivial. ilo Token itself have t
 it
 is easier than translating the other way around.
 
-jan Koko personally think instead of rule-based approach, using machine learning would be preferable for English (or any
+ko Koko personally think instead of rule-based approach, using machine learning would be preferable for English (or any
 language) to Toki Pona machine translation. That is, if there's enough data set available. Otherwise, the translation
 would be inaccurate. There isn't much data set available in Toki Pona because the language is still
 young. [There are already existing machine learning translators nonetheless][machine learning translators].
@@ -60,7 +60,7 @@ This highlights ilo Token is rule-based as opposed to using machine learning.
 ## Why not translate compounds as one word?
 
 This could lead to encouraging [lexicalization](https://sona.pona.la/wiki/Lexicalization). However, this can still be
-added as an optional feature with disclaimers. jan Koko believe learners shouldn't be deprived of information but be
+added as an optional feature with disclaimers. ko Koko believe learners shouldn't be deprived of information but be
 warned
 when necessary. Another reason this isn't implemented yet is this requires a lot of effort to be developed. However,
 it's under consideration.
@@ -75,7 +75,7 @@ Marginal words are not implemented due to following reason:
 For marginal grammatical words and features. This is a lot more difficult to implement than semantic words. It's not
 worth doing when it's for few people.
 
-jan Koko doesn't believe ilo Token should be a place for experimentation. Just implementing and maintaining core words
+ko Koko doesn't believe ilo Token should be a place for experimentation. Just implementing and maintaining core words
 is
 already
 difficult enough.
