@@ -1,12 +1,15 @@
 The translator can't do the following:
 
 - Translate English into Toki Pona. [Here's why](FAQ#why-cant-it-translate-from-english-to-toki-pona).
-- Translate compounds as a whole such as translating "tomo tawa" into "vehicle". [Here's why](FAQ#why-not-translate-compounds-as-one-word).
+- Translate compounds as a whole such as translating "tomo tawa" into "
+  vehicle". [Here's why](FAQ#why-not-translate-compounds-as-one-word).
 - Translate Tokiponized proper words into un-Tokiponized words such as translating "Manka" into "Minecraft".
 - Infer original names from cartouches with su-style abbreviation.
 - Provide every possible translation of the text: There can be valid interpretation that ilo Token doesn't cover.
 
-The following are unrecognized by the translator. The pencil emoji ✏️ means it is a limitation due to being work in progress and it will be lifted soon. It's possible that I missed other things; If you see unrecognized constructions that isn't on this list, please tell me.
+The following are unrecognized by the translator. The pencil emoji ✏️ means it is a limitation due to being work in
+progress, and it will be lifted soon. It's possible that I missed other things; If you see unrecognized constructions
+that isn't on this list, please tell me.
 
 <!-- Don't over-complicate, remove the obvious "no one will do this" limitations as well as nonstandard nasin's -->
 
@@ -29,12 +32,18 @@ The following unrecognized elements can be resolved by making use of the [custom
 - "anu" as content word ([setup available])
 
 [setup available]: Custom-dictionary-setup
+
 [custom dictionary]: Guidelines-for-editing-dictionary
 
-There are even more pedantic limitations listed in the source code: [`src/parser/filter.ts`](https://github.com/ilo-token/ilo-token.github.io/blob/master/src/parser/filter.ts). Some of the limitations might be lifted later.
+There are even more pedantic limitations listed in the source code: [
+`src/parser/filter.ts`](https://github.com/ilo-token/ilo-token.github.io/blob/master/src/parser/filter.ts). Some of the
+limitations might be lifted later.
 
 ## Disclaimer
 
-ilo Token is not authoritative. The accuracy of translations must always be questioned. Errors doesn't mean the Toki Pona text is invalid. The output translations aren't exhaustive: There can be valid interpretation that ilo Token doesn't cover.
+ilo Token is not authoritative. The accuracy of translations must always be questioned. Errors doesn't mean the Toki
+Pona text is invalid. The output translations aren't exhaustive: There can be valid interpretation that ilo Token
+doesn't cover.
 
-While ilo Token can serve as a dictionary, it is not a substitute for high quality dictionaries such as [lipu Linku](https://linku.la/).
+While ilo Token can serve as a dictionary, it is not a substitute for high quality dictionaries such
+as [lipu Linku](https://linku.la/).
