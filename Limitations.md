@@ -20,6 +20,7 @@ The following are unrecognized by the translator. The pencil emoji ✏️ means 
 - Preposition within subject or phrase
 - Sentence with both "li" and "o" (If separated by "la", it is recognized)
 - Multiple "pi" (partly recognized, some constructions are recognized, some aren't)
+- "X pi Y en Z"
 
 The following unrecognized elements can be resolved by making use of the [custom dictionary].
 
