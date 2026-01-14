@@ -11,13 +11,13 @@ The following are unrecognized by the translator. The pencil emoji ✏️ means 
 <!-- Don't over-complicate, remove the obvious "no one will do this" limitations as well as nonstandard nasin's -->
 
 - ✏️ "X ala X" constructions ([#57](https://github.com/ilo-token/ilo-token.github.io/issues/57))
+- ✏️ Preposition within subject or phrase ([#88](https://github.com/ilo-token/ilo-token.github.io/issues/88))
 - Multiple sentences (At most 2 sentences are allowed) [Here's why](FAQ#why-not-translate-multiple-sentences)
 - Long text (>500)
 - Non-widespread Toki Pona additions or "nasin"
 - Quotation
 - Preverb with modifiers other than "ala"
 - Preposition with modifiers other than "ala"
-- Preposition within subject or phrase
 - Sentence with both "li" and "o" (If separated by "la", it is recognized)
 - Multiple "pi" (partly recognized, some constructions are recognized, some aren't)
 - "X pi Y en Z"
