@@ -1,8 +1,8 @@
 The translator can't do the following:
 
-- Translate English into Toki Pona. [Here's why](FAQ#why-cant-it-translate-from-english-to-toki-pona).
+- Translate English into Toki Pona; [Here's why](FAQ#why-cant-it-translate-from-english-to-toki-pona).
 - Translate compounds as a whole such as translating "tomo tawa" into "
-  vehicle". [Here's why](FAQ#why-not-translate-compounds-as-one-word).
+  vehicle"; [Here's why](FAQ#why-not-translate-compounds-as-one-word).
 - Translate Tokiponized proper words into un-Tokiponized words such as translating "Manka" into "Minecraft".
 - Infer original names from cartouches with su-style abbreviation.
 - Provide every possible translation of the text: There can be valid interpretation that ilo Token doesn't cover.
@@ -14,14 +14,14 @@ progress, and it will be lifted soon.
 
 - ✏️ "X ala X" constructions ([#57](https://github.com/ilo-token/ilo-token.github.io/issues/57))
 - ✏️ Preposition within subject or phrase ([#88](https://github.com/ilo-token/ilo-token.github.io/issues/88))
-- Words outside of pu, ku suli, and su*
-- "taso" or "kin" as headword (It can be used as modifier)*
-- "anu" as content word ([setup available])*
-- Multiple sentences (At most 2 sentences are allowed) [Here's why](FAQ#why-not-translate-multiple-sentences)
+- Words outside of pu, ku suli, and su*; [Here's why](FAQ#why-it-doesnt-understand-x)
+- "taso" or "kin" as headword* (It can be used as modifier)
+- "anu" as content word* ([setup available])
+- Multiple sentences (At most 2 sentences are allowed); [Here's why](FAQ#why-not-translate-multiple-sentences)
 - Long text (>500)
 - Characters outside of Latin alphabets and punctuations, and UCSUR characters
-- Uncommon grammatical features or "nasin"
-- Uncommon use of punctuation
+- Uncommon grammatical features or "nasin"; [Here's why](FAQ#why-it-doesnt-understand-x)
+- Uncommon use of punctuation; [Here's why](FAQ#why-it-doesnt-understand-x)
 - Ungrammatical constructions and beginner mistakes
 - Quotation
 - Preverb with modifiers other than "ala"

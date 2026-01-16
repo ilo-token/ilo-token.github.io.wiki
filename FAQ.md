@@ -72,7 +72,8 @@ Marginal words are not implemented due to following reason:
 - It is preferable to capture how the word is used, not just how the coiner intended it to be.
 - Marginal words tend to be experimental.
 
-For marginal grammatical words and features. This is a lot more difficult to implement than semantic words. It's not
+For marginal grammatical features and use of punctuation. This is a lot more difficult to implement than semantic words.
+It's not
 worth doing when it's for few people.
 
 ko Koko doesn't believe ilo Token should be a place for experimentation. Just implementing and maintaining core words
