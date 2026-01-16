@@ -8,28 +8,28 @@ The translator can't do the following:
 - Provide every possible translation of the text: There can be valid interpretation that ilo Token doesn't cover.
 
 The following are unrecognized by the translator. The pencil emoji ✏️ means it is a limitation due to being work in
-progress, and it will be lifted soon. It's possible that other things are missed; If you see unrecognized constructions
-that isn't on this list, please tell.
+progress, and it will be lifted soon.
 
 <!-- Don't over-complicate, remove the obvious "no one will do this" limitations as well as nonstandard nasin's -->
 
 - ✏️ "X ala X" constructions ([#57](https://github.com/ilo-token/ilo-token.github.io/issues/57))
 - ✏️ Preposition within subject or phrase ([#88](https://github.com/ilo-token/ilo-token.github.io/issues/88))
+- Words outside of pu, ku suli, and su*
+- "taso" or "kin" as headword (It can be used as modifier)*
+- "anu" as content word ([setup available])*
 - Multiple sentences (At most 2 sentences are allowed) [Here's why](FAQ#why-not-translate-multiple-sentences)
 - Long text (>500)
-- Non-widespread Toki Pona additions or "nasin"
+- Characters outside of Latin alphabets and punctuations, and UCSUR characters
+- Non-widespread grammatical features or "nasin"
+- Non-widespread use of punctuation
+- Ungrammatical constructions and beginner mistakes
 - Quotation
 - Preverb with modifiers other than "ala"
 - Preposition with modifiers other than "ala"
 - Sentence with both "li" and "o" (If separated by "la", it is recognized)
 - Multiple "pi" (partly recognized, some constructions are recognized, some aren't)
-- "X pi Y en Z"
 
-The following unrecognized elements can be resolved by making use of the [custom dictionary].
-
-- Words outside of pu, ku suli, and su
-- "taso" or "kin" as headword (It can be used as modifier)
-- "anu" as content word ([setup available])
+*You can extend ilo Token by making use of [custom dictionary].
 
 [setup available]: Custom-dictionary-setup
 
