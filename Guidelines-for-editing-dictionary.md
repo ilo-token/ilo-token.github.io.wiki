@@ -14,7 +14,7 @@ be used to extend ilo Token with more non-pu words. However, it comes with limit
 
 ## Note to readers
 
-It is preferable this document is as approachable, accessible, and without technicality as much as possible. If
+It is preferable this document is as approachable, accessible, and with the least technicality as much as possible. If
 something is confusing, please report it:
 
 - [GitHub](https://github.com/ilo-token/ilo-token.github.io), you're already here! (
