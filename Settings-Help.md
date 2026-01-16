@@ -8,7 +8,8 @@ Exactly what it says. When turned on, ilo Token will randomize output order.
 
 Default setting: unchecked.
 
-This enables users to insert newline in the text box by pressing `Enter` with `Ctrl + Enter` to execute translation. ilo
+This enables users to insert newline in the text box by pressing `Enter`. `Ctrl + Enter` is then used to execute
+translation. ilo
 Token
 will always recognize multiline text regardless of this setting. One can always use `Shift + Enter` to insert newline.
 
