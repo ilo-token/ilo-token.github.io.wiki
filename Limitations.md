@@ -20,8 +20,8 @@ progress, and it will be lifted soon.
 - Multiple sentences (At most 2 sentences are allowed) [Here's why](FAQ#why-not-translate-multiple-sentences)
 - Long text (>500)
 - Characters outside of Latin alphabets and punctuations, and UCSUR characters
-- Non-widespread grammatical features or "nasin"
-- Non-widespread use of punctuation
+- Uncommon grammatical features or "nasin"
+- Uncommon use of punctuation
 - Ungrammatical constructions and beginner mistakes
 - Quotation
 - Preverb with modifiers other than "ala"
