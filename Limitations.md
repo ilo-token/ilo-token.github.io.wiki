@@ -41,7 +41,7 @@ limitations might be lifted later.
 
 ## Disclaimer
 
-ilo Token is not authoritative. The accuracy of translations must always be questioned. Errors doesn't mean the Toki
+ilo Token is not authoritative. The accuracy of translations must always be reverified. Errors doesn't mean the Toki
 Pona text is invalid. The output translations aren't exhaustive: There can be valid interpretation that ilo Token
 doesn't cover.
 
