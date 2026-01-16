@@ -10,7 +10,7 @@ see. [The global dictionary lives within the source code][global dictionary] and
 
 The custom dictionary lives within the website and is different for everyone. The main purpose of custom dictionary is
 to be able to customize the dictionary and test it without bothering to use GitHub. Although the custom dictionary can
-be used to extend ilo Token with more non-pu words. However, it comes with limitations.
+be used to extend ilo Token with more words. However, it comes with limitations.
 
 ## Note to readers
 
@@ -63,7 +63,7 @@ global dictionary:
 
 ## Custom dictionary limitations
 
-If you're interested in extending ilo Token with more non-pu words, know that the dictionary is designed only for words
+If you're interested in extending ilo Token with more words, know that the dictionary is designed only for words
 in the global dictionary. Even the global dictionary comes with limitations. Some but not all limitations include:
 
 - No more particles and other grammatical words such as "alu".
