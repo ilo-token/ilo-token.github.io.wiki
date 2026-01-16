@@ -11,7 +11,7 @@ Default setting: unchecked.
 This enables users to insert newline in the text box by pressing `Enter` with `Ctrl + Enter` for translation. ilo Token
 will always recognize multiline text regardless of this setting. One can always use `Shift + Enter` to insert newline.
 
-This is primarily intended for multiline UCSUR input which may only span few sentences. ilo Token will never recognize
+This is primarily intended for multiline UCSUR input which may only span few characters. ilo Token will never recognize
 multiple sentences or long texts.
 
 ## Singular and plural forms / Verb tenses
