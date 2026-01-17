@@ -1,3 +1,8 @@
+The translator can recognize the following:
+
+- Latin text
+- UCSUR text
+
 The translator can't do the following:
 
 - Translate English into Toki Pona; [Here's why](FAQ#why-cant-it-translate-from-english-to-toki-pona).
