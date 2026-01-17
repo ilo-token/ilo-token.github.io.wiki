@@ -39,8 +39,8 @@ Word support is tiered:
   added if it happens to function like one of the fully supported words. If it
   however needs special attention e.g. it's a particle, it may be better to
   exclude these words than have a broken definition. If there are major changes
-  to the dictionary that requires changing every definition, ko Koko may remove
-  these words with the expectation that a contributor will fix it and add it
+  to the dictionary that requires changing every definition, ko Koko may disable
+  these words with the expectation that a contributor will fix it and enable it
   again.
 
 When a word becomes a sandbox word, it is immediately removed. However, the
