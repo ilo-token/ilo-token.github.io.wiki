@@ -14,6 +14,9 @@ progress, and it will be lifted soon.
 
 - ✏️ "X ala X" constructions ([#57](https://github.com/ilo-token/ilo-token.github.io/issues/57))
 - ✏️ Preposition within subject or phrase ([#88](https://github.com/ilo-token/ilo-token.github.io/issues/88))
+-  ✏️Combined number glyphs ([#34](https://github.com/ilo-token/ilo-token.github.io/issues/35))
+- nasin sitelen kalama pi linja lili a.k.a. cartouche tally marks (As soon as UCSUR added this, it will be implemented
+  right away)
 - Words outside of pu, ku suli, and su*; [Here's why](FAQ#why-it-doesnt-understand-x)
 - "taso" or "kin" as headword* (It can be used as modifier)
 - "anu" as content word* ([setup available])
