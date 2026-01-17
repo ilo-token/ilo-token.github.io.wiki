@@ -20,9 +20,8 @@ progress, and it will be lifted soon.
 - ✏️ "X ala X" constructions ([#57](https://github.com/ilo-token/ilo-token.github.io/issues/57))
 - ✏️ Preposition within subject or phrase ([#88](https://github.com/ilo-token/ilo-token.github.io/issues/88))
 - ✏️ Combined number glyphs ([#34](https://github.com/ilo-token/ilo-token.github.io/issues/35))
-- nasin sitelen kalama pi linja lili a.k.a. cartouche tally marks (As soon as UCSUR added this, it will be implemented
-  right away)
-- Words outside of pu, ku suli, and su*; [Here's why](FAQ#why-it-doesnt-understand-x)
+- Linku sandbox words a.k.a. proposed words that are not in active use; [Here's why](FAQ#why-it-doesnt-understand-x); (
+  Some words are not yet implemented, [you can help!](Guidelines-for-editing-dictionary))
 - Multiple sentences (At most 2 sentences are allowed); [Here's why](FAQ#why-not-translate-multiple-sentences)
 - Long text (>500)
 - Characters outside of Latin alphabets and punctuations, and UCSUR characters
@@ -34,10 +33,10 @@ progress, and it will be lifted soon.
 - Preposition with modifiers other than "ala"
 - Sentence with both "li" and "o" (If separated by "la", it is recognized)
 - Multiple "pi" (partly recognized, some constructions are recognized, some aren't)
-- "taso" or "kin" as headword* (It can be used as modifier)
-- "anu" as content word* ([setup available])
-
-*You can extend ilo Token by making use of [custom dictionary].
+- "taso" or "kin" as headword
+- "anu" as content word ([setup available])
+- nasin sitelen kalama pi linja lili a.k.a. cartouche tally marks (As soon as UCSUR added this, it will be implemented
+  right away)
 
 [setup available]: Custom-dictionary-setup
 

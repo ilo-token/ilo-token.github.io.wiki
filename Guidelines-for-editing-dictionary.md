@@ -23,18 +23,22 @@ something is confusing, please report it:
   Private)
 - [Email](mailto:neverrare@proton.me) (Private)
 
-## Target vocabulary for global dictionary
+## Target vocabulary and supported words
 
-Most likely, no words are going to be added. Unless it gets added in lipu Linku in "common" category.
+Word support is tiered:
 
-The target vocabulary for ilo Token is:
+- From Linku core to common: These are fully supported words. The parser and translator will be modified to accommodate
+  these words.
+- From Linku uncommon to obscure: These are merely accepted words and are not actively maintained by ko Koko and will
+  solely rely on contributors. It can be
+  added if it happens to function like one of the fully supported words. If it however needs special attention e.g. it's
+  a particle, it may be better to exclude these words than have a broken definition. If there are major changes to the
+  dictionary that requires
+  changing every definition, ko Koko may remove these words with the expectation that a contributor will fix it and add
+  it again.
 
-- Words listed in pu.
-- Words listed in nimi ku suli.
-- Words used in su.
-- Words listed in lipu Linku from core to common.
-
-Once a word no longer meets the criteria, it will be removed to reduce maintenance pressure.
+When a word becomes a sandbox word, it is immediately removed. However, the information shall be retained in case it
+returned.
 
 ## Using the custom dictionary
 
@@ -59,16 +63,6 @@ global dictionary:
 - [Google forms](https://docs.google.com/forms/d/e/1FAIpQLSfdDEMbde9mieybZdbZr8haRzNzGsg0BVkuTIzuHaATCdcrlw/viewform?usp=sf_link) (
   Private)
 - [Email](mailto:neverrare@proton.me) (Private)
-
-## Custom dictionary limitations
-
-If you're interested in extending ilo Token with more words, know that the dictionary is designed only for words
-in the global dictionary. Even the global dictionary comes with limitations. Some but not all limitations include:
-
-- No more particles and other grammatical words such as "alu".
-- With preverbs, your only choice are linking verbs, catenative verbs, and modal verbs.
-- Words starting with uppercase letter such as "Pingo" is undefinable since it is different from the convention. It can
-  only be recognized as a proper word. "kalamARR" however is definable.
 
 ## Code structure
 
