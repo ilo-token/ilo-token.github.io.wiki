@@ -33,12 +33,12 @@ preferable.
 
 ## Why not translate multiple sentences?
 
-The translator is limited to translating at most 2 sentences. There are two reasons:
+ilo Token is limited to translating at most 2 sentences. There are two reasons:
 
-1. The translator considers many ways the original Toki Pona text could be interpreted and outputs multiple results. If
+1. ilo Token considers many ways the original Toki Pona text could be interpreted and outputs multiple results. If
    it accepts multiple sentences, the output would grow exponentially as there are many sentences.
 2. When the original Toki Pona text spans multiple sentences, it's important to take note of context between sentences,
-   which the translator cannot do. This is the main reason it is disallowed.
+   which ilo Token cannot do. This is the main reason it is disallowed.
 
 By allowing 2 sentences, it could translate sentences that uses "ni:", it could also translate sentences in form "X o,
 Y" which are technically 2 sentences according to ilo Token.

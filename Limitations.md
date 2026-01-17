@@ -1,9 +1,9 @@
-The translator can recognize the following:
+ilo Token can recognize the following:
 
 - Latin text
 - UCSUR text
 
-The translator can't do the following:
+ilo Token can't do the following:
 
 - Translate English into Toki Pona; [Here's why](FAQ#why-cant-it-translate-from-english-to-toki-pona).
 - Translate compounds as a whole such as translating "tomo tawa" into "
@@ -12,7 +12,7 @@ The translator can't do the following:
 - Infer original names from cartouches with su-style abbreviation.
 - Provide every possible translation of the text: There can be valid interpretation that ilo Token doesn't cover.
 
-The following are unrecognized by the translator. The pencil emoji ✏️ means it is a limitation due to being work in
+The following are unrecognized by ilo Token. The pencil emoji ✏️ means it is a limitation due to being work in
 progress, and it will be lifted soon.
 
 <!-- Don't over-complicate, remove the obvious "no one will do this" limitations as well as nonstandard nasin's -->
