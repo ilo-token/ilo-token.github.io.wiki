@@ -32,7 +32,6 @@ limitation due to being work in progress, and it will be lifted soon.
 - Multiple sentences (At most 2 sentences are allowed);
   [Here's why](FAQ#why-not-translate-multiple-sentences)
 - Long text (>500)
-- Characters outside of Latin alphabets and punctuations, and UCSUR characters
 - Uncommon grammatical features or "nasin";
   [Here's why](FAQ#why-it-doesnt-understand-x)
 - Uncommon use of punctuation; [Here's why](FAQ#why-it-doesnt-understand-x)
