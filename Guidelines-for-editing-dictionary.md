@@ -99,8 +99,8 @@ seli:
 `burn` is the word unit, `(v)` is the tag, and `[object]` is the placeholder.
 Word units and tags always comes together, the tag represents what kind the word
 is, usually it's part of speech. Placeholders represents a place that ilo Token
-may fill in. Although placeholders are actually mainly
-used to keep the definitions as unambiguous as possible.
+may fill in. Although placeholders are actually mainly used to keep the
+definitions as unambiguous as possible.
 
 A word unit may span multiple words:
 
@@ -224,9 +224,9 @@ mani:
 ```
 
 In some cases, automatic declension can fail, these tend to happen with
-pronouns. In these cases, use slash `/` and manually define the singular
-and plural forms, or limit it as singular only or plural only if needed as
-explained above.
+pronouns. In these cases, use slash `/` and manually define the singular and
+plural forms, or limit it as singular only or plural only if needed as explained
+above.
 
 ```
 ni:
@@ -490,8 +490,8 @@ pona:
     nicely(adv);
 ```
 
-Mark "not" as negative. When encountered with verb, ilo Token will
-perform special hardcoded verb negation e.g. "I do not continue".
+Mark "not" as negative. When encountered with verb, ilo Token will perform
+special hardcoded verb negation e.g. "I do not continue".
 
 ```
 ala:
@@ -587,9 +587,10 @@ lili:
 ## Defining particle definition
 
 These are for Toki Pona particles. The functionality of particles are hardcoded
-and cannot be customized with the dictionary alone. These definitions are only used
-in dictionary mode when ilo Token is queried with a single word. Use the closest
-English word that the word can translate to. Use the tag `(particle def)`.
+and cannot be customized with the dictionary alone. These definitions are only
+used in dictionary mode when ilo Token is queried with a single word. Use the
+closest English word that the word can translate to. Use the tag
+`(particle def)`.
 
 ```
 anu:
