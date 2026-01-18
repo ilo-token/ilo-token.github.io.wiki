@@ -26,7 +26,7 @@ simple present, and simple future. This may clutter the output so alternative
 options exists:
 
 - Condensed &ndash; This will condense different inflections using parentheses
-  or slashes like this: "food(s)", " leaf/leaves".
+  or slashes like this: "food(s)", "leaf/leaves".
 - Show singular only / Show present only &ndash; This will only display singular
   form or present tense if possible.
 

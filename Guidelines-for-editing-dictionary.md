@@ -8,7 +8,8 @@ ilo Token has two dictionaries: global dictionary and custom dictionary.
 
 The global dictionary contains definitions that everyone will see.
 [The global dictionary lives within the source code][global dictionary] and may
-be edited by anyone through GitHub.
+be edited by anyone through GitHub. ko Koko will accept submission if you don't
+feel like using GitHub.
 
 The custom dictionary lives within the website and is different for everyone.
 The main purpose of custom dictionary is to be able to customize the dictionary
@@ -17,16 +18,9 @@ be used to extend ilo Token with more words. However, it comes with limitations.
 
 ## Note to readers
 
-It is preferable this document is as approachable, accessible, and with the
-least technicality as much as possible. If something is confusing, please report
-it:
-
-- [GitHub](https://github.com/ilo-token/ilo-token.github.io), you're already
-  here! ( Public)
-  ([Contributing Instruction](https://github.com/ilo-token/ilo-token.github.io/blob/master/CONTRIBUTING.md))
-- [Google forms](https://docs.google.com/forms/d/e/1FAIpQLSfdDEMbde9mieybZdbZr8haRzNzGsg0BVkuTIzuHaATCdcrlw/viewform?usp=sf_link)
-  ( Private)
-- [Email](mailto:neverrare@proton.me) (Private)
+The author of this document want this to be as approachable, accessible, and
+with the least technicality as much as possible. If something is confusing,
+please report it.
 
 ## Target vocabulary and supported words
 
@@ -53,26 +47,19 @@ of the dictionary. You can read the syntax guidelines further below; Make use of
 the table of contents found in the sidebar.
 [There are quick custom dictionary setup](Custom-dictionary-setup).
 
-The interface should be straightforward. At the top of the modal window is the
-Import Word text box. It is used to import existing definitions from the global
-dictionary so you can then extend or modify it.
+The interface should be fairly straightforward. At the top of the modal window
+is the Import Word text box. It is used to import existing definitions from the
+global dictionary so you can then modify it.
 
-At the center is the custom dictionary. You don't need to add every word there.
-You can just add words you'll modify or introduce.
+At the center is the custom dictionary. The custom dictionary inherits from the
+global dictionary so you don't have to import every word.
 
 At the bottom counts how many errors there are in the custom dictionary, click
-it to reveal error messages so you can fix it. You can click error messages to
-point you where the error occurred.
+it to reveal error messages so you can fix it. You can click the error messages
+to point you where the error occurred.
 
 If you think your custom dictionary setup is better than the global dictionary.
-Please tell us so it can be added to the global dictionary:
-
-- [GitHub](https://github.com/ilo-token/ilo-token.github.io), you're already
-  here! ( Public)
-  ([Contributing Instruction](https://github.com/ilo-token/ilo-token.github.io/blob/master/CONTRIBUTING.md))
-- [Google forms](https://docs.google.com/forms/d/e/1FAIpQLSfdDEMbde9mieybZdbZr8haRzNzGsg0BVkuTIzuHaATCdcrlw/viewform?usp=sf_link)
-  ( Private)
-- [Email](mailto:neverrare@proton.me) (Private)
+Please tell so it can be added to the global dictionary.
 
 ## Code structure
 
@@ -90,7 +77,7 @@ another word:
     definitions;
 ```
 
-Syntax is important, please don't forget the semicolon.
+The syntax is important, please don't forget the semicolon.
 
 Sometimes, words are considered synonyms like "ale" and "ali". In these cases,
 these are merged:
@@ -112,7 +99,7 @@ seli:
 `burn` is the word unit, `(v)` is the tag, and `[object]` is the placeholder.
 Word units and tags always comes together, the tag represents what kind the word
 is, usually it's part of speech. Placeholders represents a place that ilo Token
-may fill in, although placeholders aren't used much. Placeholders are mainly
+may fill in. Although placeholders are actually mainly
 used to keep the definitions as unambiguous as possible.
 
 A word unit may span multiple words:
@@ -237,7 +224,7 @@ mani:
 ```
 
 In some cases, automatic declension can fail, these tend to happen with
-pronouns. In these cases, you may use slash `/` and manually define the singular
+pronouns. In these cases, use slash `/` and manually define the singular
 and plural forms, or limit it as singular only or plural only if needed as
 explained above.
 
@@ -251,7 +238,18 @@ seme:
     which/which(n);
 ```
 
-TODO: mention gerund
+### A note about gerund
+
+If you used gerund forms of verb, please label it as such. These are filtered
+out in cases it is used as part of a predicate after "is". This is so that
+continuous tenses e.g. "is searching" are not displayed. ilo Token currently
+prefers only simple tenses. If ever it adds more tenses, it will use the verb
+definitions instead.
+
+```
+alasa:
+    searching(n gerund);
+```
 
 ## Defining personal pronouns
 
@@ -315,12 +313,12 @@ right.
   "transgender person"
 
 These are just rough categories to aid in sorting adjective and are not set in
-stone. If new categories are needed, please open a new issue.
+stone. If new categories are needed, please tell.
 
-Some adjectives may belong in two or more categories, in these cases, test it
-out. Here's an example: the "land" in " land animal", it can be `origin` or
+Some adjectives may belong in two or more categories. In these cases, test it
+out. Here's an example: the "land" in "land animal", it can be `origin` or
 `qualifier`. Try it with another adjective whose category is in the middle of
-`origin` and `qualifier`, let's say "hard" which is `material`. Then test it:
+`origin` and `qualifier`. Let's say "hard" which is `material`. Then test it:
 "hard land animal" or "land hard animal", the former feels less awkward, and so
 it can be determined "land" in "land animal" is a `qualifier`.
 
@@ -334,7 +332,7 @@ jelo:
 Adjectives may be compounded using `and(c)`. This form is currently limited:
 there can't be adverbs; there can't be more than 2 adjectives; and there can't
 be conjunctions other than "and". If lifting these limitations is needed please
-open an issue and tell why.
+tell.
 
 ```
 linja:
@@ -344,12 +342,16 @@ linja:
 ilo Token may remove the word "and" when translating: "moku linja" becomes "long
 flexible food".
 
-TODO: mention gerund-like
+If the adjective have the same form as the continuous form of the verb, please
+label it as "gerund-like"
+[for the same reason noun definitions have gerund labeling](#a-note-about-gerund).
+
+```
+alasa:
+    searching(adj qualifier gerund-like);
+```
 
 ## Defining determiners
-
-To ilo Token, determiners and adjectives are different classification.
-Determiners acts as limiter instead of modifier.
 
 Use the tag `(d)`. You'll need to specify its classification:
 
@@ -488,7 +490,7 @@ pona:
     nicely(adv);
 ```
 
-You can mark an adverb as negative. When encountered with verb, ilo Token will
+Mark "not" as negative. When encountered with verb, ilo Token will
 perform special hardcoded verb negation e.g. "I do not continue".
 
 ```
@@ -585,7 +587,7 @@ lili:
 ## Defining particle definition
 
 These are for Toki Pona particles. The functionality of particles are hardcoded
-and cannot be customized with dictionary alone. These definitions are only used
+and cannot be customized with the dictionary alone. These definitions are only used
 in dictionary mode when ilo Token is queried with a single word. Use the closest
 English word that the word can translate to. Use the tag `(particle def)`.
 
