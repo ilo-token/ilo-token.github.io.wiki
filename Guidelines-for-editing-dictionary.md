@@ -646,4 +646,4 @@ quality. You may borrow definitions from it. You may deviate from lipu Linku if
 needed. Consider contributing to lipu Linku as well.
 
 [lipu Linku]: https://linku.la/
-[global dictionary]: https://github.com/ilo-token/ilo-token.github.io/blob/master/dictionary/dictionary
+[global dictionary]: https://github.com/ilo-token/ilo-token.github.io/blob/master/dictionary.txt/
