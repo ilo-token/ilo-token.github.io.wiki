@@ -27,7 +27,7 @@ translation would be inaccurate. There isn't much data set available in Toki
 Pona because the language is still young.
 [There are already existing machine learning translators nonetheless][machine learning translators].
 
-## Why not use AI/machine learning/neural networks
+## Why not use AI/machine learning/neural networks?
 
 When using machine learning, huge amount of data are needed, like a lot.
 Otherwise, the translation would be very inaccurate. There isn't much data set
@@ -54,7 +54,7 @@ according to ilo Token.
 
 [machine learning translators]: https://sona.pona.la/wiki/Machine_translation#Machine_learning
 
-## Why is it called "ilo Token"
+## Why is it called "ilo Token"?
 
 "Token" is derived from the ISO codes of Toki Pona and English: "tok" and "en".
 "Token" also happens to be a jargon in parsing, which is fitting.

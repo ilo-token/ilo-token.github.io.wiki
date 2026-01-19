@@ -1,3 +1,11 @@
+Human translators are better, always.
+
+- If you want to learn Toki Pona, there are online teachers that can help you
+  understand Toki Pona. Join the
+  [kama sona Discord server](https://discord.gg/ChC6qtVsSE).
+- If you need help translating bigger texts, there are
+  [freelance translators](https://tokipona.org/#translators).
+
 ilo Token can recognize the following:
 
 - Latin text
@@ -9,11 +17,10 @@ ilo Token can't do the following:
   [Here's why](FAQ#why-cant-it-translate-from-english-to-toki-pona).
 - Translate compounds as a whole such as translating "tomo tawa" into "vehicle";
   [Here's why](FAQ#why-not-translate-compounds-as-one-word).
+- Understand contexts.
 - Translate Tokiponized proper words into un-Tokiponized words such as
   translating "Manka" into "Minecraft".
 - Infer original names from cartouches with su-style abbreviation.
-- Provide every possible translation of the text: There can be valid
-  interpretation that ilo Token doesn't cover.
 
 The following are unrecognized by ilo Token. The pencil emoji ✏️ means it is a
 limitation due to being work in progress, and it will be lifted soon.
@@ -56,8 +63,8 @@ Some of the limitations might be lifted later.
 
 ## Disclaimer
 
-ilo Token is not authoritative. The accuracy of translations must always be
-reverified. Errors doesn't mean the Toki Pona text is invalid. The output
+ilo Token is not authoritative. Translations shouldn't be considered accurate
+until reverified. Errors doesn't mean the Toki Pona text is invalid. The output
 translations aren't exhaustive: There can be valid interpretation that ilo Token
 doesn't cover.
 
