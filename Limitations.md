@@ -63,7 +63,7 @@ Some of the limitations might be lifted later.
 
 ## Disclaimer
 
-ilo Token is not authoritative. Translations shouldn't be considered accurate
+ilo Token is not authoritative. Translations must not be considered accurate
 until reverified. Errors doesn't mean the Toki Pona text is invalid. The output
 translations aren't exhaustive: There can be valid interpretation that ilo Token
 doesn't cover.
