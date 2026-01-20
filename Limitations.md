@@ -33,8 +33,8 @@ limitation due to being work in progress, and it will be lifted soon.
   ([#88](https://github.com/ilo-token/ilo-token.github.io/issues/88))
 - ✏️ Combined number glyphs
   ([#34](https://github.com/ilo-token/ilo-token.github.io/issues/35))
-- ✏️ nasin sitelen kalama pi linja lili a.k.a. cartouche tally marks
-  ([#90](https://github.com/ilo-token/ilo-token.github.io/issues/90))
+- ✏️ nasin sitelen kalama pi linja lili a.k.a. cartouche tally marks (✅ Lifted
+  on the next version!)
 - Linku sandbox words a.k.a. proposed words that are not in active use;
   [Here's why](FAQ#why-it-doesnt-understand-x); (Some words are not yet
   implemented, [you can help!](Guidelines-for-editing-dictionary))
