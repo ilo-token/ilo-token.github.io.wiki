@@ -653,3 +653,6 @@ needed. Consider contributing to lipu Linku as well.
 lipu Linku is the assumed source. However. If you're basing the definition from
 another dictionary, attribute it and mention its license within the definition
 itself. It needs to be an open-source license where anyone is free to modify it!
+
+It is possible to release ilo Token's dictionary with different licenses for
+each definition.
