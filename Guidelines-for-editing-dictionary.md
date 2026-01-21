@@ -654,5 +654,17 @@ lipu Linku is the assumed source. However. If you're basing the definition from
 another dictionary, attribute it and mention its license within the definition
 itself. It needs to be an open-source license where anyone is free to modify it!
 
+```
+a:
+    # definitions here
+
+    # Taken from lipu Linku
+    # sona Linku is dual licensed under...
+```
+
+This is just an example, lipu Linku doesn't need to be attributed as it is
+already attributed at the top of the dictionary.
+
 It is possible to release ilo Token's dictionary with different licenses for
-each definition.
+each definition. However, please avoid this. If the license is compatible with
+the license of ilo Token's dictionary, adopt it instead.
